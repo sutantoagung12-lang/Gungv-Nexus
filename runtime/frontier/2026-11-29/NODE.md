@@ -1,0 +1,30 @@
+# Daily Frontier — 2026-11-29
+
+Discovered nodes: 25
+
+## Nodes
+- [kishore-fs/Agentic_AI](https://github.com/kishore-fs/Agentic_AI) — Exploring Agentic AI — learning, building, and experimenting with AI agents, LLMs, RAG, automation, and autonomous AI systems.
+- [gchkodrov-debug/megacomp](https://github.com/gchkodrov-debug/megacomp) — Rino AI - George's self-improving MegaComp system. Agents, automation, optimization.
+- [Jrecos/omp-pstack](https://github.com/Jrecos/omp-pstack) — omp-pstack brings Poteto's P Stack to Oh My Pi (OMP): multi-model AI coding agents, engineering playbooks, verification, and durable automation.
+- [OpenVibers/OpenVibe.Actor](https://github.com/OpenVibers/OpenVibe.Actor) — Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) — An on-device AI agent for Android that operates apps and the web to get things done for you.
+- [getan/golder](https://github.com/getan/golder) — Open-source Go AI coding agent for desktop and terminal: native GUI, split-pane workspace, browser and desktop tools, configurable approvals and sandboxing.
+- [CarrisFlynn/hymnix-ai-server](https://github.com/CarrisFlynn/hymnix-ai-server) — Local-first AI workbench for Windows: local models, cloud APIs, a real terminal, and tools that run on the machine that owns the files.
+- [vedantharne24-bot/jobradar-bot](https://github.com/vedantharne24-bot/jobradar-bot) — Telegram job-search agent: LLM tool calling with pydantic-validated arguments, structured preference memory, daily job digest, feedback logging
+- [commandoperator/cmdop-go-agent](https://github.com/commandoperator/cmdop-go-agent) — An embeddable AI agent runtime for Go. Bring your own model and tools.
+- [systempromptio/awesome-ai-agent-governance](https://github.com/systempromptio/awesome-ai-agent-governance) — The curated list of tools, standards, and resources for governing AI agents in production: policy enforcement, audit trails, EU AI Act compliance, MCP and Claude Code security.
+- [esmworks/leafbot](https://github.com/esmworks/leafbot) — Self-hosted AI assistant: build a team of bots with their own memory, routines, tools and browser, and chat with them from the desktop app or the web.
+- [KUNDURUHIMANEESHREDDY/browsphere](https://github.com/KUNDURUHIMANEESHREDDY/browsphere) — An AI-native browser that turns natural-language requests into autonomous web tasks, with transparent execution, evidence-backed results, and user-controlled automation.
+- [ahpio/ahpw](https://github.com/ahpio/ahpw) — A browser-based workspace for AI agents. Connect to your Agent Host Protocol server, interact with multiple agents, manage sessions, review code, browse files, access terminals, configure automations and manage your agent infrastructure from anywhere.
+- [Pallavi07-Y/SmartBIZ-AI---Business-Automation-System](https://github.com/Pallavi07-Y/SmartBIZ-AI---Business-Automation-System) — SmartBiz AI is an AI-powered smart marketplace that connects customers and shopkeepers. It features product browsing, shop management, inventory tracking, order management, Google authentication, and AI-powered customer support using Groq AI and Supabase.
+- [elk-alter/velvet](https://github.com/elk-alter/velvet) — A local-first video library, co-built with AI. Thoughtful browsing, metadata automation, and film/version/part management.
+- [caura-ai/caura](https://github.com/caura-ai/caura) — Caura (formerly MemClaw) — governed shared memory for AI agent fleets. Multi-agent, multi-tenant, MCP-native. Trust tiers, keystone policies, audit trails, knowledge graph, self-improving retrieval. Apache 2.0.
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [EtanHey/brainlayer](https://github.com/EtanHey/brainlayer) — Persistent memory MCP for AI agents — SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations
+- [hoed/gajahmada-ai](https://github.com/hoed/gajahmada-ai) — Sovereign Hybrid Knowledge & Distributed Intelligence Platform - GNNM Native Neural Model (Decoder-Only Transformer) · Hybrid External Knowledge Retrieval (Semantic + BM25 + Knowledge Graph) · 5-Tier Persistent Memory (SQLite WAL + Optional Supabase pgvector) 
+- [yantrikos/yantrikdb](https://github.com/yantrikos/yantrikdb) — Cognitive memory engine for AI agents — temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.
+- [meharajM/ai-worker-desktop](https://github.com/meharajM/ai-worker-desktop) — Local-first desktop subagent for MCP hosts. Run bounded workspace tasks with on-device inference and user-approved file writes.
+- [MaximilianKhan/openbeast](https://github.com/MaximilianKhan/openbeast) — Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.
+- [opentail-net/OpenTail.Stingray](https://github.com/opentail-net/OpenTail.Stingray) — Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Open source, built for NativeAOT.
+- [markaboucher61-hash/Apex-Neural-Studio](https://github.com/markaboucher61-hash/Apex-Neural-Studio) — Local-first AI companion for Windows 10/11 with native GGUF inference, persistent local memory and multilingual interaction.
+- [ghalrym/Kadan](https://github.com/ghalrym/Kadan) — My AI server dashboard allowing me to do local inference from one service rather than having to manage multiple services like ollama / llama.cpp / vllm / comfy ui / FreeToken

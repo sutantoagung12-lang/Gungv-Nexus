@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-29",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-kishore-fs-agentic_ai",
+      "name": "Explore kishore-fs/Agentic_AI",
+      "source": "https://github.com/kishore-fs/Agentic_AI",
+      "problem": "Exploring Agentic AI \u2014 learning, building, and experimenting with AI agents, LLMs, RAG, automation, and autonomous AI systems.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-gchkodrov-debug-megacomp",
+      "name": "Explore gchkodrov-debug/megacomp",
+      "source": "https://github.com/gchkodrov-debug/megacomp",
+      "problem": "Rino AI - George's self-improving MegaComp system. Agents, automation, optimization.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jrecos-omp-pstack",
+      "name": "Explore Jrecos/omp-pstack",
+      "source": "https://github.com/Jrecos/omp-pstack",
+      "problem": "omp-pstack brings Poteto's P Stack to Oh My Pi (OMP): multi-model AI coding agents, engineering playbooks, verification, and durable automation.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-openvibers-openvibe.actor",
+      "name": "Explore OpenVibers/OpenVibe.Actor",
+      "source": "https://github.com/OpenVibers/OpenVibe.Actor",
+      "problem": "Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-wangzan101-mika",
+      "name": "Explore wangzan101/Mika",
+      "source": "https://github.com/wangzan101/Mika",
+      "problem": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-getan-golder",
+      "name": "Explore getan/golder",
+      "source": "https://github.com/getan/golder",
+      "problem": "Open-source Go AI coding agent for desktop and terminal: native GUI, split-pane workspace, browser and desktop tools, configurable approvals and sandboxing.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-carrisflynn-hymnix-ai-server",
+      "name": "Explore CarrisFlynn/hymnix-ai-server",
+      "source": "https://github.com/CarrisFlynn/hymnix-ai-server",
+      "problem": "Local-first AI workbench for Windows: local models, cloud APIs, a real terminal, and tools that run on the machine that owns the files.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vedantharne24-bot-jobradar-bot",
+      "name": "Explore vedantharne24-bot/jobradar-bot",
+      "source": "https://github.com/vedantharne24-bot/jobradar-bot",
+      "problem": "Telegram job-search agent: LLM tool calling with pydantic-validated arguments, structured preference memory, daily job digest, feedback logging",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-commandoperator-cmdop-go-agent",
+      "name": "Explore commandoperator/cmdop-go-agent",
+      "source": "https://github.com/commandoperator/cmdop-go-agent",
+      "problem": "An embeddable AI agent runtime for Go. Bring your own model and tools.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-systempromptio-awesome-ai-agent-governance",
+      "name": "Explore systempromptio/awesome-ai-agent-governance",
+      "source": "https://github.com/systempromptio/awesome-ai-agent-governance",
+      "problem": "The curated list of tools, standards, and resources for governing AI agents in production: policy enforcement, audit trails, EU AI Act compliance, MCP and Claude Code security.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-esmworks-leafbot",
+      "name": "Explore esmworks/leafbot",
+      "source": "https://github.com/esmworks/leafbot",
+      "problem": "Self-hosted AI assistant: build a team of bots with their own memory, routines, tools and browser, and chat with them from the desktop app or the web.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kunduruhimaneeshreddy-browsphere",
+      "name": "Explore KUNDURUHIMANEESHREDDY/browsphere",
+      "source": "https://github.com/KUNDURUHIMANEESHREDDY/browsphere",
+      "problem": "An AI-native browser that turns natural-language requests into autonomous web tasks, with transparent execution, evidence-backed results, and user-controlled automation.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ahpio-ahpw",
+      "name": "Explore ahpio/ahpw",
+      "source": "https://github.com/ahpio/ahpw",
+      "problem": "A browser-based workspace for AI agents. Connect to your Agent Host Protocol server, interact with multiple agents, manage sessions, review code, browse files, access terminals, configure automations and manage your agent infrastructure from anywhere.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pallavi07-y-smartbiz-ai---business-automation-system",
+      "name": "Explore Pallavi07-Y/SmartBIZ-AI---Business-Automation-System",
+      "source": "https://github.com/Pallavi07-Y/SmartBIZ-AI---Business-Automation-System",
+      "problem": "SmartBiz AI is an AI-powered smart marketplace that connects customers and shopkeepers. It features product browsing, shop management, inventory tracking, order management, Google authentication, and AI-powered customer support using Groq AI and Supabase.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-elk-alter-velvet",
+      "name": "Explore elk-alter/velvet",
+      "source": "https://github.com/elk-alter/velvet",
+      "problem": "A local-first video library, co-built with AI. Thoughtful browsing, metadata automation, and film/version/part management.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-caura-ai-caura",
+      "name": "Explore caura-ai/caura",
+      "source": "https://github.com/caura-ai/caura",
+      "problem": "Caura (formerly MemClaw) \u2014 governed shared memory for AI agent fleets. Multi-agent, multi-tenant, MCP-native. Trust tiers, keystone policies, audit trails, knowledge graph, self-improving retrieval. Apache 2.0.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-etanhey-brainlayer",
+      "name": "Explore EtanHey/brainlayer",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "problem": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hoed-gajahmada-ai",
+      "name": "Explore hoed/gajahmada-ai",
+      "source": "https://github.com/hoed/gajahmada-ai",
+      "problem": "Sovereign Hybrid Knowledge & Distributed Intelligence Platform - GNNM Native Neural Model (Decoder-Only Transformer) \u00b7 Hybrid External Knowledge Retrieval (Semantic + BM25 + Knowledge Graph) \u00b7 5-Tier Persistent Memory (SQLite WAL + Optional Supabase pgvector) ",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yantrikos-yantrikdb",
+      "name": "Explore yantrikos/yantrikdb",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "problem": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-meharajm-ai-worker-desktop",
+      "name": "Explore meharajM/ai-worker-desktop",
+      "source": "https://github.com/meharajM/ai-worker-desktop",
+      "problem": "Local-first desktop subagent for MCP hosts. Run bounded workspace tasks with on-device inference and user-approved file writes.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-maximiliankhan-openbeast",
+      "name": "Explore MaximilianKhan/openbeast",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "problem": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-opentail-net-opentail.stingray",
+      "name": "Explore opentail-net/OpenTail.Stingray",
+      "source": "https://github.com/opentail-net/OpenTail.Stingray",
+      "problem": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Open source, built for NativeAOT.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-markaboucher61-hash-apex-neural-studio",
+      "name": "Explore markaboucher61-hash/Apex-Neural-Studio",
+      "source": "https://github.com/markaboucher61-hash/Apex-Neural-Studio",
+      "problem": "Local-first AI companion for Windows 10/11 with native GGUF inference, persistent local memory and multilingual interaction.",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ghalrym-kadan",
+      "name": "Explore ghalrym/Kadan",
+      "source": "https://github.com/ghalrym/Kadan",
+      "problem": "My AI server dashboard allowing me to do local inference from one service rather than having to manage multiple services like ollama / llama.cpp / vllm / comfy ui / FreeToken",
+      "created_on": "2026-11-29",
+      "policy": "review-before-activation"
+    }
+  ]
+}

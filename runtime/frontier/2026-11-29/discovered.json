@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-29",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "kishore-fs-agentic_ai",
+      "title": "kishore-fs/Agentic_AI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kishore-fs/Agentic_AI",
+      "description": "Exploring Agentic AI \u2014 learning, building, and experimenting with AI agents, LLMs, RAG, automation, and autonomous AI systems.",
+      "stars": 0,
+      "updated_at": "2026-11-27T14:44:18Z"
+    },
+    {
+      "id": "gchkodrov-debug-megacomp",
+      "title": "gchkodrov-debug/megacomp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/gchkodrov-debug/megacomp",
+      "description": "Rino AI - George's self-improving MegaComp system. Agents, automation, optimization.",
+      "stars": 0,
+      "updated_at": "2026-11-25T05:26:40Z"
+    },
+    {
+      "id": "jrecos-omp-pstack",
+      "title": "Jrecos/omp-pstack",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Jrecos/omp-pstack",
+      "description": "omp-pstack brings Poteto's P Stack to Oh My Pi (OMP): multi-model AI coding agents, engineering playbooks, verification, and durable automation.",
+      "stars": 8,
+      "updated_at": "2026-11-28T16:16:12Z"
+    },
+    {
+      "id": "openvibers-openvibe.actor",
+      "title": "OpenVibers/OpenVibe.Actor",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/OpenVibers/OpenVibe.Actor",
+      "description": "Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.",
+      "stars": 0,
+      "updated_at": "2026-11-12T15:09:44Z"
+    },
+    {
+      "id": "wangzan101-mika",
+      "title": "wangzan101/Mika",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "stars": 10219,
+      "updated_at": "2026-11-29T07:17:29Z"
+    },
+    {
+      "id": "getan-golder",
+      "title": "getan/golder",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/getan/golder",
+      "description": "Open-source Go AI coding agent for desktop and terminal: native GUI, split-pane workspace, browser and desktop tools, configurable approvals and sandboxing.",
+      "stars": 30,
+      "updated_at": "2026-11-24T08:51:16Z"
+    },
+    {
+      "id": "carrisflynn-hymnix-ai-server",
+      "title": "CarrisFlynn/hymnix-ai-server",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CarrisFlynn/hymnix-ai-server",
+      "description": "Local-first AI workbench for Windows: local models, cloud APIs, a real terminal, and tools that run on the machine that owns the files.",
+      "stars": 2,
+      "updated_at": "2026-11-27T08:59:29Z"
+    },
+    {
+      "id": "vedantharne24-bot-jobradar-bot",
+      "title": "vedantharne24-bot/jobradar-bot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vedantharne24-bot/jobradar-bot",
+      "description": "Telegram job-search agent: LLM tool calling with pydantic-validated arguments, structured preference memory, daily job digest, feedback logging",
+      "stars": 0,
+      "updated_at": "2026-11-29T07:10:56Z"
+    },
+    {
+      "id": "commandoperator-cmdop-go-agent",
+      "title": "commandoperator/cmdop-go-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/commandoperator/cmdop-go-agent",
+      "description": "An embeddable AI agent runtime for Go. Bring your own model and tools.",
+      "stars": 0,
+      "updated_at": "2026-11-29T06:52:54Z"
+    },
+    {
+      "id": "systempromptio-awesome-ai-agent-governance",
+      "title": "systempromptio/awesome-ai-agent-governance",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/systempromptio/awesome-ai-agent-governance",
+      "description": "The curated list of tools, standards, and resources for governing AI agents in production: policy enforcement, audit trails, EU AI Act compliance, MCP and Claude Code security.",
+      "stars": 58,
+      "updated_at": "2026-11-16T21:48:15Z"
+    },
+    {
+      "id": "esmworks-leafbot",
+      "title": "esmworks/leafbot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/esmworks/leafbot",
+      "description": "Self-hosted AI assistant: build a team of bots with their own memory, routines, tools and browser, and chat with them from the desktop app or the web.",
+      "stars": 2,
+      "updated_at": "2026-11-29T07:15:05Z"
+    },
+    {
+      "id": "kunduruhimaneeshreddy-browsphere",
+      "title": "KUNDURUHIMANEESHREDDY/browsphere",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/KUNDURUHIMANEESHREDDY/browsphere",
+      "description": "An AI-native browser that turns natural-language requests into autonomous web tasks, with transparent execution, evidence-backed results, and user-controlled automation.",
+      "stars": 0,
+      "updated_at": "2026-11-23T01:51:16Z"
+    },
+    {
+      "id": "ahpio-ahpw",
+      "title": "ahpio/ahpw",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ahpio/ahpw",
+      "description": "A browser-based workspace for AI agents. Connect to your Agent Host Protocol server, interact with multiple agents, manage sessions, review code, browse files, access terminals, configure automations and manage your agent infrastructure from anywhere.",
+      "stars": 3,
+      "updated_at": "2026-11-29T07:07:18Z"
+    },
+    {
+      "id": "pallavi07-y-smartbiz-ai---business-automation-system",
+      "title": "Pallavi07-Y/SmartBIZ-AI---Business-Automation-System",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Pallavi07-Y/SmartBIZ-AI---Business-Automation-System",
+      "description": "SmartBiz AI is an AI-powered smart marketplace that connects customers and shopkeepers. It features product browsing, shop management, inventory tracking, order management, Google authentication, and AI-powered customer support using Groq AI and Supabase.",
+      "stars": 0,
+      "updated_at": "2026-11-29T07:01:49Z"
+    },
+    {
+      "id": "elk-alter-velvet",
+      "title": "elk-alter/velvet",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/elk-alter/velvet",
+      "description": "A local-first video library, co-built with AI. Thoughtful browsing, metadata automation, and film/version/part management.",
+      "stars": 0,
+      "updated_at": "2026-11-06T15:30:35Z"
+    },
+    {
+      "id": "caura-ai-caura",
+      "title": "caura-ai/caura",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/caura-ai/caura",
+      "description": "Caura (formerly MemClaw) \u2014 governed shared memory for AI agent fleets. Multi-agent, multi-tenant, MCP-native. Trust tiers, keystone policies, audit trails, knowledge graph, self-improving retrieval. Apache 2.0.",
+      "stars": 577,
+      "updated_at": "2026-11-26T06:17:04Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-11-24T16:25:00Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "hoed-gajahmada-ai",
+      "title": "hoed/gajahmada-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hoed/gajahmada-ai",
+      "description": "Sovereign Hybrid Knowledge & Distributed Intelligence Platform - GNNM Native Neural Model (Decoder-Only Transformer) \u00b7 Hybrid External Knowledge Retrieval (Semantic + BM25 + Knowledge Graph) \u00b7 5-Tier Persistent Memory (SQLite WAL + Optional Supabase pgvector) ",
+      "stars": 0,
+      "updated_at": "2026-11-27T09:06:45Z"
+    },
+    {
+      "id": "yantrikos-yantrikdb",
+      "title": "yantrikos/yantrikdb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "description": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "stars": 79,
+      "updated_at": "2026-11-28T19:58:25Z"
+    },
+    {
+      "id": "meharajm-ai-worker-desktop",
+      "title": "meharajM/ai-worker-desktop",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/meharajM/ai-worker-desktop",
+      "description": "Local-first desktop subagent for MCP hosts. Run bounded workspace tasks with on-device inference and user-approved file writes.",
+      "stars": 0,
+      "updated_at": "2026-11-28T09:15:58Z"
+    },
+    {
+      "id": "maximiliankhan-openbeast",
+      "title": "MaximilianKhan/openbeast",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "description": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "stars": 7,
+      "updated_at": "2026-11-17T23:18:27Z"
+    },
+    {
+      "id": "opentail-net-opentail.stingray",
+      "title": "opentail-net/OpenTail.Stingray",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/opentail-net/OpenTail.Stingray",
+      "description": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Open source, built for NativeAOT.",
+      "stars": 2,
+      "updated_at": "2026-11-10T06:25:24Z"
+    },
+    {
+      "id": "markaboucher61-hash-apex-neural-studio",
+      "title": "markaboucher61-hash/Apex-Neural-Studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/markaboucher61-hash/Apex-Neural-Studio",
+      "description": "Local-first AI companion for Windows 10/11 with native GGUF inference, persistent local memory and multilingual interaction.",
+      "stars": 1,
+      "updated_at": "2026-11-29T06:28:44Z"
+    },
+    {
+      "id": "ghalrym-kadan",
+      "title": "ghalrym/Kadan",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ghalrym/Kadan",
+      "description": "My AI server dashboard allowing me to do local inference from one service rather than having to manage multiple services like ollama / llama.cpp / vllm / comfy ui / FreeToken",
+      "stars": 3,
+      "updated_at": "2026-11-29T06:11:52Z"
+    }
+  ]
+}
