@@ -8,7 +8,7 @@
     "auto_install": false,
     "auto_merge_into_pool": true
   },
-  "count": 1219,
+  "count": 1220,
   "repositories": [
     {
       "repository": "langchain-ai/langgraph",
@@ -9692,7 +9692,22 @@
       "trust": "untrusted",
       "requires_validation": true,
       "integration_mode": "metadata-only"
+    },
+    {
+      "repository": "jaywcjlove/awesome-mac",
+      "capability": "discovered",
+      "description": "\uf8ff This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "stars": 119899,
+      "forks": 10788,
+      "language": "Swift",
+      "license": "CC0-1.0",
+      "updated_at": "2026-11-30T13:46:59Z",
+      "url": "https://github.com/jaywcjlove/awesome-mac",
+      "score": 1.38485,
+      "trust": "untrusted",
+      "requires_validation": true,
+      "integration_mode": "metadata-only"
     }
   ],
-  "last_update": "2026-11-23"
+  "last_update": "2026-11-30"
 }
