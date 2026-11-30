@@ -1,0 +1,256 @@
+{
+  "date": "2026-11-30",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "ravendevhub-mermail-invoice-settlement-skill",
+      "title": "ravendevhub/mermail-invoice-settlement-skill",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ravendevhub/mermail-invoice-settlement-skill",
+      "description": "Policy-governed autonomous invoice auditing and Solana USDC settlement AI agent skill built with TypeScript and the Mermail MCP SDK",
+      "stars": 0,
+      "updated_at": "2026-11-30T08:13:50Z"
+    },
+    {
+      "id": "userdevaccount1-getmerch-proposal",
+      "title": "UserDevAccount1/getmerch-proposal",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/UserDevAccount1/getmerch-proposal",
+      "description": "GetMerch AI Sales Agent & CRM Automation architecture proposal (interactive deck)",
+      "stars": 0,
+      "updated_at": "2026-11-30T08:09:11Z"
+    },
+    {
+      "id": "wecode-ai-wegent",
+      "title": "wecode-ai/Wegent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wecode-ai/Wegent",
+      "description": "Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
+      "stars": 896,
+      "updated_at": "2026-11-30T02:42:18Z"
+    },
+    {
+      "id": "mayankkontey-linkedin-post-automation",
+      "title": "MAYANKKONTEY/LinkedIn-post-automation",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MAYANKKONTEY/LinkedIn-post-automation",
+      "description": "AI agent that writes LinkedIn posts in my voice with Claude, sends them to Telegram for approval, and publishes them through the official LinkedIn API on a daily GitHub Actions schedule.",
+      "stars": 0,
+      "updated_at": "2026-11-30T08:08:50Z"
+    },
+    {
+      "id": "surfingwhale-agenticwhale",
+      "title": "SurfingWhale/AgenticWhale",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SurfingWhale/AgenticWhale",
+      "description": "The knowledge and architecture library for AgenticWhale, an extensible agentic business system connecting data, AI agents, automation, and business applications to help businesses work smarter.",
+      "stars": 0,
+      "updated_at": "2026-11-30T05:56:53Z"
+    },
+    {
+      "id": "subhamviky-e2a-framework",
+      "title": "subhamviky/e2a-framework",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/subhamviky/e2a-framework",
+      "description": "Enterprise-to-Agentic (E2A) Architecture Framework \u2014 a vendor-neutral governance layer mapping enterprise architecture discipline (SAP RAP, Java EE) to agentic AI systems. Designed to be multi-cloud and productizable as governed orchestration tooling on AWS Bedrock, Azure AI Foundry, or Google Cloud AI.",
+      "stars": 0,
+      "updated_at": "2026-11-12T13:46:22Z"
+    },
+    {
+      "id": "langchain4j-langchain4j",
+      "title": "langchain4j/langchain4j",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/langchain4j/langchain4j",
+      "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
+      "stars": 13458,
+      "updated_at": "2026-11-30T08:11:37Z"
+    },
+    {
+      "id": "gr-ant-topwater",
+      "title": "gr-ant/Topwater",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/gr-ant/Topwater",
+      "description": "One bash tool for your LLM agent, backed by a completely fake - simulated, sandboxed Linux machine. For .NET, Python and TypeScript.",
+      "stars": 3,
+      "updated_at": "2026-11-28T18:04:44Z"
+    },
+    {
+      "id": "willf80-agent-native-tools",
+      "title": "willf80/agent-native-tools",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/willf80/agent-native-tools",
+      "description": "Research on command-line tools designed for AI agents instead of humans: gx, an agent-oriented code search tool in Rust, with a measurement bench and a research log.",
+      "stars": 0,
+      "updated_at": "2026-11-29T18:20:01Z"
+    },
+    {
+      "id": "shakaibarsalan-saadhe-teen-lakh",
+      "title": "shakaibarsalan/saadhe-teen-lakh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/shakaibarsalan/saadhe-teen-lakh",
+      "description": "Saadhe Teen Lakh: 9,750 Urdu, Roman Urdu and Hindi tool-call requests that test whether LLM agents turn spoken numbers, money and clock times into correct arguments.",
+      "stars": 0,
+      "updated_at": "2026-11-30T08:02:28Z"
+    },
+    {
+      "id": "abhaii11-open-browsergrid",
+      "title": "Abhaii11/open-browsergrid",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Abhaii11/open-browsergrid",
+      "description": "\u26a1 Self-hosted cloud browser infrastructure for AI agents & automation. Open-source alternative to Browserbase, Browserless, and Steel.",
+      "stars": 0,
+      "updated_at": "2026-11-26T11:12:05Z"
+    },
+    {
+      "id": "sametbasbug-equinox-local",
+      "title": "sametbasbug/equinox-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sametbasbug/equinox-local",
+      "description": "Local-first AI workspace for ChatGPT: MCP tunnel, native macOS/Windows control, browser automation, Telegram tasks and signed updates.",
+      "stars": 4,
+      "updated_at": "2026-11-07T20:00:04Z"
+    },
+    {
+      "id": "nhrbuilds-flashbrowse",
+      "title": "nhrbuilds/flashbrowse",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nhrbuilds/flashbrowse",
+      "description": "Token-compressed, AXTree-native headless browser and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "stars": 115,
+      "updated_at": "2026-11-29T15:30:15Z"
+    },
+    {
+      "id": "mmore35-phantab",
+      "title": "Mmore35/phantab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mmore35/phantab",
+      "description": "Fast, lightweight MCP browser server in Rust. Lets AI agents (Claude Code, Codex, any MCP client) use your own signed-in Chrome in hidden windows: no debugging port, no copied profile, compact token-cheap output. Windows and macOS.",
+      "stars": 0,
+      "updated_at": "2026-11-15T09:00:49Z"
+    },
+    {
+      "id": "esmworks-leafbot",
+      "title": "esmworks/leafbot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/esmworks/leafbot",
+      "description": "Self-hosted AI assistant: build a team of bots with their own memory, routines, tools and browser, and chat with them from the desktop app or the web.",
+      "stars": 2,
+      "updated_at": "2026-11-29T07:15:05Z"
+    },
+    {
+      "id": "aouicher-graphmind",
+      "title": "aouicher/graphmind",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/aouicher/graphmind",
+      "description": "Local-first code intelligence for AI assistants. Turns your codebase into a knowledge graph your AI can query, navigate, and remember. 25 MCP tools.",
+      "stars": 219,
+      "updated_at": "2026-11-26T02:47:17Z"
+    },
+    {
+      "id": "hoed-gajahmada-ai",
+      "title": "hoed/gajahmada-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hoed/gajahmada-ai",
+      "description": "Sovereign Hybrid Knowledge & Distributed Intelligence Platform - GNNM Native Neural Model (Decoder-Only Transformer) \u00b7 Hybrid External Knowledge Retrieval (Semantic + BM25 + Knowledge Graph) \u00b7 5-Tier Persistent Memory (SQLite WAL + Optional Supabase pgvector) ",
+      "stars": 0,
+      "updated_at": "2026-11-27T09:06:45Z"
+    },
+    {
+      "id": "helpcode-ai-anythingmcp",
+      "title": "HelpCode-ai/anythingmcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/HelpCode-ai/anythingmcp",
+      "description": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy\u2026) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
+      "stars": 851,
+      "updated_at": "2026-11-30T07:50:03Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-11-24T16:25:00Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Xavier \u2014 Rust vector memory & knowledge graph for AI agents (HTTP/CLI/MCP). Powers SWAL communal context",
+      "stars": 2,
+      "updated_at": "2026-11-15T11:19:39Z"
+    },
+    {
+      "id": "codesbyfebin-xfree-studio",
+      "title": "CodesbyFebin/Xfree-Studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CodesbyFebin/Xfree-Studio",
+      "description": "Privacy-aware Gemini project workspace with Firebase AI Logic, local-first inference choices, editable starters, and an explainable agent trust demo.",
+      "stars": 0,
+      "updated_at": "2026-11-28T19:57:37Z"
+    },
+    {
+      "id": "tetherto-qvac",
+      "title": "tetherto/qvac",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tetherto/qvac",
+      "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "stars": 834,
+      "updated_at": "2026-11-30T08:02:01Z"
+    },
+    {
+      "id": "nickmonrad-kernel-ai-assistant",
+      "title": "NickMonrad/kernel-ai-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "description": "Jandal AI \u2014 Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "stars": 39,
+      "updated_at": "2026-11-28T18:40:45Z"
+    },
+    {
+      "id": "raytone-lab-awesome-local-inference-recipes",
+      "title": "raytone-lab/awesome-local-inference-recipes",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/raytone-lab/awesome-local-inference-recipes",
+      "description": "Sourced tok/s for running AI models locally: model \u00d7 engine \u00d7 hardware (Mac, RTX, DGX Spark, AMD), budgets up to $30k. 400+ recipes, each linked to its source with a trust level. EN / \u4e2d\u6587 / \u65e5\u672c\u8a9e",
+      "stars": 5,
+      "updated_at": "2026-11-25T22:45:50Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 149294,
+      "updated_at": "2026-11-30T08:11:26Z"
+    }
+  ]
+}
