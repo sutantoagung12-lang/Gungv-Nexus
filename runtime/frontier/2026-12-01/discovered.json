@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-01",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "kestra-io-kestra",
+      "title": "kestra-io/kestra",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kestra-io/kestra",
+      "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+      "stars": 30414,
+      "updated_at": "2026-12-01T15:31:33Z"
+    },
+    {
+      "id": "neox7z-neox-ai",
+      "title": "Neox7z/neox-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Neox7z/neox-ai",
+      "description": "Neox AI \u2014 AI Agent Workstation / AI Harness. Multiplatform desktop & mobile environment for models, agents, tools, MCP, skills, workflows and automation.",
+      "stars": 0,
+      "updated_at": "2026-12-01T15:49:17Z"
+    },
+    {
+      "id": "gatt101-opendual",
+      "title": "Gatt101/OpenDual",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Gatt101/OpenDual",
+      "description": "Open-source personal AI agent for autonomous task execution, live meeting participation, persistent memory, and everyday automation. Your second digital self.",
+      "stars": 0,
+      "updated_at": "2026-12-01T14:12:10Z"
+    },
+    {
+      "id": "portaldj-dj-skills",
+      "title": "portaldj/dj-skills",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/portaldj/dj-skills",
+      "description": "A curated collection of modular AI skills for DJs, music producers, and audio professionals. Empower AI agents with specialized knowledge and workflows for music library management, track analysis, playlist organization, DJ software, music technology, and creative automation.",
+      "stars": 0,
+      "updated_at": "2026-12-01T13:56:35Z"
+    },
+    {
+      "id": "ai-b0ss-windows-bridge-core",
+      "title": "Ai-b0ss/windows-bridge-core",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Ai-b0ss/windows-bridge-core",
+      "description": "Portable Windows Bridge v3 for AI agents: zero-drop WinSock handover, Skill-first desktop & Chrome automation, FlightController MCP, and SHA-verified cold rollback.",
+      "stars": 0,
+      "updated_at": "2026-11-16T01:22:09Z"
+    },
+    {
+      "id": "sitray-anomander",
+      "title": "Sitray/anomander",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Sitray/anomander",
+      "description": "A personal assistant for macOS and Windows that keeps your expenses, uses your tools and acts on your screen, and asks before anything that matters. Local-first, any model.",
+      "stars": 0,
+      "updated_at": "2026-11-28T16:59:06Z"
+    },
+    {
+      "id": "nymajbrwty138-coder-ai-agent-toolkit",
+      "title": "nymajbrwty138-coder/ai-agent-toolkit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nymajbrwty138-coder/ai-agent-toolkit",
+      "description": "A modern collection of reusable tools, prompts, and utilities for building AI agents and LLM applications.",
+      "stars": 0,
+      "updated_at": "2026-12-01T16:01:02Z"
+    },
+    {
+      "id": "marufimtiaz-voice-agent",
+      "title": "marufimtiaz/voice-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/marufimtiaz/voice-agent",
+      "description": "Real-time voice receptionist: VAD, Whisper, LLM tool calls and local TTS over WebSocket (FastAPI)",
+      "stars": 0,
+      "updated_at": "2026-11-25T08:56:17Z"
+    },
+    {
+      "id": "dumbzombies-tool-call-forcing",
+      "title": "dumbzombies/tool-call-forcing",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dumbzombies/tool-call-forcing",
+      "description": "Agent skill: force LLM tool calls in relays/2api - forged from a measured 66%->96% turn + 81 verified sources",
+      "stars": 0,
+      "updated_at": "2026-12-01T15:56:06Z"
+    },
+    {
+      "id": "yannickameur-local-ai-mini-pc-benchmark",
+      "title": "yannickameur/local-ai-mini-pc-benchmark",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yannickameur/local-ai-mini-pc-benchmark",
+      "description": "Reproducible local LLM benchmarks on a sub-400 EUR mini PC: performance, memory, tuning, tool calling and agentic coding.",
+      "stars": 0,
+      "updated_at": "2026-12-01T15:52:17Z"
+    },
+    {
+      "id": "mayf3-openclaw-skills",
+      "title": "mayf3/openclaw-skills",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mayf3/openclaw-skills",
+      "description": "Original, handcrafted OpenClaw AI agent skills \u2014 browser automation, image generation, search, learning framework, and daily utilities",
+      "stars": 2,
+      "updated_at": "2026-07-16T03:38:12Z"
+    },
+    {
+      "id": "debugg-ai-debugg-ai-mcp",
+      "title": "debugg-ai/debugg-ai-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/debugg-ai/debugg-ai-mcp",
+      "description": "Zero-Config, Fully AI-Managed End-to-End Testing for all code gen platforms.",
+      "stars": 69,
+      "updated_at": "2026-11-16T00:02:47Z"
+    },
+    {
+      "id": "amanjozf-agent-arsenal",
+      "title": "AmanJozf/agent-arsenal",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AmanJozf/agent-arsenal",
+      "description": "Curated catalog of high-impact AI coding skills, agent prompt rules, UI design engines, browser automation, and token-saving playbooks.",
+      "stars": 4,
+      "updated_at": "2026-11-23T20:38:02Z"
+    },
+    {
+      "id": "asadulelah-second-brain-os",
+      "title": "Asadulelah/second-brain-os",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Asadulelah/second-brain-os",
+      "description": "A personal AI assistant with a real memory, built on Claude Code and Obsidian. Files your meetings and people, follows up, pulls call transcripts, drives your own browser, builds lead lists. Sets itself up by interviewing you.",
+      "stars": 1,
+      "updated_at": "2026-12-01T15:53:47Z"
+    },
+    {
+      "id": "citrolabs-ego-lite",
+      "title": "citrolabs/ego-lite",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "stars": 25553,
+      "updated_at": "2026-12-01T15:46:34Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-12-01T10:35:38Z"
+    },
+    {
+      "id": "jmiaie-ompa",
+      "title": "jmiaie/ompa",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jmiaie/ompa",
+      "description": "Persistent, citable memory for any AI agent: verbatim markdown vault, temporal knowledge graph and local hybrid search over MCP. R@5 0.981 on LongMemEval-S with 0 LLM calls.",
+      "stars": 3,
+      "updated_at": "2026-11-13T05:28:58Z"
+    },
+    {
+      "id": "mdhabibi-postloom",
+      "title": "mdhabibi/postloom",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mdhabibi/postloom",
+      "description": "Your LinkedIn, remembered. A private, local-first memory of your articles, posts and comments: search, chat, a knowledge graph and reply drafts, with any AI model.",
+      "stars": 0,
+      "updated_at": "2026-11-26T21:04:14Z"
+    },
+    {
+      "id": "helpcode-ai-anythingmcp",
+      "title": "HelpCode-ai/anythingmcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/HelpCode-ai/anythingmcp",
+      "description": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy\u2026) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
+      "stars": 855,
+      "updated_at": "2026-12-01T14:26:59Z"
+    },
+    {
+      "id": "agentbigbrain-tedd",
+      "title": "AgentBigBrain/Tedd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "description": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "stars": 1,
+      "updated_at": "2026-11-11T18:49:57Z"
+    },
+    {
+      "id": "kavyaparmar9-neuroroute",
+      "title": "KavyaParmar9/Neuroroute",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/KavyaParmar9/Neuroroute",
+      "description": " Self-optimizing AI inference router. Builds a per-query execution plan (model tier, reasoning, retrieval, tools, verification), checks confidence, and escalates only when needed. 89% accuracy vs 82% for the best fixed pipeline at ~70% lower cost, all on local models. SNH'26 \u00b7 SNH-AI-02",
+      "stars": 0,
+      "updated_at": "2026-12-01T06:02:49Z"
+    },
+    {
+      "id": "tokenfunplus-cove",
+      "title": "tokenfunplus/cove",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tokenfunplus/cove",
+      "description": "A local-first Mac chat app with on-device history and verifiable AI inference",
+      "stars": 222,
+      "updated_at": "2026-12-01T15:51:59Z"
+    },
+    {
+      "id": "tokenmeter1-tokenmeter",
+      "title": "tokenmeter1/Tokenmeter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tokenmeter1/Tokenmeter",
+      "description": "Mac and Linux dashboard that shows how fast all your local AI inference engines run, how many tokens they process, and what they\u2019d cost in the cloud. Plus Insights, slowdown detector, a Doctor that explains problems, topology views, and more.",
+      "stars": 2,
+      "updated_at": "2026-12-01T02:49:25Z"
+    },
+    {
+      "id": "ghalrym-kadan",
+      "title": "ghalrym/Kadan",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ghalrym/Kadan",
+      "description": "My AI server dashboard allowing me to do local inference from one service rather than having to manage multiple services like ollama / llama.cpp / vllm / comfy ui / FreeToken",
+      "stars": 3,
+      "updated_at": "2026-11-29T06:11:52Z"
+    },
+    {
+      "id": "rkravikr-idea-forge-chatbot",
+      "title": "rkravikr/idea-forge-chatbot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/rkravikr/idea-forge-chatbot",
+      "description": "Local-first AI brainstorming studio (Web + Windows Tauri 2.0/Rust desktop) with SCAMPER & Six Hats lenses, Kanban Idea Boards, interactive Mind Maps, and strict $0 OpenRouter free-tier inference.",
+      "stars": 1,
+      "updated_at": "2026-12-01T15:16:37Z"
+    }
+  ]
+}

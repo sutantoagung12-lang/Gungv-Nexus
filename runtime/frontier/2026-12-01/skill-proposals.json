@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-01",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-kestra-io-kestra",
+      "name": "Explore kestra-io/kestra",
+      "source": "https://github.com/kestra-io/kestra",
+      "problem": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-neox7z-neox-ai",
+      "name": "Explore Neox7z/neox-ai",
+      "source": "https://github.com/Neox7z/neox-ai",
+      "problem": "Neox AI \u2014 AI Agent Workstation / AI Harness. Multiplatform desktop & mobile environment for models, agents, tools, MCP, skills, workflows and automation.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-gatt101-opendual",
+      "name": "Explore Gatt101/OpenDual",
+      "source": "https://github.com/Gatt101/OpenDual",
+      "problem": "Open-source personal AI agent for autonomous task execution, live meeting participation, persistent memory, and everyday automation. Your second digital self.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-portaldj-dj-skills",
+      "name": "Explore portaldj/dj-skills",
+      "source": "https://github.com/portaldj/dj-skills",
+      "problem": "A curated collection of modular AI skills for DJs, music producers, and audio professionals. Empower AI agents with specialized knowledge and workflows for music library management, track analysis, playlist organization, DJ software, music technology, and creative automation.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ai-b0ss-windows-bridge-core",
+      "name": "Explore Ai-b0ss/windows-bridge-core",
+      "source": "https://github.com/Ai-b0ss/windows-bridge-core",
+      "problem": "Portable Windows Bridge v3 for AI agents: zero-drop WinSock handover, Skill-first desktop & Chrome automation, FlightController MCP, and SHA-verified cold rollback.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sitray-anomander",
+      "name": "Explore Sitray/anomander",
+      "source": "https://github.com/Sitray/anomander",
+      "problem": "A personal assistant for macOS and Windows that keeps your expenses, uses your tools and acts on your screen, and asks before anything that matters. Local-first, any model.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nymajbrwty138-coder-ai-agent-toolkit",
+      "name": "Explore nymajbrwty138-coder/ai-agent-toolkit",
+      "source": "https://github.com/nymajbrwty138-coder/ai-agent-toolkit",
+      "problem": "A modern collection of reusable tools, prompts, and utilities for building AI agents and LLM applications.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-marufimtiaz-voice-agent",
+      "name": "Explore marufimtiaz/voice-agent",
+      "source": "https://github.com/marufimtiaz/voice-agent",
+      "problem": "Real-time voice receptionist: VAD, Whisper, LLM tool calls and local TTS over WebSocket (FastAPI)",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dumbzombies-tool-call-forcing",
+      "name": "Explore dumbzombies/tool-call-forcing",
+      "source": "https://github.com/dumbzombies/tool-call-forcing",
+      "problem": "Agent skill: force LLM tool calls in relays/2api - forged from a measured 66%->96% turn + 81 verified sources",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yannickameur-local-ai-mini-pc-benchmark",
+      "name": "Explore yannickameur/local-ai-mini-pc-benchmark",
+      "source": "https://github.com/yannickameur/local-ai-mini-pc-benchmark",
+      "problem": "Reproducible local LLM benchmarks on a sub-400 EUR mini PC: performance, memory, tuning, tool calling and agentic coding.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mayf3-openclaw-skills",
+      "name": "Explore mayf3/openclaw-skills",
+      "source": "https://github.com/mayf3/openclaw-skills",
+      "problem": "Original, handcrafted OpenClaw AI agent skills \u2014 browser automation, image generation, search, learning framework, and daily utilities",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-debugg-ai-debugg-ai-mcp",
+      "name": "Explore debugg-ai/debugg-ai-mcp",
+      "source": "https://github.com/debugg-ai/debugg-ai-mcp",
+      "problem": "Zero-Config, Fully AI-Managed End-to-End Testing for all code gen platforms.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-amanjozf-agent-arsenal",
+      "name": "Explore AmanJozf/agent-arsenal",
+      "source": "https://github.com/AmanJozf/agent-arsenal",
+      "problem": "Curated catalog of high-impact AI coding skills, agent prompt rules, UI design engines, browser automation, and token-saving playbooks.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-asadulelah-second-brain-os",
+      "name": "Explore Asadulelah/second-brain-os",
+      "source": "https://github.com/Asadulelah/second-brain-os",
+      "problem": "A personal AI assistant with a real memory, built on Claude Code and Obsidian. Files your meetings and people, follows up, pulls call transcripts, drives your own browser, builds lead lists. Sets itself up by interviewing you.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-citrolabs-ego-lite",
+      "name": "Explore citrolabs/ego-lite",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "problem": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jmiaie-ompa",
+      "name": "Explore jmiaie/ompa",
+      "source": "https://github.com/jmiaie/ompa",
+      "problem": "Persistent, citable memory for any AI agent: verbatim markdown vault, temporal knowledge graph and local hybrid search over MCP. R@5 0.981 on LongMemEval-S with 0 LLM calls.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mdhabibi-postloom",
+      "name": "Explore mdhabibi/postloom",
+      "source": "https://github.com/mdhabibi/postloom",
+      "problem": "Your LinkedIn, remembered. A private, local-first memory of your articles, posts and comments: search, chat, a knowledge graph and reply drafts, with any AI model.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-helpcode-ai-anythingmcp",
+      "name": "Explore HelpCode-ai/anythingmcp",
+      "source": "https://github.com/HelpCode-ai/anythingmcp",
+      "problem": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy\u2026) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-agentbigbrain-tedd",
+      "name": "Explore AgentBigBrain/Tedd",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "problem": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kavyaparmar9-neuroroute",
+      "name": "Explore KavyaParmar9/Neuroroute",
+      "source": "https://github.com/KavyaParmar9/Neuroroute",
+      "problem": " Self-optimizing AI inference router. Builds a per-query execution plan (model tier, reasoning, retrieval, tools, verification), checks confidence, and escalates only when needed. 89% accuracy vs 82% for the best fixed pipeline at ~70% lower cost, all on local models. SNH'26 \u00b7 SNH-AI-02",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tokenfunplus-cove",
+      "name": "Explore tokenfunplus/cove",
+      "source": "https://github.com/tokenfunplus/cove",
+      "problem": "A local-first Mac chat app with on-device history and verifiable AI inference",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tokenmeter1-tokenmeter",
+      "name": "Explore tokenmeter1/Tokenmeter",
+      "source": "https://github.com/tokenmeter1/Tokenmeter",
+      "problem": "Mac and Linux dashboard that shows how fast all your local AI inference engines run, how many tokens they process, and what they\u2019d cost in the cloud. Plus Insights, slowdown detector, a Doctor that explains problems, topology views, and more.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ghalrym-kadan",
+      "name": "Explore ghalrym/Kadan",
+      "source": "https://github.com/ghalrym/Kadan",
+      "problem": "My AI server dashboard allowing me to do local inference from one service rather than having to manage multiple services like ollama / llama.cpp / vllm / comfy ui / FreeToken",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rkravikr-idea-forge-chatbot",
+      "name": "Explore rkravikr/idea-forge-chatbot",
+      "source": "https://github.com/rkravikr/idea-forge-chatbot",
+      "problem": "Local-first AI brainstorming studio (Web + Windows Tauri 2.0/Rust desktop) with SCAMPER & Six Hats lenses, Kanban Idea Boards, interactive Mind Maps, and strict $0 OpenRouter free-tier inference.",
+      "created_on": "2026-12-01",
+      "policy": "review-before-activation"
+    }
+  ]
+}
