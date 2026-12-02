@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-02",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "getnoyau-noyau",
+      "title": "getnoyau/noyau",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/getnoyau/noyau",
+      "description": "The open-source command center for AI coding agents. Run Claude Code, Codex, Gemini and more with shared memory, agent teams, automations and remote access. Self-hosted.",
+      "stars": 0,
+      "updated_at": "2026-12-02T21:03:47Z"
+    },
+    {
+      "id": "cask-hound-digital-job-search-os",
+      "title": "Cask-Hound-Digital/job-search-os",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Cask-Hound-Digital/job-search-os",
+      "description": "An AI agent playbook for a disciplined job hunt. Built with Muse, portable by design.",
+      "stars": 0,
+      "updated_at": "2026-12-02T18:25:46Z"
+    },
+    {
+      "id": "karibew-crewkit-cli",
+      "title": "karibew/crewkit-cli",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/karibew/crewkit-cli",
+      "description": "Institutional memory and governance for AI-assisted engineering. Give Claude Code your team's context, enforce your standards, and know which agent version did what. CLI-first.",
+      "stars": 2,
+      "updated_at": "2026-10-23T19:54:33Z"
+    },
+    {
+      "id": "marcusquinn-aidevops",
+      "title": "marcusquinn/aidevops",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/marcusquinn/aidevops",
+      "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
+      "stars": 480,
+      "updated_at": "2026-12-02T18:47:21Z"
+    },
+    {
+      "id": "mvanhorn-last30days-skill",
+      "title": "mvanhorn/last30days-skill",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "stars": 79504,
+      "updated_at": "2026-12-02T21:34:05Z"
+    },
+    {
+      "id": "dimfeld-llmutils",
+      "title": "dimfeld/llmutils",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dimfeld/llmutils",
+      "description": "Planning tools for managing coding agents",
+      "stars": 8,
+      "updated_at": "2026-11-11T20:25:25Z"
+    },
+    {
+      "id": "ritankarsaha-agentreplay",
+      "title": "ritankarsaha/AgentReplay",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ritankarsaha/AgentReplay",
+      "description": "Deterministic replay of all tool calls of the AI Agents",
+      "stars": 0,
+      "updated_at": "2026-11-02T06:50:51Z"
+    },
+    {
+      "id": "donkey-development-kit-donkey-development-kit",
+      "title": "Donkey-Development-Kit/donkey-development-kit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Donkey-Development-Kit/donkey-development-kit",
+      "description": "Takes the donkey work out of AI development. Independent Python SDK for MuleSoft Agent Fabric: governed model and MCP tool access, Exchange publishing, user identity, approvals, A2A serving, typed refusals, budget pacing and OpenTelemetry. Keep your framework, without adopting Mule.",
+      "stars": 1,
+      "updated_at": "2026-11-13T11:18:03Z"
+    },
+    {
+      "id": "langgenius-dify",
+      "title": "langgenius/dify",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 162304,
+      "updated_at": "2026-12-02T21:28:27Z"
+    },
+    {
+      "id": "jodo1208-hotel-agent-lab",
+      "title": "JODO1208/hotel-agent-lab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JODO1208/hotel-agent-lab",
+      "description": "An interactive AI Agent laboratory featuring an autonomous hotel receptionist, LangChain, LangGraph, RAG, tool calling, memory and AI workflow visualization.",
+      "stars": 0,
+      "updated_at": "2026-11-30T22:22:18Z"
+    },
+    {
+      "id": "nikships-muse-cli",
+      "title": "nikships/muse-cli",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nikships/muse-cli",
+      "description": "CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.",
+      "stars": 136,
+      "updated_at": "2026-12-02T08:45:19Z"
+    },
+    {
+      "id": "aykutkilic-daw",
+      "title": "aykutkilic/daw",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/aykutkilic/daw",
+      "description": "Browser DAW with multitrack arrangement, piano roll, automation, synths/effects and AI-agent (MCP) control",
+      "stars": 0,
+      "updated_at": "2026-12-02T00:31:05Z"
+    },
+    {
+      "id": "idan-rubin-browserclaw-agent",
+      "title": "idan-rubin/browserclaw-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/idan-rubin/browserclaw-agent",
+      "description": "AI browser automation conductor \u2014 type a prompt, watch it happen live, get a reusable skill",
+      "stars": 11,
+      "updated_at": "2026-12-02T21:29:55Z"
+    },
+    {
+      "id": "samuelalev-control-center",
+      "title": "SamuelAlev/control-center",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SamuelAlev/control-center",
+      "description": "Dispatch and review AI coding agents, hand them disposable VMs to test in, capture and summarize meetings and keep tickets, pipelines and your calendar on one deck. Available on macOS, Windows, Linux, browsers and phone.",
+      "stars": 9,
+      "updated_at": "2026-11-18T09:59:07Z"
+    },
+    {
+      "id": "jb-n8n-n8n-nodes-rpa",
+      "title": "jb-n8n/n8n-nodes-rpa",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jb-n8n/n8n-nodes-rpa",
+      "description": "RPA for self-hosted n8n: browser automation steps that repair themselves with AI, with a person approving every fix. MIT, not an official n8n product.",
+      "stars": 0,
+      "updated_at": "2026-11-10T21:24:29Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Xavier \u2014 Rust vector memory & knowledge graph for AI agents (HTTP/CLI/MCP). Powers SWAL communal context",
+      "stars": 2,
+      "updated_at": "2026-11-15T11:19:39Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-12-01T10:35:38Z"
+    },
+    {
+      "id": "humblemat810-kogwistar",
+      "title": "humblemat810/kogwistar",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/humblemat810/kogwistar",
+      "description": "Graph-native AI substrate for HyperGraphRAG. Knowledge, Workflow orchestration, conversation memory and wisdom are modeled as hypergraphs. Support strong event sourced provenance and replay.",
+      "stars": 23,
+      "updated_at": "2026-10-27T09:43:25Z"
+    },
+    {
+      "id": "iexarchos-brain",
+      "title": "iexarchos/brain",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iexarchos/brain",
+      "description": "Personal AI workspace: a git-tracked knowledge graph shared by subscription agent CLIs (Claude Code, Codex), with Hindsight memory, multi-model council, nightly reflect and Signal access",
+      "stars": 1,
+      "updated_at": "2026-11-27T22:39:10Z"
+    },
+    {
+      "id": "satvikp-coder-aether-desktop-assistant",
+      "title": "satvikp-coder/AETHER-Desktop-Assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/satvikp-coder/AETHER-Desktop-Assistant",
+      "description": "AETHER: a local-first Windows AI personal assistant with offline GGUF inference, voice, safe automation, and a PySide6 tray UI.",
+      "stars": 0,
+      "updated_at": "2026-12-02T12:38:47Z"
+    },
+    {
+      "id": "maur67-ai_and_was_liberty",
+      "title": "maur67/AI_and_WAS_Liberty",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/maur67/AI_and_WAS_Liberty",
+      "description": "This guide presents a Python 3 script that normalizes IBM WebSphere Liberty logs, deduplicates recurring errors using SHA-256 hashes, and runs local Ollama inference with qwen2.5-coder:0.5b to produce concise diagnostic summaries and remediation steps for messages.log and trace.log.",
+      "stars": 0,
+      "updated_at": "2026-12-02T21:33:47Z"
+    },
+    {
+      "id": "jenkinsrobotics-jaegerai",
+      "title": "JenkinsRobotics/JaegerAI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JenkinsRobotics/JaegerAI",
+      "description": "The universal turnkey agentic agent \u2014 local inference, tools, skills, memory, the id/ego persona pipeline, chat/voice/TUI faces, and the client protocol. The Mind. Runs on JaegerOS; headless is a config, not a fork.",
+      "stars": 1,
+      "updated_at": "2026-11-28T02:31:48Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 149650,
+      "updated_at": "2026-12-02T21:11:21Z"
+    },
+    {
+      "id": "mycellios-mycellios",
+      "title": "Mycellios/mycellios",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mycellios/mycellios",
+      "description": "Explore distributed AI inference across connected devices. Open-source tools, a local mock demo, and a two-host setup guide.",
+      "stars": 4,
+      "updated_at": "2026-11-30T17:50:06Z"
+    }
+  ]
+}

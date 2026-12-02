@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-02",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-getnoyau-noyau",
+      "name": "Explore getnoyau/noyau",
+      "source": "https://github.com/getnoyau/noyau",
+      "problem": "The open-source command center for AI coding agents. Run Claude Code, Codex, Gemini and more with shared memory, agent teams, automations and remote access. Self-hosted.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-cask-hound-digital-job-search-os",
+      "name": "Explore Cask-Hound-Digital/job-search-os",
+      "source": "https://github.com/Cask-Hound-Digital/job-search-os",
+      "problem": "An AI agent playbook for a disciplined job hunt. Built with Muse, portable by design.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-karibew-crewkit-cli",
+      "name": "Explore karibew/crewkit-cli",
+      "source": "https://github.com/karibew/crewkit-cli",
+      "problem": "Institutional memory and governance for AI-assisted engineering. Give Claude Code your team's context, enforce your standards, and know which agent version did what. CLI-first.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-marcusquinn-aidevops",
+      "name": "Explore marcusquinn/aidevops",
+      "source": "https://github.com/marcusquinn/aidevops",
+      "problem": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mvanhorn-last30days-skill",
+      "name": "Explore mvanhorn/last30days-skill",
+      "source": "https://github.com/mvanhorn/last30days-skill",
+      "problem": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dimfeld-llmutils",
+      "name": "Explore dimfeld/llmutils",
+      "source": "https://github.com/dimfeld/llmutils",
+      "problem": "Planning tools for managing coding agents",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ritankarsaha-agentreplay",
+      "name": "Explore ritankarsaha/AgentReplay",
+      "source": "https://github.com/ritankarsaha/AgentReplay",
+      "problem": "Deterministic replay of all tool calls of the AI Agents",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-donkey-development-kit-donkey-development-kit",
+      "name": "Explore Donkey-Development-Kit/donkey-development-kit",
+      "source": "https://github.com/Donkey-Development-Kit/donkey-development-kit",
+      "problem": "Takes the donkey work out of AI development. Independent Python SDK for MuleSoft Agent Fabric: governed model and MCP tool access, Exchange publishing, user identity, approvals, A2A serving, typed refusals, budget pacing and OpenTelemetry. Keep your framework, without adopting Mule.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-langgenius-dify",
+      "name": "Explore langgenius/dify",
+      "source": "https://github.com/langgenius/dify",
+      "problem": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jodo1208-hotel-agent-lab",
+      "name": "Explore JODO1208/hotel-agent-lab",
+      "source": "https://github.com/JODO1208/hotel-agent-lab",
+      "problem": "An interactive AI Agent laboratory featuring an autonomous hotel receptionist, LangChain, LangGraph, RAG, tool calling, memory and AI workflow visualization.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nikships-muse-cli",
+      "name": "Explore nikships/muse-cli",
+      "source": "https://github.com/nikships/muse-cli",
+      "problem": "CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-aykutkilic-daw",
+      "name": "Explore aykutkilic/daw",
+      "source": "https://github.com/aykutkilic/daw",
+      "problem": "Browser DAW with multitrack arrangement, piano roll, automation, synths/effects and AI-agent (MCP) control",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-idan-rubin-browserclaw-agent",
+      "name": "Explore idan-rubin/browserclaw-agent",
+      "source": "https://github.com/idan-rubin/browserclaw-agent",
+      "problem": "AI browser automation conductor \u2014 type a prompt, watch it happen live, get a reusable skill",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-samuelalev-control-center",
+      "name": "Explore SamuelAlev/control-center",
+      "source": "https://github.com/SamuelAlev/control-center",
+      "problem": "Dispatch and review AI coding agents, hand them disposable VMs to test in, capture and summarize meetings and keep tickets, pipelines and your calendar on one deck. Available on macOS, Windows, Linux, browsers and phone.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jb-n8n-n8n-nodes-rpa",
+      "name": "Explore jb-n8n/n8n-nodes-rpa",
+      "source": "https://github.com/jb-n8n/n8n-nodes-rpa",
+      "problem": "RPA for self-hosted n8n: browser automation steps that repair themselves with AI, with a person approving every fix. MIT, not an official n8n product.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-southwest-ai-labs-xavier",
+      "name": "Explore southwest-ai-labs/xavier",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "problem": "Xavier \u2014 Rust vector memory & knowledge graph for AI agents (HTTP/CLI/MCP). Powers SWAL communal context",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-etanhey-brainlayer",
+      "name": "Explore EtanHey/brainlayer",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "problem": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-humblemat810-kogwistar",
+      "name": "Explore humblemat810/kogwistar",
+      "source": "https://github.com/humblemat810/kogwistar",
+      "problem": "Graph-native AI substrate for HyperGraphRAG. Knowledge, Workflow orchestration, conversation memory and wisdom are modeled as hypergraphs. Support strong event sourced provenance and replay.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-iexarchos-brain",
+      "name": "Explore iexarchos/brain",
+      "source": "https://github.com/iexarchos/brain",
+      "problem": "Personal AI workspace: a git-tracked knowledge graph shared by subscription agent CLIs (Claude Code, Codex), with Hindsight memory, multi-model council, nightly reflect and Signal access",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-satvikp-coder-aether-desktop-assistant",
+      "name": "Explore satvikp-coder/AETHER-Desktop-Assistant",
+      "source": "https://github.com/satvikp-coder/AETHER-Desktop-Assistant",
+      "problem": "AETHER: a local-first Windows AI personal assistant with offline GGUF inference, voice, safe automation, and a PySide6 tray UI.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-maur67-ai_and_was_liberty",
+      "name": "Explore maur67/AI_and_WAS_Liberty",
+      "source": "https://github.com/maur67/AI_and_WAS_Liberty",
+      "problem": "This guide presents a Python 3 script that normalizes IBM WebSphere Liberty logs, deduplicates recurring errors using SHA-256 hashes, and runs local Ollama inference with qwen2.5-coder:0.5b to produce concise diagnostic summaries and remediation steps for messages.log and trace.log.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jenkinsrobotics-jaegerai",
+      "name": "Explore JenkinsRobotics/JaegerAI",
+      "source": "https://github.com/JenkinsRobotics/JaegerAI",
+      "problem": "The universal turnkey agentic agent \u2014 local inference, tools, skills, memory, the id/ego persona pipeline, chat/voice/TUI faces, and the client protocol. The Mind. Runs on JaegerOS; headless is a config, not a fork.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mycellios-mycellios",
+      "name": "Explore Mycellios/mycellios",
+      "source": "https://github.com/Mycellios/mycellios",
+      "problem": "Explore distributed AI inference across connected devices. Open-source tools, a local mock demo, and a two-host setup guide.",
+      "created_on": "2026-12-02",
+      "policy": "review-before-activation"
+    }
+  ]
+}
