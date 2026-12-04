@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-04",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-engasnm111-lnwjud",
+      "name": "Explore engasnm111/lnwjud",
+      "source": "https://github.com/engasnm111/lnwjud",
+      "problem": "lnwjud \u2014 local AI-agent runtime & MCP gateway (Rust + Tauri, original React UI)",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sharepointdiv-github.io",
+      "name": "Explore SharePointDiv/github.io",
+      "source": "https://github.com/SharePointDiv/github.io",
+      "problem": "Personal portfolio showcasing my work in enterprise AI, AI agents, Microsoft 365, Power Platform, and digital automation.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jcstanghelini-scatto-agente-ia",
+      "name": "Explore jcstanghelini/scatto-agente-ia",
+      "source": "https://github.com/jcstanghelini/scatto-agente-ia",
+      "problem": "Agente de atenci\u00f3n al cliente para Scatto con n8n y Gemini. Proyecto integrador de la carrera AI Automation Avanzado (Coderhouse).",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-apify-apify-mcp-server",
+      "name": "Explore apify/apify-mcp-server",
+      "source": "https://github.com/apify/apify-mcp-server",
+      "problem": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dragonked2-alphacode",
+      "name": "Explore dragonked2/alphacode",
+      "source": "https://github.com/dragonked2/alphacode",
+      "problem": "Free MIT AI coding agent \u2014 no API key needed. Built-in free model, or bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ardihikaru-gaos",
+      "name": "Explore ardihikaru/gaos",
+      "source": "https://github.com/ardihikaru/gaos",
+      "problem": "GAOS \u2014 a graph-native agent operating system: product and task management for AI coding agents, with a design gate, a kanban, and integrations for an AI gateway and QA tools.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-philpaz-recusal",
+      "name": "Explore philpaz/recusal",
+      "source": "https://github.com/philpaz/recusal",
+      "problem": "Deterministic governance for AI agent tool calls in Claude Code, MCP, LangGraph, or any agent loop. Pin approved capabilities, detect drift, and refuse unsafe or unapproved actions before execution. No model in the decision path. On PyPI: https://pypi.org/project/recusal/",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-samestrin-llm-semantic-axi",
+      "name": "Explore samestrin/llm-semantic-axi",
+      "source": "https://github.com/samestrin/llm-semantic-axi",
+      "problem": "Semantic code search for agents. Local embeddings, three stores, TOON output. Extracted from llm-tools.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-voightxyz-router",
+      "name": "Explore Voightxyz/router",
+      "source": "https://github.com/Voightxyz/router",
+      "problem": "Open-source LLM router and gateway: any OpenAI-compatible model in any coding agent or app that speaks the OpenAI or Anthropic API. Format translation, tool-call repair, fallback.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-justintanner-apicity",
+      "name": "Explore justintanner/apicity",
+      "source": "https://github.com/justintanner/apicity",
+      "problem": "TypeScript API and MCP tooling for AI agents, with local schemas, retries, cost estimates, and approval gates.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jb-n8n-n8n-nodes-rpa",
+      "name": "Explore jb-n8n/n8n-nodes-rpa",
+      "source": "https://github.com/jb-n8n/n8n-nodes-rpa",
+      "problem": "RPA for self-hosted n8n: browser automation steps that repair themselves with AI, with a person approving every fix. MIT, not an official n8n product.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-monoes-mono-agent-src",
+      "name": "Explore monoes/mono-agent-src",
+      "source": "https://github.com/monoes/mono-agent-src",
+      "problem": "Mono-agent engine \u2014 workflow automation with social platforms, AI services, and browser automation",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lightpanda-io-browser",
+      "name": "Explore lightpanda-io/browser",
+      "source": "https://github.com/lightpanda-io/browser",
+      "problem": "Lightpanda: the headless browser designed for AI and automation",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-gotti23b-qbit",
+      "name": "Explore Gotti23b/QBIT",
+      "source": "https://github.com/Gotti23b/QBIT",
+      "problem": "QBIT is an AI-powered personal assistant and workspace for web, Windows and Android, featuring AI integrations, device connectivity, automation and a built-in browser.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-aouicher-graphmind",
+      "name": "Explore aouicher/graphmind",
+      "source": "https://github.com/aouicher/graphmind",
+      "problem": "Local-first code intelligence for AI assistants. Turns your codebase into a knowledge graph your AI can query, navigate, and remember. 25 MCP tools.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fahmymohsen777-cmd-devos",
+      "name": "Explore fahmymohsen777-cmd/devos",
+      "source": "https://github.com/fahmymohsen777-cmd/devos",
+      "problem": "DevOS \u2014 the AI operating system for software development. Deterministic scanner, knowledge graph, persistent project memory, and minimal secret-free context packs for any LLM.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaylfc-taosmd",
+      "name": "Explore jaylfc/taosmd",
+      "source": "https://github.com/jaylfc/taosmd",
+      "problem": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-etanhey-brainlayer",
+      "name": "Explore EtanHey/brainlayer",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "problem": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dahai80-fusion-gateway",
+      "name": "Explore dahai80/fusion-gateway",
+      "source": "https://github.com/dahai80/fusion-gateway",
+      "problem": "Fusion-Gateway is a lightweight high-performance API gateway built for local AI model orchestration on macOS. It unifies multi-model access, streamlines inference routing, and optimizes resource scheduling for MLX-based AI workflows.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kvmem-kvmem",
+      "name": "Explore kvmem/kvmem",
+      "source": "https://github.com/kvmem/kvmem",
+      "problem": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-couchbaselabs-ai-gateway-doctor",
+      "name": "Explore couchbaselabs/ai-gateway-doctor",
+      "source": "https://github.com/couchbaselabs/ai-gateway-doctor",
+      "problem": "Checks the AI Gateway behind Capella Model Service inference: cache cluster, gateway node and models, with a CLI and a local web UI (unofficial debugging aid)",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pigeon-home-homing-pigeon",
+      "name": "Explore Pigeon-Home/homing-pigeon",
+      "source": "https://github.com/Pigeon-Home/homing-pigeon",
+      "problem": "Homing Pigeon enables your system to be safely and securely controlled by cloud AI. The runner installs an LLM which provides local inference to make expert privacy and security decisions. All platforms, operating systems and AI vendors are supported. Any issue? Tag @PigeonHome on X.com or email me.",
+      "created_on": "2026-12-04",
+      "policy": "review-before-activation"
+    }
+  ]
+}
