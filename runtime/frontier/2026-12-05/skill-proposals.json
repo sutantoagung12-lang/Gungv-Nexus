@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-05",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-chiragmangaldev3112-agent-playbooks",
+      "name": "Explore chiragmangaldev3112/agent-playbooks",
+      "source": "https://github.com/chiragmangaldev3112/agent-playbooks",
+      "problem": "58 portable playbooks that make AI coding agents reproduce bugs before fixing, test first, and get independently verified. One install for Claude Code, Cursor, Codex, Copilot, Gemini and more.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ezuoju2-maker-minis-agent",
+      "name": "Explore ezuoju2-maker/Minis-Agent",
+      "source": "https://github.com/ezuoju2-maker/Minis-Agent",
+      "problem": "On-device Android AI agent: the model decides, the phone executes (PRoot sandbox, MCP, skills, local memory). Apache-2.0.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-shankaraa-mickey",
+      "name": "Explore Shankaraa/mickey",
+      "source": "https://github.com/Shankaraa/mickey",
+      "problem": "Mickey, the AI Mouse. Mouse + Keyboard + Mic. An open-source agent that uses any app the way you do. Alpha.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-junaidahmeddev-orchestra-ai",
+      "name": "Explore junaidahmeddev/orchestra-ai",
+      "source": "https://github.com/junaidahmeddev/orchestra-ai",
+      "problem": "Open-source, visual node-based tool for building AI automations and multi-agent workflows \u2014 no code required.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dubbi3z-soundkick",
+      "name": "Explore dubbi3z/SoundKick",
+      "source": "https://github.com/dubbi3z/SoundKick",
+      "problem": "Streamer-owned SoundCloud request bot for Kick, packaged as a Chrome MV3 extension plus a local Node companion for. Optional control surface for AI agents and automation via Chrome\u2019s WebMCP API.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-delfin-flow-innervate-rs",
+      "name": "Explore delfin-flow/innervate-rs",
+      "source": "https://github.com/delfin-flow/innervate-rs",
+      "problem": "Rust-native LLM agent loop for your own backend \u2014 model calls, thinking, tool calls, approvals and audited events over the host's own capability registry, so an app needs no external agent harness",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mnstanchev-pi-codemode-kit",
+      "name": "Explore Mnstanchev/pi-codemode-kit",
+      "source": "https://github.com/Mnstanchev/pi-codemode-kit",
+      "problem": "\u26a1 Code Mode / programmatic tool calling for the pi coding agent \u2014 fix the MCP context-window problem: 427 tool schemas \u2192 0 in prompt, 85\u201391% of tool payloads kept out of context, measured per script.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pisethtang-health-policy-rag",
+      "name": "Explore pisethTang/health-policy-rag",
+      "source": "https://github.com/pisethTang/health-policy-rag",
+      "problem": "Unofficial RAG assistant over public SA Health policy directives. Hybrid search, citations, LLM-as-judge evaluation, R statistics, guardrails, MLflow tracing, tool-calling agent and MCP server. Azure OpenAI, FastAPI, Docker.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vi6120-pytracer",
+      "name": "Explore vi6120/pyTracer",
+      "source": "https://github.com/vi6120/pyTracer",
+      "problem": "pyTracer captures what an agent does and replays a past run deterministically, with the model and tool responses held frozen. Re-run a captured failure on any branch and get a clear fixed / still-failing / diverged verdict",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-galiprandi-assistant",
+      "name": "Explore galiprandi/assistant",
+      "source": "https://github.com/galiprandi/assistant",
+      "problem": "Template repository for creating AI agents. Use this template, run setup, and your agent is ready to operate a browser, manage tasks, and maintain session continuity.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sunmughan-conzyx",
+      "name": "Explore sunmughan/Conzyx",
+      "source": "https://github.com/sunmughan/Conzyx",
+      "problem": "Conzyx is an AI mobile IDE for Android: a pocket IDE with a rootless Linux terminal, multi-agent AI coding teams, an AI coding agent, code editor, and on-device Chromium browser automation via CDP. Desktop-class Android IDE with GitHub automation and app factory.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vikalp-sharma-mxcp",
+      "name": "Explore Vikalp-Sharma/MXCP",
+      "source": "https://github.com/Vikalp-Sharma/MXCP",
+      "problem": "Multi-platform Playwright MCP server with 441 browser, frame, network, storage, and desktop automation tools for AI agents across Linux, Windows, and macOS.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-devinosolutions-stealth-chrome-devtools-mcp",
+      "name": "Explore DevinoSolutions/stealth-chrome-devtools-mcp",
+      "source": "https://github.com/DevinoSolutions/stealth-chrome-devtools-mcp",
+      "problem": "Undetectable browser automation for AI agents via MCP. Stealth Chrome DevTools with smart profile management, anti-detection arg filtering, and CDP access.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-humblemat810-kogwistar",
+      "name": "Explore humblemat810/kogwistar",
+      "source": "https://github.com/humblemat810/kogwistar",
+      "problem": "Graph-native AI substrate for HyperGraphRAG. Knowledge, Workflow orchestration, conversation memory and wisdom are modeled as hypergraphs. Support strong event sourced provenance and replay.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-broomstick-ai-ontological-knowledge-graph",
+      "name": "Explore broomstick-ai/ontological-knowledge-graph",
+      "source": "https://github.com/broomstick-ai/ontological-knowledge-graph",
+      "problem": "OKG: an ontological knowledge graph that gives AI agents a simple, shared, drill-down memory",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-etanhey-brainlayer",
+      "name": "Explore EtanHey/brainlayer",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "problem": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hyperb1iss-sibyl",
+      "name": "Explore hyperb1iss/sibyl",
+      "source": "https://github.com/hyperb1iss/sibyl",
+      "problem": "Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by Claude Code, Codex, OpenCode, Cursor, and the agents you build.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-duycaoxyz-duycaoxyz",
+      "name": "Explore duycaoxyz/duycaoxyz",
+      "source": "https://github.com/duycaoxyz/duycaoxyz",
+      "problem": "AI systems, local GPU inference, and enterprise deployment architecture",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-markaboucher61-hash-apex-neural-studio",
+      "name": "Explore markaboucher61-hash/Apex-Neural-Studio",
+      "source": "https://github.com/markaboucher61-hash/Apex-Neural-Studio",
+      "problem": "Local-first AI companion for Windows 10/11 with native GGUF inference, persistent local memory and multilingual interaction.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kishanbishwakarma0-aether-ai",
+      "name": "Explore kishanbishwakarma0/AETHER-AI",
+      "source": "https://github.com/kishanbishwakarma0/AETHER-AI",
+      "problem": "Sovereign private AI workspace featuring hybrid pgvector RRF retrieval, persistent memory graph, and dual local/cloud LLM inference (Ollama + Groq).",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lasshow-strix-halo-llm-lab",
+      "name": "Explore lasshow/strix-halo-llm-lab",
+      "source": "https://github.com/lasshow/strix-halo-llm-lab",
+      "problem": "Cuaderno de laboratorio abierto: inferencia LLM local en mini-PC AMD Strix Halo (Ryzen AI MAX+ 395, 128 GB unificados). Benchmarks reales, cuantizaciones y configuraciones medidas, no estimadas.",
+      "created_on": "2026-12-05",
+      "policy": "review-before-activation"
+    }
+  ]
+}

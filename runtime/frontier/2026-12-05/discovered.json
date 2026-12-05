@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-05",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "chiragmangaldev3112-agent-playbooks",
+      "title": "chiragmangaldev3112/agent-playbooks",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/chiragmangaldev3112/agent-playbooks",
+      "description": "58 portable playbooks that make AI coding agents reproduce bugs before fixing, test first, and get independently verified. One install for Claude Code, Cursor, Codex, Copilot, Gemini and more.",
+      "stars": 10,
+      "updated_at": "2026-12-05T07:27:00Z"
+    },
+    {
+      "id": "ezuoju2-maker-minis-agent",
+      "title": "ezuoju2-maker/Minis-Agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ezuoju2-maker/Minis-Agent",
+      "description": "On-device Android AI agent: the model decides, the phone executes (PRoot sandbox, MCP, skills, local memory). Apache-2.0.",
+      "stars": 0,
+      "updated_at": "2026-12-05T02:20:23Z"
+    },
+    {
+      "id": "shankaraa-mickey",
+      "title": "Shankaraa/mickey",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Shankaraa/mickey",
+      "description": "Mickey, the AI Mouse. Mouse + Keyboard + Mic. An open-source agent that uses any app the way you do. Alpha.",
+      "stars": 0,
+      "updated_at": "2026-12-05T06:36:19Z"
+    },
+    {
+      "id": "junaidahmeddev-orchestra-ai",
+      "title": "junaidahmeddev/orchestra-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/junaidahmeddev/orchestra-ai",
+      "description": "Open-source, visual node-based tool for building AI automations and multi-agent workflows \u2014 no code required.",
+      "stars": 1,
+      "updated_at": "2026-11-11T21:03:34Z"
+    },
+    {
+      "id": "dubbi3z-soundkick",
+      "title": "dubbi3z/SoundKick",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dubbi3z/SoundKick",
+      "description": "Streamer-owned SoundCloud request bot for Kick, packaged as a Chrome MV3 extension plus a local Node companion for. Optional control surface for AI agents and automation via Chrome\u2019s WebMCP API.",
+      "stars": 0,
+      "updated_at": "2026-12-05T07:33:37Z"
+    },
+    {
+      "id": "delfin-flow-innervate-rs",
+      "title": "delfin-flow/innervate-rs",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/delfin-flow/innervate-rs",
+      "description": "Rust-native LLM agent loop for your own backend \u2014 model calls, thinking, tool calls, approvals and audited events over the host's own capability registry, so an app needs no external agent harness",
+      "stars": 0,
+      "updated_at": "2026-12-05T07:41:07Z"
+    },
+    {
+      "id": "mnstanchev-pi-codemode-kit",
+      "title": "Mnstanchev/pi-codemode-kit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mnstanchev/pi-codemode-kit",
+      "description": "\u26a1 Code Mode / programmatic tool calling for the pi coding agent \u2014 fix the MCP context-window problem: 427 tool schemas \u2192 0 in prompt, 85\u201391% of tool payloads kept out of context, measured per script.",
+      "stars": 1,
+      "updated_at": "2026-12-02T10:48:24Z"
+    },
+    {
+      "id": "pisethtang-health-policy-rag",
+      "title": "pisethTang/health-policy-rag",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/pisethTang/health-policy-rag",
+      "description": "Unofficial RAG assistant over public SA Health policy directives. Hybrid search, citations, LLM-as-judge evaluation, R statistics, guardrails, MLflow tracing, tool-calling agent and MCP server. Azure OpenAI, FastAPI, Docker.",
+      "stars": 0,
+      "updated_at": "2026-12-05T07:38:04Z"
+    },
+    {
+      "id": "vi6120-pytracer",
+      "title": "vi6120/pyTracer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vi6120/pyTracer",
+      "description": "pyTracer captures what an agent does and replays a past run deterministically, with the model and tool responses held frozen. Re-run a captured failure on any branch and get a clear fixed / still-failing / diverged verdict",
+      "stars": 1,
+      "updated_at": "2026-11-04T16:40:34Z"
+    },
+    {
+      "id": "galiprandi-assistant",
+      "title": "galiprandi/assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/galiprandi/assistant",
+      "description": "Template repository for creating AI agents. Use this template, run setup, and your agent is ready to operate a browser, manage tasks, and maintain session continuity.",
+      "stars": 0,
+      "updated_at": "2026-11-10T22:29:28Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23615,
+      "updated_at": "2026-12-05T06:59:55Z"
+    },
+    {
+      "id": "sunmughan-conzyx",
+      "title": "sunmughan/Conzyx",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sunmughan/Conzyx",
+      "description": "Conzyx is an AI mobile IDE for Android: a pocket IDE with a rootless Linux terminal, multi-agent AI coding teams, an AI coding agent, code editor, and on-device Chromium browser automation via CDP. Desktop-class Android IDE with GitHub automation and app factory.",
+      "stars": 5,
+      "updated_at": "2026-12-04T23:16:37Z"
+    },
+    {
+      "id": "vikalp-sharma-mxcp",
+      "title": "Vikalp-Sharma/MXCP",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Vikalp-Sharma/MXCP",
+      "description": "Multi-platform Playwright MCP server with 441 browser, frame, network, storage, and desktop automation tools for AI agents across Linux, Windows, and macOS.",
+      "stars": 0,
+      "updated_at": "2026-12-05T06:40:44Z"
+    },
+    {
+      "id": "devinosolutions-stealth-chrome-devtools-mcp",
+      "title": "DevinoSolutions/stealth-chrome-devtools-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/DevinoSolutions/stealth-chrome-devtools-mcp",
+      "description": "Undetectable browser automation for AI agents via MCP. Stealth Chrome DevTools with smart profile management, anti-detection arg filtering, and CDP access.",
+      "stars": 35,
+      "updated_at": "2026-11-22T03:41:08Z"
+    },
+    {
+      "id": "humblemat810-kogwistar",
+      "title": "humblemat810/kogwistar",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/humblemat810/kogwistar",
+      "description": "Graph-native AI substrate for HyperGraphRAG. Knowledge, Workflow orchestration, conversation memory and wisdom are modeled as hypergraphs. Support strong event sourced provenance and replay.",
+      "stars": 23,
+      "updated_at": "2026-10-27T09:43:25Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-12-01T10:35:38Z"
+    },
+    {
+      "id": "broomstick-ai-ontological-knowledge-graph",
+      "title": "broomstick-ai/ontological-knowledge-graph",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/broomstick-ai/ontological-knowledge-graph",
+      "description": "OKG: an ontological knowledge graph that gives AI agents a simple, shared, drill-down memory",
+      "stars": 0,
+      "updated_at": "2026-12-05T06:22:31Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "hyperb1iss-sibyl",
+      "title": "hyperb1iss/sibyl",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hyperb1iss/sibyl",
+      "description": "Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by Claude Code, Codex, OpenCode, Cursor, and the agents you build.",
+      "stars": 71,
+      "updated_at": "2026-11-28T10:23:51Z"
+    },
+    {
+      "id": "duycaoxyz-duycaoxyz",
+      "title": "duycaoxyz/duycaoxyz",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/duycaoxyz/duycaoxyz",
+      "description": "AI systems, local GPU inference, and enterprise deployment architecture",
+      "stars": 0,
+      "updated_at": "2026-12-05T07:39:56Z"
+    },
+    {
+      "id": "markaboucher61-hash-apex-neural-studio",
+      "title": "markaboucher61-hash/Apex-Neural-Studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/markaboucher61-hash/Apex-Neural-Studio",
+      "description": "Local-first AI companion for Windows 10/11 with native GGUF inference, persistent local memory and multilingual interaction.",
+      "stars": 1,
+      "updated_at": "2026-11-29T09:29:50Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 150002,
+      "updated_at": "2026-12-05T07:39:11Z"
+    },
+    {
+      "id": "kishanbishwakarma0-aether-ai",
+      "title": "kishanbishwakarma0/AETHER-AI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kishanbishwakarma0/AETHER-AI",
+      "description": "Sovereign private AI workspace featuring hybrid pgvector RRF retrieval, persistent memory graph, and dual local/cloud LLM inference (Ollama + Groq).",
+      "stars": 0,
+      "updated_at": "2026-12-05T06:42:42Z"
+    },
+    {
+      "id": "lasshow-strix-halo-llm-lab",
+      "title": "lasshow/strix-halo-llm-lab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lasshow/strix-halo-llm-lab",
+      "description": "Cuaderno de laboratorio abierto: inferencia LLM local en mini-PC AMD Strix Halo (Ryzen AI MAX+ 395, 128 GB unificados). Benchmarks reales, cuantizaciones y configuraciones medidas, no estimadas.",
+      "stars": 1,
+      "updated_at": "2026-11-26T09:04:05Z"
+    }
+  ]
+}
