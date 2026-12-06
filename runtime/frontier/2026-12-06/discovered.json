@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-06",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "marcusquinn-aidevops",
+      "title": "marcusquinn/aidevops",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/marcusquinn/aidevops",
+      "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
+      "stars": 482,
+      "updated_at": "2026-12-06T03:14:55Z"
+    },
+    {
+      "id": "jcodesmore-ai-website-cloner-template",
+      "title": "JCodesMore/ai-website-cloner-template",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "description": "Clone any website with one command using AI coding agents",
+      "stars": 40726,
+      "updated_at": "2026-12-06T07:26:20Z"
+    },
+    {
+      "id": "arooba-develops-recipe_roulette",
+      "title": "arooba-develops/RECIPE_ROULETTE",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/arooba-develops/RECIPE_ROULETTE",
+      "description": "Recipe Roulette is an AI-driven cooking assistant that leverages Large Language Models (LLMs), Agentic AI, and intelligent automation to deliver contextual recipe recommendations, interactive cooking assistance, and automated ingredient management.",
+      "stars": 0,
+      "updated_at": "2026-12-06T07:13:15Z"
+    },
+    {
+      "id": "derrors-iphone-control",
+      "title": "Derrors/iphone-control",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Derrors/iphone-control",
+      "description": "Let AI agents control real iPhones & iPads over USB or Wi-Fi (macOS & Linux). Single Rust binary, MCP server + live viewer \u2014 no Xcode, no jailbreak, no Apple ID on iOS 27+.",
+      "stars": 397,
+      "updated_at": "2026-12-06T07:26:05Z"
+    },
+    {
+      "id": "vercel-labs-agent-browser",
+      "title": "vercel-labs/agent-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "stars": 55681,
+      "updated_at": "2026-12-06T07:18:50Z"
+    },
+    {
+      "id": "yoonjw0-pit-droid",
+      "title": "yoonjw0/pit-droid",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yoonjw0/pit-droid",
+      "description": "On-prem LLM inference console with model and GPU telemetry, a context-aware chat agent, paired engine trials, reproducible Autobuild configurations and MCP tools.",
+      "stars": 0,
+      "updated_at": "2026-12-06T07:07:18Z"
+    },
+    {
+      "id": "intfloatjohn-mac-dc",
+      "title": "intfloatjohn/Mac-DC",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/intfloatjohn/Mac-DC",
+      "description": "Native macOS desktop companion (Swift/Metal): Spine & Live2D characters, LLM agent with tools, window perching, schedules",
+      "stars": 0,
+      "updated_at": "2026-12-06T07:25:03Z"
+    },
+    {
+      "id": "haijiawe-hearth",
+      "title": "haijiawe/hearth",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/haijiawe/hearth",
+      "description": "Local-first, auditable coding agent harness in Rust. Append-only event logs, sandboxed tools, recovery, and evidence-gated self-evolution.",
+      "stars": 0,
+      "updated_at": "2026-12-06T07:08:51Z"
+    },
+    {
+      "id": "sathisha-multi-agent-orchestrator",
+      "title": "Sathisha/multi-agent-orchestrator",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Sathisha/multi-agent-orchestrator",
+      "description": "Build multi-agent orchestrator framework with Tools and MCP capabilities",
+      "stars": 1,
+      "updated_at": "2026-02-06T09:48:16Z"
+    },
+    {
+      "id": "wmentor-go-magnetar",
+      "title": "wmentor/go-magnetar",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wmentor/go-magnetar",
+      "description": "An AI smart shell (agent) with integrated tools, skills and an optional knowledge base. Chat with any OpenAI-compatible LLM, use built-in integrations (web search, Confluence, JIRA, GitHub, GitLab and more), index documents and web pages into a local vector database (RAG), and get answers grounded in your own content. MCP server mode is available.",
+      "stars": 31,
+      "updated_at": "2026-12-05T11:38:22Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23620,
+      "updated_at": "2026-12-06T05:57:28Z"
+    },
+    {
+      "id": "aorizondo-opencode-apex",
+      "title": "aorizondo/opencode-apex",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/aorizondo/opencode-apex",
+      "description": "Modular plugin for OpenCode V2 (>= 2.1): secret redaction, RPC callbacks/webhooks/watchers that wake agents, tools.run, AI permission advisor, guard, external browser over CDP",
+      "stars": 0,
+      "updated_at": "2026-10-25T22:30:52Z"
+    },
+    {
+      "id": "sbekti-iphonectl",
+      "title": "sbekti/iphonectl",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sbekti/iphonectl",
+      "description": "Let an AI agent, or you in a browser, see and control an iOS 27+ iPhone over USB or Wi-Fi.",
+      "stars": 0,
+      "updated_at": "2026-12-06T06:49:05Z"
+    },
+    {
+      "id": "gigknkk-create-video-to-execution",
+      "title": "gigknkk-create/video-to-execution",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/gigknkk-create/video-to-execution",
+      "description": "Paste any YouTube tutorial link \u2014 AI agents extract the steps, execute 99% automatically (CLI, browser, Windows desktop UI), and notify you only when human input is required.",
+      "stars": 0,
+      "updated_at": "2026-12-06T06:47:58Z"
+    },
+    {
+      "id": "inite-ai-inite-brain-service",
+      "title": "inite-ai/inite-brain-service",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/inite-ai/inite-brain-service",
+      "description": "Open-source bitemporal knowledge graph \u2014 long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.",
+      "stars": 45,
+      "updated_at": "2026-12-04T17:49:03Z"
+    },
+    {
+      "id": "graphit-labs-graphit-code",
+      "title": "graphit-labs/graphit-code",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/graphit-labs/graphit-code",
+      "description": "The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.",
+      "stars": 0,
+      "updated_at": "2026-11-25T13:15:48Z"
+    },
+    {
+      "id": "robofinsystems-robosystems-app",
+      "title": "RoboFinSystems/robosystems-app",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "description": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "stars": 2,
+      "updated_at": "2026-11-16T18:23:54Z"
+    },
+    {
+      "id": "jwgo-lemory",
+      "title": "jwgo/lemory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jwgo/lemory",
+      "description": "\ud83c\udf4b Local-first memory middleware for your Markdown \u2014 turn your Obsidian vault into memory for any AI (MCP), with Korean-first hybrid retrieval, keyless on-device search, and an interactive knowledge graph.",
+      "stars": 12,
+      "updated_at": "2026-11-16T13:25:54Z"
+    },
+    {
+      "id": "openzync-openzync-core",
+      "title": "openzync/openzync-core",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/openzync/openzync-core",
+      "description": "Backend for OpenZync \u2014 an open-source temporal knowledge graph where facts supersede instead of overwriting. FastAPI, async SQLAlchemy, ARQ workers, hybrid vector + BM25 + graph retrieval. Self-hosted, BYO LLM. AGPL-3.0.",
+      "stars": 2,
+      "updated_at": "2026-11-27T17:29:32Z"
+    },
+    {
+      "id": "alejandrojaramillo87-ai-experiments",
+      "title": "alejandroJaramillo87/ai-experiments",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/alejandroJaramillo87/ai-experiments",
+      "description": "AI infrastructure for local LLM inference, training and mech interp; optimized for RTX 5090 + AMD Ryzen 9950X. ",
+      "stars": 0,
+      "updated_at": "2026-10-19T03:02:17Z"
+    },
+    {
+      "id": "fedrnv-fdemailclassifier",
+      "title": "fedrnv/FDEmailClassifier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fedrnv/FDEmailClassifier",
+      "description": "Open-source multilingual AI email classifier. Rust, Python, C and C++ SDKs planned. Local inference, privacy-first, Apache 2.0 original code.",
+      "stars": 0,
+      "updated_at": "2026-11-21T06:15:24Z"
+    },
+    {
+      "id": "dirtyninja73-phoenix-ai-benchmarks",
+      "title": "dirtyNinja73/Phoenix-AI-Benchmarks",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dirtyNinja73/Phoenix-AI-Benchmarks",
+      "description": "Reproducible, real-world local AI benchmarks on consumer, legacy enterprise and repurposed hardware. Measuring inference performance, context retrieval, agent capabilities, resource utilization and hardware efficiency.",
+      "stars": 0,
+      "updated_at": "2026-12-05T05:27:05Z"
+    },
+    {
+      "id": "mycellios-mycellios",
+      "title": "Mycellios/mycellios",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mycellios/mycellios",
+      "description": "Explore distributed AI inference across connected devices. Open-source tools, a local mock demo, and a two-host setup guide.",
+      "stars": 4,
+      "updated_at": "2026-12-05T08:07:18Z"
+    },
+    {
+      "id": "chefnero2999-omnillm",
+      "title": "chefnero2999/OmniLLM",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/chefnero2999/OmniLLM",
+      "description": "Free, keyless Android AI workspace: instant cloud LLMs (DeepSeek, Qwen, GPT-OSS) + 100% offline local GGUF inference via llama.cpp. Zero accounts, zero API keys, zero telemetry.",
+      "stars": 1,
+      "updated_at": "2026-12-05T11:35:05Z"
+    }
+  ]
+}

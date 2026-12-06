@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-06",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-marcusquinn-aidevops",
+      "name": "Explore marcusquinn/aidevops",
+      "source": "https://github.com/marcusquinn/aidevops",
+      "problem": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jcodesmore-ai-website-cloner-template",
+      "name": "Explore JCodesMore/ai-website-cloner-template",
+      "source": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "problem": "Clone any website with one command using AI coding agents",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-arooba-develops-recipe_roulette",
+      "name": "Explore arooba-develops/RECIPE_ROULETTE",
+      "source": "https://github.com/arooba-develops/RECIPE_ROULETTE",
+      "problem": "Recipe Roulette is an AI-driven cooking assistant that leverages Large Language Models (LLMs), Agentic AI, and intelligent automation to deliver contextual recipe recommendations, interactive cooking assistance, and automated ingredient management.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-derrors-iphone-control",
+      "name": "Explore Derrors/iphone-control",
+      "source": "https://github.com/Derrors/iphone-control",
+      "problem": "Let AI agents control real iPhones & iPads over USB or Wi-Fi (macOS & Linux). Single Rust binary, MCP server + live viewer \u2014 no Xcode, no jailbreak, no Apple ID on iOS 27+.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vercel-labs-agent-browser",
+      "name": "Explore vercel-labs/agent-browser",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "problem": "Browser automation CLI for AI agents",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yoonjw0-pit-droid",
+      "name": "Explore yoonjw0/pit-droid",
+      "source": "https://github.com/yoonjw0/pit-droid",
+      "problem": "On-prem LLM inference console with model and GPU telemetry, a context-aware chat agent, paired engine trials, reproducible Autobuild configurations and MCP tools.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-intfloatjohn-mac-dc",
+      "name": "Explore intfloatjohn/Mac-DC",
+      "source": "https://github.com/intfloatjohn/Mac-DC",
+      "problem": "Native macOS desktop companion (Swift/Metal): Spine & Live2D characters, LLM agent with tools, window perching, schedules",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-haijiawe-hearth",
+      "name": "Explore haijiawe/hearth",
+      "source": "https://github.com/haijiawe/hearth",
+      "problem": "Local-first, auditable coding agent harness in Rust. Append-only event logs, sandboxed tools, recovery, and evidence-gated self-evolution.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sathisha-multi-agent-orchestrator",
+      "name": "Explore Sathisha/multi-agent-orchestrator",
+      "source": "https://github.com/Sathisha/multi-agent-orchestrator",
+      "problem": "Build multi-agent orchestrator framework with Tools and MCP capabilities",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-wmentor-go-magnetar",
+      "name": "Explore wmentor/go-magnetar",
+      "source": "https://github.com/wmentor/go-magnetar",
+      "problem": "An AI smart shell (agent) with integrated tools, skills and an optional knowledge base. Chat with any OpenAI-compatible LLM, use built-in integrations (web search, Confluence, JIRA, GitHub, GitLab and more), index documents and web pages into a local vector database (RAG), and get answers grounded in your own content. MCP server mode is available.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-aorizondo-opencode-apex",
+      "name": "Explore aorizondo/opencode-apex",
+      "source": "https://github.com/aorizondo/opencode-apex",
+      "problem": "Modular plugin for OpenCode V2 (>= 2.1): secret redaction, RPC callbacks/webhooks/watchers that wake agents, tools.run, AI permission advisor, guard, external browser over CDP",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sbekti-iphonectl",
+      "name": "Explore sbekti/iphonectl",
+      "source": "https://github.com/sbekti/iphonectl",
+      "problem": "Let an AI agent, or you in a browser, see and control an iOS 27+ iPhone over USB or Wi-Fi.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-gigknkk-create-video-to-execution",
+      "name": "Explore gigknkk-create/video-to-execution",
+      "source": "https://github.com/gigknkk-create/video-to-execution",
+      "problem": "Paste any YouTube tutorial link \u2014 AI agents extract the steps, execute 99% automatically (CLI, browser, Windows desktop UI), and notify you only when human input is required.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-inite-ai-inite-brain-service",
+      "name": "Explore inite-ai/inite-brain-service",
+      "source": "https://github.com/inite-ai/inite-brain-service",
+      "problem": "Open-source bitemporal knowledge graph \u2014 long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-graphit-labs-graphit-code",
+      "name": "Explore graphit-labs/graphit-code",
+      "source": "https://github.com/graphit-labs/graphit-code",
+      "problem": "The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-robofinsystems-robosystems-app",
+      "name": "Explore RoboFinSystems/robosystems-app",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "problem": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jwgo-lemory",
+      "name": "Explore jwgo/lemory",
+      "source": "https://github.com/jwgo/lemory",
+      "problem": "\ud83c\udf4b Local-first memory middleware for your Markdown \u2014 turn your Obsidian vault into memory for any AI (MCP), with Korean-first hybrid retrieval, keyless on-device search, and an interactive knowledge graph.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-openzync-openzync-core",
+      "name": "Explore openzync/openzync-core",
+      "source": "https://github.com/openzync/openzync-core",
+      "problem": "Backend for OpenZync \u2014 an open-source temporal knowledge graph where facts supersede instead of overwriting. FastAPI, async SQLAlchemy, ARQ workers, hybrid vector + BM25 + graph retrieval. Self-hosted, BYO LLM. AGPL-3.0.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-alejandrojaramillo87-ai-experiments",
+      "name": "Explore alejandroJaramillo87/ai-experiments",
+      "source": "https://github.com/alejandroJaramillo87/ai-experiments",
+      "problem": "AI infrastructure for local LLM inference, training and mech interp; optimized for RTX 5090 + AMD Ryzen 9950X. ",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fedrnv-fdemailclassifier",
+      "name": "Explore fedrnv/FDEmailClassifier",
+      "source": "https://github.com/fedrnv/FDEmailClassifier",
+      "problem": "Open-source multilingual AI email classifier. Rust, Python, C and C++ SDKs planned. Local inference, privacy-first, Apache 2.0 original code.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dirtyninja73-phoenix-ai-benchmarks",
+      "name": "Explore dirtyNinja73/Phoenix-AI-Benchmarks",
+      "source": "https://github.com/dirtyNinja73/Phoenix-AI-Benchmarks",
+      "problem": "Reproducible, real-world local AI benchmarks on consumer, legacy enterprise and repurposed hardware. Measuring inference performance, context retrieval, agent capabilities, resource utilization and hardware efficiency.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mycellios-mycellios",
+      "name": "Explore Mycellios/mycellios",
+      "source": "https://github.com/Mycellios/mycellios",
+      "problem": "Explore distributed AI inference across connected devices. Open-source tools, a local mock demo, and a two-host setup guide.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chefnero2999-omnillm",
+      "name": "Explore chefnero2999/OmniLLM",
+      "source": "https://github.com/chefnero2999/OmniLLM",
+      "problem": "Free, keyless Android AI workspace: instant cloud LLMs (DeepSeek, Qwen, GPT-OSS) + 100% offline local GGUF inference via llama.cpp. Zero accounts, zero API keys, zero telemetry.",
+      "created_on": "2026-12-06",
+      "policy": "review-before-activation"
+    }
+  ]
+}
