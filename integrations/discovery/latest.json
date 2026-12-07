@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "generated_at": "2026-11-30T13:51:59.112051+00:00",
+  "generated_at": "2026-12-07T13:39:51.554731+00:00",
   "source": "GitHub Search API",
   "status": "integrated-metadata-only",
   "added_to_capability_pool": 1,
@@ -98,16 +98,16 @@
   "error": null,
   "candidates": [
     {
-      "repository": "jaywcjlove/awesome-mac",
+      "repository": "stablyai/orca",
       "capability": "discovered",
-      "description": "\uf8ff This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-      "stars": 119899,
-      "forks": 10788,
-      "language": "Swift",
-      "license": "CC0-1.0",
-      "updated_at": "2026-11-30T13:46:59Z",
-      "url": "https://github.com/jaywcjlove/awesome-mac",
-      "score": 1.38485,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 162301,
+      "forks": 10425,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-12-07T13:39:26Z",
+      "url": "https://github.com/stablyai/orca",
+      "score": 1.380313,
       "trust": "untrusted",
       "requires_validation": true
     }

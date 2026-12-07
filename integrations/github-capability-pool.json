@@ -8,7 +8,7 @@
     "auto_install": false,
     "auto_merge_into_pool": true
   },
-  "count": 1220,
+  "count": 1221,
   "repositories": [
     {
       "repository": "langchain-ai/langgraph",
@@ -9707,7 +9707,22 @@
       "trust": "untrusted",
       "requires_validation": true,
       "integration_mode": "metadata-only"
+    },
+    {
+      "repository": "stablyai/orca",
+      "capability": "discovered",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 162301,
+      "forks": 10425,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-12-07T13:39:26Z",
+      "url": "https://github.com/stablyai/orca",
+      "score": 1.380313,
+      "trust": "untrusted",
+      "requires_validation": true,
+      "integration_mode": "metadata-only"
     }
   ],
-  "last_update": "2026-11-30"
+  "last_update": "2026-12-07"
 }
