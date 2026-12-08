@@ -1,0 +1,29 @@
+# Daily Frontier — 2026-12-08
+
+Discovered nodes: 24
+
+## Nodes
+- [Veriklar-Nexus/QuantVex](https://github.com/Veriklar-Nexus/QuantVex) — Pre-alpha Python platform exploring modular AI agents, intent-driven workflows and multi-agent systems.
+- [sabbirhasan2304-sys/ai-video-editor](https://github.com/sabbirhasan2304-sys/ai-video-editor) — Open-source AI video editor: an MCP server + timeline UI that lets Claude and other agents cut, caption, zoom, grade and export real video with ffmpeg. Local, MIT, no paid dependency.
+- [trhariharasudhan/Grandpa](https://github.com/trhariharasudhan/Grandpa) — Grandpa is a local-first personal AI assistant powered by Ollama, agents, voice/text controls, and full Windows automation.
+- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- [harsh8050/opspilot-ai](https://github.com/harsh8050/opspilot-ai) — Multi-agent AI business command center: Claude Agent SDK supervisor + Sales/Finance/Support/Analytics agents over MCP, human approval, n8n automation, FastAPI + React
+- [monireamini/agent-console](https://github.com/monireamini/agent-console) — Next.js UI for LLM agents: token streaming, cancellation, tool calls and traces
+- [holy-kau/one-man-army](https://github.com/holy-kau/one-man-army) — Own your AI agent team and your files. A free, runtime neutral starter kit for any AI tool.
+- [launchapp-dev/awesome-ai-coding-tools](https://github.com/launchapp-dev/awesome-ai-coding-tools) — A curated list of AI-powered coding tools — editors, agents, code review, testing, CLI tools, and more.
+- [CallSohail/openwebu-work](https://github.com/CallSohail/openwebu-work) — Production-ready Open WebUI extensions, including Tools, Filters, Pipes, Actions, and Events for agent workflows, RAG, learning, automation, and model enhancement.
+- [Starlight-Unit-Studio/CoreAI-TCI-Interface](https://github.com/Starlight-Unit-Studio/CoreAI-TCI-Interface) — CoreAI: TCI Interface is a free, self-hosted, CPU-first agentic AI platform by Starlight Unit Studios. Supports local Ollama, Ollama Cloud and OpenAI-compatible APIs. Features Mara Thorne, browser automation, Deep Research, skills, RAG-Lite, persistent memory, chat compaction, multimodal tools and isolated development workspaces.
+- [AnkitSangode/ForgeAI](https://github.com/AnkitSangode/ForgeAI) — An autonomous AI software engineering platform powered by LangGraph and specialized agents for planning, research, coding, and code review, with MCP, Playwright browser automation, E2B sandbox execution, FastAPI, and Next.js.
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation
+- [Mmore35/phantab](https://github.com/Mmore35/phantab) — Fast, lightweight MCP browser server in Rust. Lets AI agents (Claude Code, Codex, any MCP client) use your own signed-in Chrome in hidden windows: no debugging port, no copied profile, compact token-cheap output. Windows and macOS.
+- [moretea-labs/forge](https://github.com/moretea-labs/forge) — Local-first, model-agnostic MCP execution runtime for AI assistants — permission-scoped computer use, code, browser automation, and recoverable workflows.
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [MrPeppersDev/agent-infrastructure-landscape](https://github.com/MrPeppersDev/agent-infrastructure-landscape) — AI agent memory & infrastructure landscape — comparative catalog of 912 systems × 68 columns covering memory layers, agent frameworks, runtimes, vector stores, knowledge graphs, MCP servers, benchmarks. Searchable with typed edges, lineages, citations.
+- [azzammohammadalazzam4-maker/MI-Memory](https://github.com/azzammohammadalazzam4-maker/MI-Memory) — Permanent AI memory engine - local-first persistent memory infrastructure for AI agents (knowledge graph, MCP, RAG)
+- [Vibhakash/COGNIMESH-A-Provenance-Driven-Knowledge-Graph-for-Evolving-AI-Memory](https://github.com/Vibhakash/COGNIMESH-A-Provenance-Driven-Knowledge-Graph-for-Evolving-AI-Memory) — 
+- [doobidoo/mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) — Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.
+- [iu8lmc/spartacus-ai](https://github.com/iu8lmc/spartacus-ai) — Spartacus AI: local MoE inference on an 8 GB GPU, a llama.cpp fork with measurements (non-commercial)
+- [Alper-YLMZ/NOMA](https://github.com/Alper-YLMZ/NOMA) — Open-source adaptive local AI assistant. Intelligent model selection, hardware-aware inference, and personalised performance.
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+- [tetherto/qvac](https://github.com/tetherto/qvac) — Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.
+- [Pigeon-Home/homing-pigeon](https://github.com/Pigeon-Home/homing-pigeon) — Homing Pigeon enables your system to be safely and securely controlled by cloud AI. The runner installs an LLM which provides local inference to make expert privacy and security decisions. All platforms, operating systems and AI vendors are supported. Any issue? Tag @PigeonHome on X.com or email me.

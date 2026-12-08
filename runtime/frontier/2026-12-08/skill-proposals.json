@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-08",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-veriklar-nexus-quantvex",
+      "name": "Explore Veriklar-Nexus/QuantVex",
+      "source": "https://github.com/Veriklar-Nexus/QuantVex",
+      "problem": "Pre-alpha Python platform exploring modular AI agents, intent-driven workflows and multi-agent systems.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sabbirhasan2304-sys-ai-video-editor",
+      "name": "Explore sabbirhasan2304-sys/ai-video-editor",
+      "source": "https://github.com/sabbirhasan2304-sys/ai-video-editor",
+      "problem": "Open-source AI video editor: an MCP server + timeline UI that lets Claude and other agents cut, caption, zoom, grade and export real video with ffmpeg. Local, MIT, no paid dependency.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-trhariharasudhan-grandpa",
+      "name": "Explore trhariharasudhan/Grandpa",
+      "source": "https://github.com/trhariharasudhan/Grandpa",
+      "problem": "Grandpa is a local-first personal AI assistant powered by Ollama, agents, voice/text controls, and full Windows automation.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-langgenius-dify",
+      "name": "Explore langgenius/dify",
+      "source": "https://github.com/langgenius/dify",
+      "problem": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-harsh8050-opspilot-ai",
+      "name": "Explore harsh8050/opspilot-ai",
+      "source": "https://github.com/harsh8050/opspilot-ai",
+      "problem": "Multi-agent AI business command center: Claude Agent SDK supervisor + Sales/Finance/Support/Analytics agents over MCP, human approval, n8n automation, FastAPI + React",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-monireamini-agent-console",
+      "name": "Explore monireamini/agent-console",
+      "source": "https://github.com/monireamini/agent-console",
+      "problem": "Next.js UI for LLM agents: token streaming, cancellation, tool calls and traces",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-holy-kau-one-man-army",
+      "name": "Explore holy-kau/one-man-army",
+      "source": "https://github.com/holy-kau/one-man-army",
+      "problem": "Own your AI agent team and your files. A free, runtime neutral starter kit for any AI tool.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-launchapp-dev-awesome-ai-coding-tools",
+      "name": "Explore launchapp-dev/awesome-ai-coding-tools",
+      "source": "https://github.com/launchapp-dev/awesome-ai-coding-tools",
+      "problem": "A curated list of AI-powered coding tools \u2014 editors, agents, code review, testing, CLI tools, and more.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-callsohail-openwebu-work",
+      "name": "Explore CallSohail/openwebu-work",
+      "source": "https://github.com/CallSohail/openwebu-work",
+      "problem": "Production-ready Open WebUI extensions, including Tools, Filters, Pipes, Actions, and Events for agent workflows, RAG, learning, automation, and model enhancement.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-starlight-unit-studio-coreai-tci-interface",
+      "name": "Explore Starlight-Unit-Studio/CoreAI-TCI-Interface",
+      "source": "https://github.com/Starlight-Unit-Studio/CoreAI-TCI-Interface",
+      "problem": "CoreAI: TCI Interface is a free, self-hosted, CPU-first agentic AI platform by Starlight Unit Studios. Supports local Ollama, Ollama Cloud and OpenAI-compatible APIs. Features Mara Thorne, browser automation, Deep Research, skills, RAG-Lite, persistent memory, chat compaction, multimodal tools and isolated development workspaces.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ankitsangode-forgeai",
+      "name": "Explore AnkitSangode/ForgeAI",
+      "source": "https://github.com/AnkitSangode/ForgeAI",
+      "problem": "An autonomous AI software engineering platform powered by LangGraph and specialized agents for planning, research, coding, and code review, with MCP, Playwright browser automation, E2B sandbox execution, FastAPI, and Next.js.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lightpanda-io-browser",
+      "name": "Explore lightpanda-io/browser",
+      "source": "https://github.com/lightpanda-io/browser",
+      "problem": "Lightpanda: the headless browser designed for AI and automation",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mmore35-phantab",
+      "name": "Explore Mmore35/phantab",
+      "source": "https://github.com/Mmore35/phantab",
+      "problem": "Fast, lightweight MCP browser server in Rust. Lets AI agents (Claude Code, Codex, any MCP client) use your own signed-in Chrome in hidden windows: no debugging port, no copied profile, compact token-cheap output. Windows and macOS.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-moretea-labs-forge",
+      "name": "Explore moretea-labs/forge",
+      "source": "https://github.com/moretea-labs/forge",
+      "problem": "Local-first, model-agnostic MCP execution runtime for AI assistants \u2014 permission-scoped computer use, code, browser automation, and recoverable workflows.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mrpeppersdev-agent-infrastructure-landscape",
+      "name": "Explore MrPeppersDev/agent-infrastructure-landscape",
+      "source": "https://github.com/MrPeppersDev/agent-infrastructure-landscape",
+      "problem": "AI agent memory & infrastructure landscape \u2014 comparative catalog of 912 systems \u00d7 68 columns covering memory layers, agent frameworks, runtimes, vector stores, knowledge graphs, MCP servers, benchmarks. Searchable with typed edges, lineages, citations.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-azzammohammadalazzam4-maker-mi-memory",
+      "name": "Explore azzammohammadalazzam4-maker/MI-Memory",
+      "source": "https://github.com/azzammohammadalazzam4-maker/MI-Memory",
+      "problem": "Permanent AI memory engine - local-first persistent memory infrastructure for AI agents (knowledge graph, MCP, RAG)",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vibhakash-cognimesh-a-provenance-driven-knowledge-graph-for-evolving-ai-memory",
+      "name": "Explore Vibhakash/COGNIMESH-A-Provenance-Driven-Knowledge-Graph-for-Evolving-AI-Memory",
+      "source": "https://github.com/Vibhakash/COGNIMESH-A-Provenance-Driven-Knowledge-Graph-for-Evolving-AI-Memory",
+      "problem": "",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-doobidoo-mcp-memory-service",
+      "name": "Explore doobidoo/mcp-memory-service",
+      "source": "https://github.com/doobidoo/mcp-memory-service",
+      "problem": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-iu8lmc-spartacus-ai",
+      "name": "Explore iu8lmc/spartacus-ai",
+      "source": "https://github.com/iu8lmc/spartacus-ai",
+      "problem": "Spartacus AI: local MoE inference on an 8 GB GPU, a llama.cpp fork with measurements (non-commercial)",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-alper-ylmz-noma",
+      "name": "Explore Alper-YLMZ/NOMA",
+      "source": "https://github.com/Alper-YLMZ/NOMA",
+      "problem": "Open-source adaptive local AI assistant. Intelligent model selection, hardware-aware inference, and personalised performance.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tetherto-qvac",
+      "name": "Explore tetherto/qvac",
+      "source": "https://github.com/tetherto/qvac",
+      "problem": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pigeon-home-homing-pigeon",
+      "name": "Explore Pigeon-Home/homing-pigeon",
+      "source": "https://github.com/Pigeon-Home/homing-pigeon",
+      "problem": "Homing Pigeon enables your system to be safely and securely controlled by cloud AI. The runner installs an LLM which provides local inference to make expert privacy and security decisions. All platforms, operating systems and AI vendors are supported. Any issue? Tag @PigeonHome on X.com or email me.",
+      "created_on": "2026-12-08",
+      "policy": "review-before-activation"
+    }
+  ]
+}
