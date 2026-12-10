@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-10",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-tarun450-ai-creator-agent",
+      "name": "Explore Tarun450/AI-creator-agent",
+      "source": "https://github.com/Tarun450/AI-creator-agent",
+      "problem": "An AI-powered n8n workflow that researches emerging technologies, discovers useful GitHub projects, curates educational content, and publishes quality-controlled posts to X using a human-like creator persona.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-xhkbasharat-sheikh-ai",
+      "name": "Explore Xhkbasharat/SHEIKH-AI",
+      "source": "https://github.com/Xhkbasharat/SHEIKH-AI",
+      "problem": "SHEIKH AI is a next-generation personal AI assistant powered by Google Gemini. Combining voice interaction, smart automation, specialized AI agents, Living Earth visualization, and connected services into one futuristic command center. \u26a1 Think Beyond. Connect Everything. Act Intelligently.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-caesar1486-minebbs-agent-automation",
+      "name": "Explore Caesar1486/minebbs-agent-automation",
+      "source": "https://github.com/Caesar1486/minebbs-agent-automation",
+      "problem": "Automation guide and reusable browser-automation snippets for operating a MineBBS resource site from an AI Agent session.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-shikanime-labs-skills",
+      "name": "Explore shikanime-labs/skills",
+      "source": "https://github.com/shikanime-labs/skills",
+      "problem": "A curated catalog of self-improved agent skills for Hermes and compatible agents",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-haroon-sajid-haroon-sajid",
+      "name": "Explore haroon-sajid/haroon-sajid",
+      "source": "https://github.com/haroon-sajid/haroon-sajid",
+      "problem": "GitHub profile of Haroon Sajid, AI Automation Engineer and Full-Stack Developer. n8n, Make.com, GoHighLevel, AI agents and voice agents.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-qte77-ai-agents-research",
+      "name": "Explore qte77/ai-agents-research",
+      "source": "https://github.com/qte77/ai-agents-research",
+      "problem": "Field research and feature analysis for AI coding agents \u2014 sandboxing, orchestration, plugins, community tooling, SDLC patterns.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-trustwebmaster-agentic-mortgage-underwriting",
+      "name": "Explore trustwebmaster/agentic-mortgage-underwriting",
+      "source": "https://github.com/trustwebmaster/agentic-mortgage-underwriting",
+      "problem": "Multi-agent AI mortgage underwriting: LangGraph supervisor, MCP tools, A2A critic, RAG, human-in-the-loop and DeepEval",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-trustwebmaster-sentinel-finance-guardrail-agent",
+      "name": "Explore trustwebmaster/sentinel-finance-guardrail-agent",
+      "source": "https://github.com/trustwebmaster/sentinel-finance-guardrail-agent",
+      "problem": "Autonomous investment research agent: LangGraph + MCP tools, RAG and dual-layer responsible-AI guardrails",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-telesherpa-skill-telesherpa-com",
+      "name": "Explore telesherpa/skill-telesherpa-com",
+      "source": "https://github.com/telesherpa/skill-telesherpa-com",
+      "problem": "Agent skill for the Telesherpa Ontology Platform \u2014 MCP tool guide, best practices, feature reference",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-scrapeunblocker-scrapeunblocker-mcp-remote",
+      "name": "Explore ScrapeUnblocker/scrapeunblocker-mcp-remote",
+      "source": "https://github.com/ScrapeUnblocker/scrapeunblocker-mcp-remote",
+      "problem": "Hosted MCP server for AI agents in ChatGPT, Claude and Cursor: web search, any web page as clean Markdown, HTML or structured JSON, and ready-made tools for Amazon, Google Maps, YouTube, Zillow and 100+ sites. Sign in with your ScrapeUnblocker account or use an API key.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-heraldgranary82-mcgraw-hill-smartbook-ai",
+      "name": "Explore HeraldGranary82/mcgraw-hill-smartbook-ai",
+      "source": "https://github.com/HeraldGranary82/mcgraw-hill-smartbook-ai",
+      "problem": "McGraw-Hill SmartBook AI refers to both the adaptive learning engine inside McGraw-Hill's Connect digital education platform\u2014which dynamically tailors textbook readings and formative assessments to student proficiency\u2014and third-party browser extensions or OCR-to-LLM scripts that automatically extract and answer SmartBook quiz questions.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lightpanda-io-browser",
+      "name": "Explore lightpanda-io/browser",
+      "source": "https://github.com/lightpanda-io/browser",
+      "problem": "Lightpanda: the headless browser designed for AI and automation",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-bromaapp-broma-release",
+      "name": "Explore bromaapp/broma-release",
+      "source": "https://github.com/bromaapp/broma-release",
+      "problem": "Desktop app for AI browser automation - build workflows by drag-and-drop or with an AI agent, then run them across many browser profiles, proxies, and schedules",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-codara-solutions-codara-studio",
+      "name": "Explore Codara-Solutions/codara-studio",
+      "source": "https://github.com/Codara-Solutions/codara-studio",
+      "problem": "Codara Studio by Codara Solutions: desktop control surface for supervising AI coding agents. Terminals, runs, automations, and a built-in browser Preview.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-graphit-labs-graphit-code",
+      "name": "Explore graphit-labs/graphit-code",
+      "source": "https://github.com/graphit-labs/graphit-code",
+      "problem": "The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kraft87-synapse",
+      "name": "Explore kraft87/synapse",
+      "source": "https://github.com/kraft87/synapse",
+      "problem": "Self-hosted long-term memory for AI coding agents \u2014 episodic store, knowledge graph, and MCP server.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sunormesky-max-epicode",
+      "name": "Explore sunormesky-max/epicode",
+      "source": "https://github.com/sunormesky-max/epicode",
+      "problem": "Epicode - AI Memory Operating System. Spatial AI memory with knowledge graph, MCP integration, and auto-defense.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lcswolf-orinoco-ai",
+      "name": "Explore lcswolf/orinoco-ai",
+      "source": "https://github.com/lcswolf/orinoco-ai",
+      "problem": "A self-hosted personal AI assistant with local inference, persistent memory, Discord integration and web research.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-cvcingcvc-code-personal-compute-lab",
+      "name": "Explore cvcingcvc-code/Personal-Compute-Lab",
+      "source": "https://github.com/cvcingcvc-code/Personal-Compute-Lab",
+      "problem": "A personal computing lab exploring local GPU capabilities, CPU/GPU performance, AI inference, image processing, and hardware acceleration through hands-on experiments.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-verabykova201504-maker-torrai",
+      "name": "Explore verabykova201504-maker/TorrAi",
+      "source": "https://github.com/verabykova201504-maker/TorrAi",
+      "problem": "Torrent-style P2P distribution and distributed inference for local AI models: GGUF/llama.cpp, DHT layer discovery, Ed25519 trust, hybrid LAN+Internet networking, RAM/HDD layer cache, PySide6 uTorrent-like UI, OpenAI-compatible API. \u0420\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0451\u043d\u043d\u043e\u0435 \u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435 \u0438 \u0437\u0430\u043f\u0443\u0441\u043a \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u044b\u0445 \u0418\u0418-\u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u0432 \u0441\u0442\u0438\u043b\u0435 BitTorrent.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tetherto-qvac",
+      "name": "Explore tetherto/qvac",
+      "source": "https://github.com/tetherto/qvac",
+      "problem": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-timfromhcs-hcsuda",
+      "name": "Explore timfromhcs/HCSUDA",
+      "source": "https://github.com/timfromhcs/HCSUDA",
+      "problem": "Portable Vulkan 1.4 & CPU AVX2/FMA GPU Compute Runtime \u00b7 From-Scratch Dense & MoE Training \u00b7 Local AI Inference & Agentic CLI",
+      "created_on": "2026-12-10",
+      "policy": "review-before-activation"
+    }
+  ]
+}

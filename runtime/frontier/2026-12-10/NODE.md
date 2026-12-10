@@ -1,0 +1,28 @@
+# Daily Frontier — 2026-12-10
+
+Discovered nodes: 23
+
+## Nodes
+- [Tarun450/AI-creator-agent](https://github.com/Tarun450/AI-creator-agent) — An AI-powered n8n workflow that researches emerging technologies, discovers useful GitHub projects, curates educational content, and publishes quality-controlled posts to X using a human-like creator persona.
+- [Xhkbasharat/SHEIKH-AI](https://github.com/Xhkbasharat/SHEIKH-AI) — SHEIKH AI is a next-generation personal AI assistant powered by Google Gemini. Combining voice interaction, smart automation, specialized AI agents, Living Earth visualization, and connected services into one futuristic command center. ⚡ Think Beyond. Connect Everything. Act Intelligently.
+- [Caesar1486/minebbs-agent-automation](https://github.com/Caesar1486/minebbs-agent-automation) — Automation guide and reusable browser-automation snippets for operating a MineBBS resource site from an AI Agent session.
+- [shikanime-labs/skills](https://github.com/shikanime-labs/skills) — A curated catalog of self-improved agent skills for Hermes and compatible agents
+- [haroon-sajid/haroon-sajid](https://github.com/haroon-sajid/haroon-sajid) — GitHub profile of Haroon Sajid, AI Automation Engineer and Full-Stack Developer. n8n, Make.com, GoHighLevel, AI agents and voice agents.
+- [qte77/ai-agents-research](https://github.com/qte77/ai-agents-research) — Field research and feature analysis for AI coding agents — sandboxing, orchestration, plugins, community tooling, SDLC patterns.
+- [trustwebmaster/agentic-mortgage-underwriting](https://github.com/trustwebmaster/agentic-mortgage-underwriting) — Multi-agent AI mortgage underwriting: LangGraph supervisor, MCP tools, A2A critic, RAG, human-in-the-loop and DeepEval
+- [trustwebmaster/sentinel-finance-guardrail-agent](https://github.com/trustwebmaster/sentinel-finance-guardrail-agent) — Autonomous investment research agent: LangGraph + MCP tools, RAG and dual-layer responsible-AI guardrails
+- [telesherpa/skill-telesherpa-com](https://github.com/telesherpa/skill-telesherpa-com) — Agent skill for the Telesherpa Ontology Platform — MCP tool guide, best practices, feature reference
+- [ScrapeUnblocker/scrapeunblocker-mcp-remote](https://github.com/ScrapeUnblocker/scrapeunblocker-mcp-remote) — Hosted MCP server for AI agents in ChatGPT, Claude and Cursor: web search, any web page as clean Markdown, HTML or structured JSON, and ready-made tools for Amazon, Google Maps, YouTube, Zillow and 100+ sites. Sign in with your ScrapeUnblocker account or use an API key.
+- [HeraldGranary82/mcgraw-hill-smartbook-ai](https://github.com/HeraldGranary82/mcgraw-hill-smartbook-ai) — McGraw-Hill SmartBook AI refers to both the adaptive learning engine inside McGraw-Hill's Connect digital education platform—which dynamically tailors textbook readings and formative assessments to student proficiency—and third-party browser extensions or OCR-to-LLM scripts that automatically extract and answer SmartBook quiz questions.
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation
+- [bromaapp/broma-release](https://github.com/bromaapp/broma-release) — Desktop app for AI browser automation - build workflows by drag-and-drop or with an AI agent, then run them across many browser profiles, proxies, and schedules
+- [Codara-Solutions/codara-studio](https://github.com/Codara-Solutions/codara-studio) — Codara Studio by Codara Solutions: desktop control surface for supervising AI coding agents. Terminals, runs, automations, and a built-in browser Preview.
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [graphit-labs/graphit-code](https://github.com/graphit-labs/graphit-code) — The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.
+- [kraft87/synapse](https://github.com/kraft87/synapse) — Self-hosted long-term memory for AI coding agents — episodic store, knowledge graph, and MCP server.
+- [sunormesky-max/epicode](https://github.com/sunormesky-max/epicode) — Epicode - AI Memory Operating System. Spatial AI memory with knowledge graph, MCP integration, and auto-defense.
+- [lcswolf/orinoco-ai](https://github.com/lcswolf/orinoco-ai) — A self-hosted personal AI assistant with local inference, persistent memory, Discord integration and web research.
+- [cvcingcvc-code/Personal-Compute-Lab](https://github.com/cvcingcvc-code/Personal-Compute-Lab) — A personal computing lab exploring local GPU capabilities, CPU/GPU performance, AI inference, image processing, and hardware acceleration through hands-on experiments.
+- [verabykova201504-maker/TorrAi](https://github.com/verabykova201504-maker/TorrAi) — Torrent-style P2P distribution and distributed inference for local AI models: GGUF/llama.cpp, DHT layer discovery, Ed25519 trust, hybrid LAN+Internet networking, RAM/HDD layer cache, PySide6 uTorrent-like UI, OpenAI-compatible API. Распределённое хранение и запуск локальных ИИ-моделей в стиле BitTorrent.
+- [tetherto/qvac](https://github.com/tetherto/qvac) — Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.
+- [timfromhcs/HCSUDA](https://github.com/timfromhcs/HCSUDA) — Portable Vulkan 1.4 & CPU AVX2/FMA GPU Compute Runtime · From-Scratch Dense & MoE Training · Local AI Inference & Agentic CLI
