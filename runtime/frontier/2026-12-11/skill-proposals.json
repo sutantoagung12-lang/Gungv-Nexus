@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-11",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-andriikasian-ai-engineering-lab",
+      "name": "Explore AndriiKasian/ai-engineering-lab",
+      "source": "https://github.com/AndriiKasian/ai-engineering-lab",
+      "problem": "AI Knowledge & Research Assistant featuring advanced RAG, agentic workflows, MCP, evaluations, AI security, and AI coding automation.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-callstack-agent-device",
+      "name": "Explore callstack/agent-device",
+      "source": "https://github.com/callstack/agent-device",
+      "problem": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-build-with-shivam-azure-platform-engineering-toolkit",
+      "name": "Explore build-with-shivam/azure-platform-engineering-toolkit",
+      "source": "https://github.com/build-with-shivam/azure-platform-engineering-toolkit",
+      "problem": "An open-source toolkit for Azure platform engineering, infrastructure automation, Azure DevOps, governance, cloud operations and agentic AI.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-shikanime-labs-skills",
+      "name": "Explore shikanime-labs/skills",
+      "source": "https://github.com/shikanime-labs/skills",
+      "problem": "A curated catalog of self-improved agent skills for Hermes and compatible agents",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-boscariol-boscariol",
+      "name": "Explore Boscariol/Boscariol",
+      "source": "https://github.com/Boscariol/Boscariol",
+      "problem": "Profile README \u2014 AI agents \u00b7 automation \u00b7 systems",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-artithera-agenthera",
+      "name": "Explore Artithera/Agenthera",
+      "source": "https://github.com/Artithera/Agenthera",
+      "problem": "Agenthera is a high performance, local first LLM agent application written in Rust, designed for autonomous task execution, intelligent tool integration, efficient inference, and extensible AI workflows.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-luana-ns-editais-agent",
+      "name": "Explore Luana-ns/editais-agent",
+      "source": "https://github.com/Luana-ns/editais-agent",
+      "problem": "LLM agent that extracts and validates data from Brazilian public procurement notices (editais), with MCP tools and golden-set evals gating every PR.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ykb-svg-agentic-ai-coreconcepts",
+      "name": "Explore ykb-svg/agentic-ai-coreconcepts",
+      "source": "https://github.com/ykb-svg/agentic-ai-coreconcepts",
+      "problem": "Understand how Agentic AI systems work by learning the core concepts of LLMs, agents, tools, and reasoning loops",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-klarkxy-margo",
+      "name": "Explore klarkxy/margo",
+      "source": "https://github.com/klarkxy/margo",
+      "problem": "Local-first AI code review agent for git diffs and GitHub PRs, with read-only repo tools, draft previews, and a native desktop tray.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-automatosai-automatos-ai",
+      "name": "Explore AutomatosAI/automatos-ai",
+      "source": "https://github.com/AutomatosAI/automatos-ai",
+      "problem": "The open-source AI Operating System \u2014 run a workforce of AI agents on your own machine. Any model, 1,000+ tools, a Knowledge Graph, and your own Claude Code as agents. Self-host with docker compose.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tonystark4747-automated-chart-analysis",
+      "name": "Explore TonyStark4747/automated-chart-analysis",
+      "source": "https://github.com/TonyStark4747/automated-chart-analysis",
+      "problem": "Windows automation that captures TradingView charts and sends configurable analysis prompts to browser-based AI assistants for experimental market research.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyfireitdiy-jarvis",
+      "name": "Explore skyfireitdiy/Jarvis",
+      "source": "https://github.com/skyfireitdiy/Jarvis",
+      "problem": "A multi-agent collaboration framework that lets AI agents work together, operate your computer, and browse the web.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-aquelity-airbrowse",
+      "name": "Explore aquelity/AirBrowse",
+      "source": "https://github.com/aquelity/AirBrowse",
+      "problem": "Browser automation MCP for AI agents \u2014 filters 99% of page noise and cuts 40%+ of turns, slashing token usage by 95%+ vs Playwright MCP for faster, cheaper, context-safe runs. | \u4e13\u4e3a AI Agent \u6253\u9020\u7684\u6d4f\u89c8\u5668\u81ea\u52a8\u5316 MCP\uff1a\u65e0\u5173\u7f51\u9875\u6570\u636e\u8fc7\u6ee4\u7387 99%\u3001\u4ea4\u4e92\u8f6e\u6b21\u538b\u7f2940%+\uff0c\u76f8\u8f83Playwright MCP \u5927\u5e45\u964d\u4f4e Token \u6d88\u8017\uff0c\u5b9e\u6d4b\u8282\u7701\u7387\u8fbe 95% \u4ee5\u4e0a\uff0c\u6267\u884c\u66f4\u5feb\u3001\u66f4\u7701\u3001\u4e0d\u5931\u5fc6\u3002",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jameszhaoy-jinghong",
+      "name": "Explore JamesZhaoY/jinghong",
+      "source": "https://github.com/JamesZhaoY/jinghong",
+      "problem": "\u7fe9\u82e5\u60ca\u9e3f\uff0c\u843d\u5730\u65e0\u58f0 \u00b7 Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-daiki-lova-remolova-releases",
+      "name": "Explore daiki-lova/remolova-releases",
+      "source": "https://github.com/daiki-lova/remolova-releases",
+      "problem": "Local AI browser automation & Skills over MCP server for Apple Silicon Mac \u2014 runs in background tabs of your signed-in Chrome with 0-LLM ~4s replay, 33 blocked domains, and CDP Dry Run.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jmiaie-ompa",
+      "name": "Explore jmiaie/ompa",
+      "source": "https://github.com/jmiaie/ompa",
+      "problem": "Persistent, citable memory for any AI agent: verbatim markdown vault, temporal knowledge graph and local hybrid search over MCP. R@5 0.981 on LongMemEval-S with 0 LLM calls.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-taeyun16-aidememo",
+      "name": "Explore taeyun16/aidememo",
+      "source": "https://github.com/taeyun16/aidememo",
+      "problem": "Local-first memory for coding agents: typed facts, knowledge graphs, temporal history, MCP, SDKs, and CLI in one Rust binary.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rergards-mempalace-code",
+      "name": "Explore rergards/mempalace-code",
+      "source": "https://github.com/rergards/mempalace-code",
+      "problem": "Offline-first AI memory for coding \u2014 29 MCP tools, temporal knowledge graph, and local vector search. No API keys, no cloud, no server.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaylfc-taosmd",
+      "name": "Explore jaylfc/taosmd",
+      "source": "https://github.com/jaylfc/taosmd",
+      "problem": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-verabykova201504-maker-torrai",
+      "name": "Explore verabykova201504-maker/TorrAi",
+      "source": "https://github.com/verabykova201504-maker/TorrAi",
+      "problem": "Torrent-style P2P distribution and distributed inference for local AI models: GGUF/llama.cpp, DHT layer discovery, Ed25519 trust, hybrid LAN+Internet networking, RAM/HDD layer cache, PySide6 uTorrent-like UI, OpenAI-compatible API. \u0420\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0451\u043d\u043d\u043e\u0435 \u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435 \u0438 \u0437\u0430\u043f\u0443\u0441\u043a \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u044b\u0445 \u0418\u0418-\u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u0432 \u0441\u0442\u0438\u043b\u0435 BitTorrent.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kvmem-kvmem",
+      "name": "Explore kvmem/kvmem",
+      "source": "https://github.com/kvmem/kvmem",
+      "problem": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-abisswrath-sillynexus",
+      "name": "Explore abisswrath/SillyNexus",
+      "source": "https://github.com/abisswrath/SillyNexus",
+      "problem": "Independent local-first AI roleplay: scene-first storytelling, editable prompts, privacy and transparent inference cost.",
+      "created_on": "2026-12-11",
+      "policy": "review-before-activation"
+    }
+  ]
+}

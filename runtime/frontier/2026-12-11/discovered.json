@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-11",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "andriikasian-ai-engineering-lab",
+      "title": "AndriiKasian/ai-engineering-lab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AndriiKasian/ai-engineering-lab",
+      "description": "AI Knowledge & Research Assistant featuring advanced RAG, agentic workflows, MCP, evaluations, AI security, and AI coding automation.",
+      "stars": 0,
+      "updated_at": "2026-12-02T16:06:17Z"
+    },
+    {
+      "id": "callstack-agent-device",
+      "title": "callstack/agent-device",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/callstack/agent-device",
+      "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud.",
+      "stars": 5700,
+      "updated_at": "2026-12-11T14:05:08Z"
+    },
+    {
+      "id": "build-with-shivam-azure-platform-engineering-toolkit",
+      "title": "build-with-shivam/azure-platform-engineering-toolkit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/build-with-shivam/azure-platform-engineering-toolkit",
+      "description": "An open-source toolkit for Azure platform engineering, infrastructure automation, Azure DevOps, governance, cloud operations and agentic AI.",
+      "stars": 0,
+      "updated_at": "2026-12-11T14:46:58Z"
+    },
+    {
+      "id": "shikanime-labs-skills",
+      "title": "shikanime-labs/skills",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/shikanime-labs/skills",
+      "description": "A curated catalog of self-improved agent skills for Hermes and compatible agents",
+      "stars": 2,
+      "updated_at": "2026-11-12T17:28:48Z"
+    },
+    {
+      "id": "boscariol-boscariol",
+      "title": "Boscariol/Boscariol",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Boscariol/Boscariol",
+      "description": "Profile README \u2014 AI agents \u00b7 automation \u00b7 systems",
+      "stars": 0,
+      "updated_at": "2026-12-10T20:33:09Z"
+    },
+    {
+      "id": "artithera-agenthera",
+      "title": "Artithera/Agenthera",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Artithera/Agenthera",
+      "description": "Agenthera is a high performance, local first LLM agent application written in Rust, designed for autonomous task execution, intelligent tool integration, efficient inference, and extensible AI workflows.",
+      "stars": 0,
+      "updated_at": "2026-12-11T14:37:52Z"
+    },
+    {
+      "id": "luana-ns-editais-agent",
+      "title": "Luana-ns/editais-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Luana-ns/editais-agent",
+      "description": "LLM agent that extracts and validates data from Brazilian public procurement notices (editais), with MCP tools and golden-set evals gating every PR.",
+      "stars": 0,
+      "updated_at": "2026-12-11T13:42:32Z"
+    },
+    {
+      "id": "ykb-svg-agentic-ai-coreconcepts",
+      "title": "ykb-svg/agentic-ai-coreconcepts",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ykb-svg/agentic-ai-coreconcepts",
+      "description": "Understand how Agentic AI systems work by learning the core concepts of LLMs, agents, tools, and reasoning loops",
+      "stars": 0,
+      "updated_at": "2026-12-11T14:57:49Z"
+    },
+    {
+      "id": "klarkxy-margo",
+      "title": "klarkxy/margo",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/klarkxy/margo",
+      "description": "Local-first AI code review agent for git diffs and GitHub PRs, with read-only repo tools, draft previews, and a native desktop tray.",
+      "stars": 0,
+      "updated_at": "2026-12-09T04:11:34Z"
+    },
+    {
+      "id": "automatosai-automatos-ai",
+      "title": "AutomatosAI/automatos-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AutomatosAI/automatos-ai",
+      "description": "The open-source AI Operating System \u2014 run a workforce of AI agents on your own machine. Any model, 1,000+ tools, a Knowledge Graph, and your own Claude Code as agents. Self-host with docker compose.",
+      "stars": 84,
+      "updated_at": "2026-12-11T14:43:16Z"
+    },
+    {
+      "id": "tonystark4747-automated-chart-analysis",
+      "title": "TonyStark4747/automated-chart-analysis",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/TonyStark4747/automated-chart-analysis",
+      "description": "Windows automation that captures TradingView charts and sends configurable analysis prompts to browser-based AI assistants for experimental market research.",
+      "stars": 0,
+      "updated_at": "2026-12-11T14:49:36Z"
+    },
+    {
+      "id": "skyfireitdiy-jarvis",
+      "title": "skyfireitdiy/Jarvis",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/skyfireitdiy/Jarvis",
+      "description": "A multi-agent collaboration framework that lets AI agents work together, operate your computer, and browse the web.",
+      "stars": 156,
+      "updated_at": "2026-12-05T15:17:01Z"
+    },
+    {
+      "id": "aquelity-airbrowse",
+      "title": "aquelity/AirBrowse",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/aquelity/AirBrowse",
+      "description": "Browser automation MCP for AI agents \u2014 filters 99% of page noise and cuts 40%+ of turns, slashing token usage by 95%+ vs Playwright MCP for faster, cheaper, context-safe runs. | \u4e13\u4e3a AI Agent \u6253\u9020\u7684\u6d4f\u89c8\u5668\u81ea\u52a8\u5316 MCP\uff1a\u65e0\u5173\u7f51\u9875\u6570\u636e\u8fc7\u6ee4\u7387 99%\u3001\u4ea4\u4e92\u8f6e\u6b21\u538b\u7f2940%+\uff0c\u76f8\u8f83Playwright MCP \u5927\u5e45\u964d\u4f4e Token \u6d88\u8017\uff0c\u5b9e\u6d4b\u8282\u7701\u7387\u8fbe 95% \u4ee5\u4e0a\uff0c\u6267\u884c\u66f4\u5feb\u3001\u66f4\u7701\u3001\u4e0d\u5931\u5fc6\u3002",
+      "stars": 0,
+      "updated_at": "2026-12-10T05:22:23Z"
+    },
+    {
+      "id": "jameszhaoy-jinghong",
+      "title": "JamesZhaoY/jinghong",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JamesZhaoY/jinghong",
+      "description": "\u7fe9\u82e5\u60ca\u9e3f\uff0c\u843d\u5730\u65e0\u58f0 \u00b7 Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+      "stars": 31,
+      "updated_at": "2026-12-11T14:52:56Z"
+    },
+    {
+      "id": "daiki-lova-remolova-releases",
+      "title": "daiki-lova/remolova-releases",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/daiki-lova/remolova-releases",
+      "description": "Local AI browser automation & Skills over MCP server for Apple Silicon Mac \u2014 runs in background tabs of your signed-in Chrome with 0-LLM ~4s replay, 33 blocked domains, and CDP Dry Run.",
+      "stars": 0,
+      "updated_at": "2026-12-11T14:00:22Z"
+    },
+    {
+      "id": "jmiaie-ompa",
+      "title": "jmiaie/ompa",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jmiaie/ompa",
+      "description": "Persistent, citable memory for any AI agent: verbatim markdown vault, temporal knowledge graph and local hybrid search over MCP. R@5 0.981 on LongMemEval-S with 0 LLM calls.",
+      "stars": 3,
+      "updated_at": "2026-11-13T05:28:58Z"
+    },
+    {
+      "id": "taeyun16-aidememo",
+      "title": "taeyun16/aidememo",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/taeyun16/aidememo",
+      "description": "Local-first memory for coding agents: typed facts, knowledge graphs, temporal history, MCP, SDKs, and CLI in one Rust binary.",
+      "stars": 1,
+      "updated_at": "2026-10-22T01:37:30Z"
+    },
+    {
+      "id": "rergards-mempalace-code",
+      "title": "rergards/mempalace-code",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/rergards/mempalace-code",
+      "description": "Offline-first AI memory for coding \u2014 29 MCP tools, temporal knowledge graph, and local vector search. No API keys, no cloud, no server.",
+      "stars": 24,
+      "updated_at": "2026-11-19T14:51:47Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-12-05T08:24:20Z"
+    },
+    {
+      "id": "jaylfc-taosmd",
+      "title": "jaylfc/taosmd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jaylfc/taosmd",
+      "description": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "stars": 88,
+      "updated_at": "2026-12-11T13:26:45Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 150892,
+      "updated_at": "2026-12-11T14:52:19Z"
+    },
+    {
+      "id": "verabykova201504-maker-torrai",
+      "title": "verabykova201504-maker/TorrAi",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/verabykova201504-maker/TorrAi",
+      "description": "Torrent-style P2P distribution and distributed inference for local AI models: GGUF/llama.cpp, DHT layer discovery, Ed25519 trust, hybrid LAN+Internet networking, RAM/HDD layer cache, PySide6 uTorrent-like UI, OpenAI-compatible API. \u0420\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u0451\u043d\u043d\u043e\u0435 \u0445\u0440\u0430\u043d\u0435\u043d\u0438\u0435 \u0438 \u0437\u0430\u043f\u0443\u0441\u043a \u043b\u043e\u043a\u0430\u043b\u044c\u043d\u044b\u0445 \u0418\u0418-\u043c\u043e\u0434\u0435\u043b\u0435\u0439 \u0432 \u0441\u0442\u0438\u043b\u0435 BitTorrent.",
+      "stars": 1,
+      "updated_at": "2026-12-09T20:49:41Z"
+    },
+    {
+      "id": "kvmem-kvmem",
+      "title": "kvmem/kvmem",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kvmem/kvmem",
+      "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "stars": 1622,
+      "updated_at": "2026-12-11T14:09:38Z"
+    },
+    {
+      "id": "abisswrath-sillynexus",
+      "title": "abisswrath/SillyNexus",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/abisswrath/SillyNexus",
+      "description": "Independent local-first AI roleplay: scene-first storytelling, editable prompts, privacy and transparent inference cost.",
+      "stars": 0,
+      "updated_at": "2026-12-10T19:11:07Z"
+    }
+  ]
+}
