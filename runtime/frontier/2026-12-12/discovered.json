@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-12",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "michaelbamidelealabi-maker-ai-automation-portfolio",
+      "title": "michaelbamidelealabi-maker/AI-AUTOMATION-PORTFOLIO",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/michaelbamidelealabi-maker/AI-AUTOMATION-PORTFOLIO",
+      "description": "My professional portfolio showcasing AI automation, intelligent agents, n8n workflows, API integrations and business process automation projects.",
+      "stars": 0,
+      "updated_at": "2026-12-12T13:38:58Z"
+    },
+    {
+      "id": "dcc-mcp-dcc-mcp-premiere",
+      "title": "dcc-mcp/dcc-mcp-premiere",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dcc-mcp/dcc-mcp-premiere",
+      "description": "Adobe Premiere Pro MCP adapter for AI agents to manage projects and media, edit timelines and markers, save copies and export frames through typed UXP tools in the DCC-MCP ecosystem.",
+      "stars": 1,
+      "updated_at": "2026-12-11T14:41:42Z"
+    },
+    {
+      "id": "activepieces-activepieces",
+      "title": "activepieces/activepieces",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/activepieces/activepieces",
+      "description": "AI Agents & MCPs & AI Workflow Automation \u2022 (~400 MCP servers for AI agents) \u2022 AI Automation / AI Agent with MCPs \u2022 AI Workflows & AI Agents \u2022 MCPs for AI Agents",
+      "stars": 26043,
+      "updated_at": "2026-12-12T14:42:45Z"
+    },
+    {
+      "id": "dcc-mcp-dcc-mcp-openusd",
+      "title": "dcc-mcp/dcc-mcp-openusd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dcc-mcp/dcc-mcp-openusd",
+      "description": "OpenUSD MCP adapter and agent skills for AI agents to author, compose, validate and package USD scenes, with optional native Pixar USD runtime support in the DCC-MCP ecosystem.",
+      "stars": 2,
+      "updated_at": "2026-10-25T06:24:34Z"
+    },
+    {
+      "id": "hamna-munir-marketmind-ai",
+      "title": "Hamna-Munir/MarketMind-AI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Hamna-Munir/MarketMind-AI",
+      "description": "An AI-powered business growth and marketing intelligence platform featuring intelligent lead scoring, AI-driven campaign generation, marketing automation, business analytics, and multi-agent workflows.",
+      "stars": 0,
+      "updated_at": "2026-12-12T14:35:47Z"
+    },
+    {
+      "id": "muhammadbilal561-sentinelapi",
+      "title": "MuhammadBilal561/sentinelapi",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MuhammadBilal561/sentinelapi",
+      "description": "A Go-based security gateway for LLM agent tool execution",
+      "stars": 0,
+      "updated_at": "2026-11-01T17:42:41Z"
+    },
+    {
+      "id": "abhirupbanerjee-ai-assistant",
+      "title": "abhirupbanerjee/ai-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/abhirupbanerjee/ai-assistant",
+      "description": "AI platform with foundational tools, cofigurable skills, multiple LLM, embedding, reranker, vector store support. It has the ability to allow users to create embedded chatbot widgets in portals, and develop agentic bots for specific business case",
+      "stars": 1,
+      "updated_at": "2026-10-30T03:00:02Z"
+    },
+    {
+      "id": "osovv-vv-opencode",
+      "title": "osovv/vv-opencode",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/osovv/vv-opencode",
+      "description": "An opinionated agentic development layer for OpenCode \u2014 spec-first when it matters, review-driven execution, portable model roles, safer tools, and long-run safety.",
+      "stars": 18,
+      "updated_at": "2026-11-27T20:18:42Z"
+    },
+    {
+      "id": "granthx-taintgate",
+      "title": "granthx/TaintGate",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/granthx/TaintGate",
+      "description": "Deterministic provenance-tracking security gateway for tool-using LLM agents (IFC policies, MCP schema pinning, hash-chained audit logs)",
+      "stars": 0,
+      "updated_at": "2026-12-12T14:35:14Z"
+    },
+    {
+      "id": "yyyyyyyc123-pg-diag-mcp",
+      "title": "yyyyyyyc123/pg-diag-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yyyyyyyc123/pg-diag-mcp",
+      "description": "Agent-ergonomic PostgreSQL slow-query diagnostic MCP Server + pre-registered tool-design ablation benchmark.",
+      "stars": 1,
+      "updated_at": "2026-12-09T11:04:33Z"
+    },
+    {
+      "id": "viox-development-alice-agent",
+      "title": "Viox-Development/alice-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Viox-Development/alice-agent",
+      "description": "Desktop AI agent that runs on your PC: voice, computer use, browser, phone app, memory and autonomous agent teams. Works with free API tiers or your own subscriptions.",
+      "stars": 1,
+      "updated_at": "2026-12-12T14:33:05Z"
+    },
+    {
+      "id": "test-zeus-ai-testzeus-hercules",
+      "title": "test-zeus-ai/testzeus-hercules",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/test-zeus-ai/testzeus-hercules",
+      "description": "Hercules is the world\u2019s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations \u2013 all without code or maintenance. Automate testing effortlessly and let Hercules handle the heavy lifting! \u26a1",
+      "stars": 1283,
+      "updated_at": "2026-12-12T07:40:13Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 425,
+      "updated_at": "2026-12-12T12:21:32Z"
+    },
+    {
+      "id": "acosmi-openmybot",
+      "title": "acosmi/OpenMyBot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/acosmi/OpenMyBot",
+      "description": "OpenMyBot \u2014 A local-first AI agent platform built with Rust for agent collaboration, browser automation and computer use. CLI, MCP and plugin integration. https://wrokbot.com (primary) \u00b7 https://wrok.si \u00b7 https://openmybot.com",
+      "stars": 18,
+      "updated_at": "2026-12-12T13:42:44Z"
+    },
+    {
+      "id": "billy-enrizky-homebrew-openbrowser",
+      "title": "billy-enrizky/homebrew-openbrowser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/homebrew-openbrowser",
+      "description": "Homebrew tap for OpenBrowser - AI-powered browser automation",
+      "stars": 2,
+      "updated_at": "2026-09-21T22:57:44Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 9,
+      "updated_at": "2026-12-05T08:24:20Z"
+    },
+    {
+      "id": "thedarkich-codelore",
+      "title": "thedarkich/codelore",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/thedarkich/codelore",
+      "description": "Local Codebase Knowledge Vault & 18-Tool MCP Server \u2014 Shared Human <-> AI Lore Memory, Polyglot tsconfig/go.mod/tree-sitter Graph, Scope-Aware Callers, Barnes-Hut Graph, Spatial Canvas v3 & Zero-LLM PR Reviewer.",
+      "stars": 1,
+      "updated_at": "2026-12-12T06:57:31Z"
+    },
+    {
+      "id": "vicquick-nobrainr",
+      "title": "vicquick/nobrainr",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vicquick/nobrainr",
+      "description": "Persistent memory and knowledge graph for AI agents via MCP \u2014 PostgreSQL + pgvector + Ollama",
+      "stars": 0,
+      "updated_at": "2026-11-23T23:37:39Z"
+    },
+    {
+      "id": "mcheli-knowledge",
+      "title": "MCheli/knowledge",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MCheli/knowledge",
+      "description": "Self-hosted reader and editor for a Markdown notes vault: search, diary, maps, a 3D link graph and a claude.ai notes connector, with every edit saved through basic-memory.",
+      "stars": 0,
+      "updated_at": "2026-12-10T10:23:37Z"
+    },
+    {
+      "id": "superaligned-to-superaligned",
+      "title": "superaligned-to/superaligned",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/superaligned-to/superaligned",
+      "description": "A blazingly fast memory engine for humans and AI agents. Written in Rust, backed by PostgreSQL, with deterministic recall over a bitemporal knowledge graph.",
+      "stars": 3,
+      "updated_at": "2026-12-11T10:50:52Z"
+    },
+    {
+      "id": "hasee10-localfirst-frontend-inference",
+      "title": "Hasee10/LocalFirst-Frontend-Inference",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Hasee10/LocalFirst-Frontend-Inference",
+      "description": "A local-first AI frontend engineering engine powered by lightweight LLMs, curated design skills, autonomous code generation, interactive 3D experiences, and automated visual verification without paid inference APIs.",
+      "stars": 0,
+      "updated_at": "2026-12-12T13:12:37Z"
+    },
+    {
+      "id": "toteu2023-one-ai-for-everybody-",
+      "title": "toteu2023/One-AI-for-Everybody-",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/toteu2023/One-AI-for-Everybody-",
+      "description": "High-throughput local LLM inference on Dual AMD Radeon VII (gfx906) custom ROCm 7.2+, llama.cpp & Strata guide",
+      "stars": 0,
+      "updated_at": "2026-12-11T21:47:00Z"
+    },
+    {
+      "id": "sharadpal8055-ai-engineering-playbook",
+      "title": "sharadpal8055/Ai-Engineering-Playbook",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sharadpal8055/Ai-Engineering-Playbook",
+      "description": "End-to-end AI Engineering journal: from foundational ML math and NumPy/Pandas pipelines to LLM orchestration, RAG, local inference (Ollama), and production-ready AI apps. Documenting code, benchmarks, and architectural trade-offs.",
+      "stars": 0,
+      "updated_at": "2026-12-12T14:35:31Z"
+    },
+    {
+      "id": "kjarni-ai-kjarni",
+      "title": "kjarni-ai/kjarni",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kjarni-ai/kjarni",
+      "description": "Local embeddings, semantic search, classification, reranking, chat, speech to text and image search for Python, C#, Go, Rust, C++, the browser and the command line, plus an MCP server for AI agents. Same output as PyTorch.",
+      "stars": 47,
+      "updated_at": "2026-12-12T07:53:24Z"
+    },
+    {
+      "id": "inference-gateway-desktop",
+      "title": "inference-gateway/desktop",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/inference-gateway/desktop",
+      "description": "Open-source desktop app for AI agents that code, browse, create content, and control local or remote computers. Use cloud or local models with your own API keys.",
+      "stars": 6,
+      "updated_at": "2026-12-11T11:53:34Z"
+    }
+  ]
+}
