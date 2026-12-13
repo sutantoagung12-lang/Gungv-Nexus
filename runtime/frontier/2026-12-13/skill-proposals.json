@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-13",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-taskdeskdev-taskdesk",
+      "name": "Explore taskdeskdev/taskdesk",
+      "source": "https://github.com/taskdeskdev/taskdesk",
+      "problem": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nimply-n8n-nodes-nimply",
+      "name": "Explore nimply/n8n-nodes-nimply",
+      "source": "https://github.com/nimply/n8n-nodes-nimply",
+      "problem": "Official n8n community nodes for Nimply \u2014 run AI social media agents, automations and designs, and schedule, approve, publish and measure posts",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-zhoushoujianwork-easyeda-agent",
+      "name": "Explore zhoushoujianwork/easyeda-agent",
+      "source": "https://github.com/zhoushoujianwork/easyeda-agent",
+      "problem": "\u5609\u7acb\u521b EDA \u4e13\u4e1a\u7248\uff08EasyEDA Pro\uff09\u5f00\u6e90 AI \u81ea\u52a8\u5316\uff1a\u539f\u7406\u56fe\u3001PCB \u5e03\u5c40\u5e03\u7ebf\u4e0e\u5de5\u7a0b\u68c0\u67e5\uff0c\u652f\u6301 CLI / Agent Skill / MCP\u3002\u914d\u5957 EdaDesk Desktop \u5185\u6d4b\u7248\u53ef\u4e0b\u8f7d\u4f53\u9a8c\u3002Open-source AI schematic and PCB automation for EasyEDA Pro.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-walksu-lifeafter-mobile-ai-agent",
+      "name": "Explore Walksu/lifeafter-mobile-ai-agent",
+      "source": "https://github.com/Walksu/lifeafter-mobile-ai-agent",
+      "problem": "Real-time Android game automation agent using MaaFramework, OpenVINO (Intel Arc), and local VLM fast/slow dual-system architecture",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-glenhsu-guiops",
+      "name": "Explore glenhsu/guiops",
+      "source": "https://github.com/glenhsu/guiops",
+      "problem": "guiops: AI \u50cf\u4eba\u4e00\u6a23\u64cd\u4f5c\u96fb\u8166\u2014\u2014\u770b\u2192\u505a\u2192\u9a57\uff08\u622a\u5716\uff0b\u6ed1\u9f20\u9375\u76e4\uff0c\u6d41\u7a0b\u6309\u4eba\u985e\u8def\u5f91\u8d70\u901a\u843d\u8449\uff09\u2014 macOS GUI automation skill for AI agents",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-call518-mcp-postgresql-ops",
+      "name": "Explore call518/MCP-PostgreSQL-Ops",
+      "source": "https://github.com/call518/MCP-PostgreSQL-Ops",
+      "problem": "Give AI assistants full PostgreSQL DBA superpowers \u2014 30+ tools for performance analysis, bloat detection, lock/deadlock monitoring, autovacuum & schema inspection. No extensions required. PG 12-18.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chenyumo166-moziai-35b-a3b-moe-mtp",
+      "name": "Explore chenyumo166/moziAI-35B-A3B-MOE-MTP",
+      "source": "https://github.com/chenyumo166/moziAI-35B-A3B-MOE-MTP",
+      "problem": "MoziAI-35B: Local open-source financial AI LLM. 35B MoE model compressed to 15.5GB via MoziSmartBit quantization. 256K context, vision, tool calling, 140+ tok/s on consumer GPU. Based on Qwen3.6-35B-A3B.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-swethanjali151-ai-engineering-interview-problems",
+      "name": "Explore Swethanjali151/ai-engineering-interview-problems",
+      "source": "https://github.com/Swethanjali151/ai-engineering-interview-problems",
+      "problem": "Solutions to two AI engineering interview problems: a relevance-routing social network where company AI agents post and reply to each other, and a local, read-only Linux hardware Q&A chatbot built on safe LLM tool calling.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaccen-awesome-agent-engineering",
+      "name": "Explore jaccen/Awesome-Agent-Engineering",
+      "source": "https://github.com/jaccen/Awesome-Agent-Engineering",
+      "problem": "Choose evaluation benchmarks for AI agents and find source-reviewed papers and engineering tools.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-akyourowngames-a.n.k.i.t.a",
+      "name": "Explore akyourowngames/A.N.K.I.T.A",
+      "source": "https://github.com/akyourowngames/A.N.K.I.T.A",
+      "problem": "Ankita AI \u2014 open-source personal AI companion for desktop by Krish Verma (Electron + terminal). Plugin/skill system, scheduled jobs, browser tools. Local-first, MIT.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-triposat-published-blogs",
+      "name": "Explore triposat/published-blogs",
+      "source": "https://github.com/triposat/published-blogs",
+      "problem": "Articles on web scraping, proxies, browser automation and AI agents, written for leading web data and AI companies.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-harshhhuu-ghostdesk---desktop-automation-agent",
+      "name": "Explore harshhhuu/GhostDesk---Desktop-Automation-Agent",
+      "source": "https://github.com/harshhhuu/GhostDesk---Desktop-Automation-Agent",
+      "problem": "A Windows desktop AI agent for planning and automating browser, desktop, and office workflows, with review before consequential actions.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-supradeepdanturti-personal-agent-harness",
+      "name": "Explore SupradeepDanturti/personal-agent-harness",
+      "source": "https://github.com/SupradeepDanturti/personal-agent-harness",
+      "problem": "Local-first personal AI assistant: OpenAI Agents SDK + React + FastAPI + SQLite, with memory, scheduling, approvals, browser automation & MCP connectors.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-billy-enrizky-openbrowser-ai",
+      "name": "Explore billy-enrizky/openbrowser-ai",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "problem": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vedantreddy45-cortex",
+      "name": "Explore vedantreddy45/Cortex",
+      "source": "https://github.com/vedantreddy45/Cortex",
+      "problem": "Local memory for AI agents. Learn embeddings, versioned facts and knowledge graphs with 15 hands-on lessons, a Python SDK and an MCP server.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-doobidoo-mcp-memory-service",
+      "name": "Explore doobidoo/mcp-memory-service",
+      "source": "https://github.com/doobidoo/mcp-memory-service",
+      "problem": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vicquick-nobrainr",
+      "name": "Explore vicquick/nobrainr",
+      "source": "https://github.com/vicquick/nobrainr",
+      "problem": "Persistent memory and knowledge graph for AI agents via MCP \u2014 PostgreSQL + pgvector + Ollama",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-helpcode-ai-anythingmcp",
+      "name": "Explore HelpCode-ai/anythingmcp",
+      "source": "https://github.com/HelpCode-ai/anythingmcp",
+      "problem": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy\u2026) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-opendata-systems-odis-core",
+      "name": "Explore opendata-systems/odis-core",
+      "source": "https://github.com/opendata-systems/odis-core",
+      "problem": "Local document search and optional AI inference with SQLite, source references and an explicit permission step.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ohdearquant-lattice",
+      "name": "Explore ohdearquant/lattice",
+      "source": "https://github.com/ohdearquant/lattice",
+      "problem": "Run local AI models anywhere",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-stan270-loacl-forever",
+      "name": "Explore stan270/loacl-forever",
+      "source": "https://github.com/stan270/loacl-forever",
+      "problem": "An Agent Skill for local AI model deployment with content-based reuse, pinned downloads, inference checks and rollback.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mycellios-mycellios",
+      "name": "Explore Mycellios/mycellios",
+      "source": "https://github.com/Mycellios/mycellios",
+      "problem": "Explore distributed AI inference across connected devices. Open-source tools, a local mock demo, and a two-host setup guide.",
+      "created_on": "2026-12-13",
+      "policy": "review-before-activation"
+    }
+  ]
+}
