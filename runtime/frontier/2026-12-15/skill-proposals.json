@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-15",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-alexa-bartimus-ai-marketing-portfolio",
+      "name": "Explore alexa-bartimus/ai-marketing-portfolio",
+      "source": "https://github.com/alexa-bartimus/ai-marketing-portfolio",
+      "problem": "AI marketing portfolio: a 26-agent AI workforce, signal-to-outbound engine, content engine, Claude skills, automations and GTM templates.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-magetech904-magetech-school-report-skills",
+      "name": "Explore magetech904/magetech-school-report-skills",
+      "source": "https://github.com/magetech904/magetech-school-report-skills",
+      "problem": "Open-source skills and agents that build automated, print-ready Excel report cards for schools: student register, broadsheet, report sheet and Word class register. Works with AI agents and MCP.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-s1rlon-factogent",
+      "name": "Explore s1rlon/factogent",
+      "source": "https://github.com/s1rlon/factogent",
+      "problem": "An AI that plays Factorio \u2014 local player harness over Factorio MCP (RCON), QA playtests, and an agent delivery workflow. Goal: complete the game end to end.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-joka-kun-mcp-lab",
+      "name": "Explore Joka-kun/mcp-lab",
+      "source": "https://github.com/Joka-kun/mcp-lab",
+      "problem": "Unified self-hosted platform for MCP services, AI agents, memory, automation, networking, and infrastructure management.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tensorblock-awesome-ai-agents",
+      "name": "Explore TensorBlock/awesome-ai-agents",
+      "source": "https://github.com/TensorBlock/awesome-ai-agents",
+      "problem": "Find AI agents for coding, research and automation, plus frameworks and infrastructure to build your own. Maintained by TensorBlock.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-capture0x-redwitness",
+      "name": "Explore capture0x/redwitness",
+      "source": "https://github.com/capture0x/redwitness",
+      "problem": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mozhongzhou-cog-blueprint",
+      "name": "Explore mozhongzhou/cog-blueprint",
+      "source": "https://github.com/mozhongzhou/cog-blueprint",
+      "problem": "A method + template kit for turning an LLM agent into a long-term cognitive partner: mechanisms are the substance, tools are swappable slots (Obsidian / Hindsight / Hermes Agent are current implementations). Design docs, templates, starter skills, examples, and interactive diagrams.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-shubham8kale-financial-research-agent",
+      "name": "Explore shubham8kale/financial-research-agent",
+      "source": "https://github.com/shubham8kale/financial-research-agent",
+      "problem": "Agentic RAG over SEC 10-K filings: LangGraph ReAct agent with runtime MCP tool discovery, ChromaDB over 67K chunks, FastAPI + Docker, Next.js SSE UI, and a resumable RAGAS evaluation harness with per-item provenance.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-decocms-studio",
+      "name": "Explore decocms/studio",
+      "source": "https://github.com/decocms/studio",
+      "problem": "Open-source control plane for your AI agents. Connect tools, hire agents, track every token and dollar",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-krishna-runwal-tripmate-agent",
+      "name": "Explore krishna-runwal/tripmate-agent",
+      "source": "https://github.com/krishna-runwal/tripmate-agent",
+      "problem": "Agentic AI travel assistant. An LLM (Groq) dynamically picks and chains tools per query: a RAG destination guide (FastEmbed + in-memory vector search) and a weather forecast tool. Includes a reasoning trace, scope handling for out-of-scope requests, error handling, structured logging and tests. Built in Python without an agent framework.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-xvibaan-hostnavik",
+      "name": "Explore xvibaan/hostnavik",
+      "source": "https://github.com/xvibaan/hostnavik",
+      "problem": "HostNavik - Rust AI browser without Chromium. Fast, light, private. Built for humans and AI agents, open for everyone.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mikedev115-aetox-harness",
+      "name": "Explore Mikedev115/Aetox-Harness",
+      "source": "https://github.com/Mikedev115/Aetox-Harness",
+      "problem": "Aetox harness \u2014 where AI actually works on your computer. Real terminal and browser; documents and code in real projects; checks its work before saying done. Skills are tuned with the harness, so the model's strengths show. Data stays on your machine; the context architecture reaches every skill, tool and memory yet loads only what the job uses.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-raunak77711-yuna-ai",
+      "name": "Explore raunak77711/yuna-ai",
+      "source": "https://github.com/raunak77711/yuna-ai",
+      "problem": "Yuna AI \u2014 An accessibility-first, voice-powered AI desktop agent built with Google Gemini, combining multilingual voice agents, screen intelligence, autonomous browser automation and native computer control to turn human intentions into actions.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-moonlightclarity-blackice",
+      "name": "Explore MoonlightClarity/BLACKICE",
+      "source": "https://github.com/MoonlightClarity/BLACKICE",
+      "problem": "Open-source Windows AI desktop agent, Chromium browser automation workspace, and bidirectional MCP harness. Supports OpenAI Codex, Claude Code, ChatGPT, Gemini, local LLMs (llama.cpp, Ollama, LM Studio), and Colab GPUs\u2014with autonomous overnight Goals, skills, and editable runtime built to finish your work.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-southwest-ai-labs-xavier",
+      "name": "Explore southwest-ai-labs/xavier",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "problem": "Xavier \u2014 Rust vector memory & knowledge graph for AI agents (HTTP/CLI/MCP). Powers SWAL communal context",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lumen-labs-brainapi2",
+      "name": "Explore Lumen-Labs/brainapi2",
+      "source": "https://github.com/Lumen-Labs/brainapi2",
+      "problem": "BrainAPI is a knowledge graph\u2013powered AI memory layer that transforms unstructured data into structured knowledge, enabling intelligent search, recommendations, and contextual memory for AI agents and applications.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-alyekseyenko-linkedin-jobfinder-scout",
+      "name": "Explore alyekseyenko/linkedin-jobfinder-scout",
+      "source": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
+      "problem": "Operating on a Dual-Memory Neural Architecture (Candidate Memory vs. Market Memory), it integrates a Swarm of 6 Specialized AI Agents (LangGraph + CrewAI), ResumeSkills Action-Verb Technical Engine, Semantic Knowledge Graph Reasoning, pgvector Vector Database, 2-Page ATS-Optimized PDF Export, Native 1-Click LinkedIn Authentication",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-arthus1-ai-nova",
+      "name": "Explore Arthus1/ai-nova",
+      "source": "https://github.com/Arthus1/ai-nova",
+      "problem": "A private, local-first AI assistant on your own computer (Linux, or Windows through WSL): answers from your Obsidian notes on a local LLM (Ollama) with sources, a 3D knowledge graph, Claude Code and opencode agent runs, hands-free voice, memory, schedules and Home Assistant.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jamesarslan-local-ai-coding-setup",
+      "name": "Explore jamesarslan/local-ai-coding-setup",
+      "source": "https://github.com/jamesarslan/local-ai-coding-setup",
+      "problem": "Local coding on one RTX 5090 with Inkling-2-Mini and Qwen4 Pi-Agent v5.0. Pinned DUNNO and llama.cpp recipes, Pi and OMP setup, HARD-51 results and paired tool-use benchmarks.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-arjunwadkarajay-ultimate-ai-connector",
+      "name": "Explore ArjunwadkarAjay/ultimate-ai-connector",
+      "source": "https://github.com/ArjunwadkarAjay/ultimate-ai-connector",
+      "problem": "One API for every AI \u2014 models run on-device, with the user's own key, or through their local agent. Same code for all three.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-receiptbench-receiptbench",
+      "name": "Explore receiptbench/receiptbench",
+      "source": "https://github.com/receiptbench/receiptbench",
+      "problem": "Comparable numbers. Actual receipts. An open, certified benchmark standard for local AI.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tetherto-qvac",
+      "name": "Explore tetherto/qvac",
+      "source": "https://github.com/tetherto/qvac",
+      "problem": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-15",
+      "policy": "review-before-activation"
+    }
+  ]
+}
