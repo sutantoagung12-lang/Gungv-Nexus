@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-16",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "zainabmaher-zainab-ai-automation-cource-portfolio",
+      "title": "ZainabMaher/Zainab-Ai-Automation-Cource-Portfolio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ZainabMaher/Zainab-Ai-Automation-Cource-Portfolio",
+      "description": "AI automation course portfolio \u2014 workflow design, AI agents, grounding, evaluation and system thinking.",
+      "stars": 0,
+      "updated_at": "2026-12-15T10:46:23Z"
+    },
+    {
+      "id": "r-i-t-h-m-pellops-300",
+      "title": "R-I-T-H-M/Pellops-300",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/R-I-T-H-M/Pellops-300",
+      "description": "An agentic AI plugin for Obsidian, powered by Google Antigravity, featuring contextual reasoning, PDF intelligence, knowledge exploration and controlled vault automation.",
+      "stars": 0,
+      "updated_at": "2026-12-15T18:22:17Z"
+    },
+    {
+      "id": "concrete-sangminlee-paperfactory",
+      "title": "concrete-sangminlee/paperfactory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/concrete-sangminlee/paperfactory",
+      "description": "AI agent for civil engineering research papers \u2014 15 journals, 18 utilities, 4 templates, CLI + Web UI + Docker, PaperBanana diagrams, 245 tests. v1.0.0 released.",
+      "stars": 5,
+      "updated_at": "2026-12-03T17:56:39Z"
+    },
+    {
+      "id": "echooff16-ai-job-searcher",
+      "title": "echooff16/AI-Job-Searcher",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/echooff16/AI-Job-Searcher",
+      "description": "AI job search agent built with Claude Code, Playwright MCP and Python. Scans job feeds and careers pages, filters and ranks roles against your profile, and pre-fills applications with human-in-the-loop guardrails (never submits, no accounts or passwords).",
+      "stars": 0,
+      "updated_at": "2026-12-08T14:47:32Z"
+    },
+    {
+      "id": "openvibers-openvibe.actor",
+      "title": "OpenVibers/OpenVibe.Actor",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/OpenVibers/OpenVibe.Actor",
+      "description": "Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.",
+      "stars": 0,
+      "updated_at": "2026-11-12T15:09:44Z"
+    },
+    {
+      "id": "yaniquee26-vespera",
+      "title": "yaniquee26/vespera",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yaniquee26/vespera",
+      "description": "Local test bench for LLM chatbots and tool-using agents: prompt injection, data leaks, excessive agency in EN/RU/RO. Rule-based checks, Wilson intervals, CI gate",
+      "stars": 1,
+      "updated_at": "2026-12-04T17:12:06Z"
+    },
+    {
+      "id": "no-materials-hird",
+      "title": "no-materials/hird",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/no-materials/hird",
+      "description": "A typed language for LLM agent systems on BEAM: effect-row tracking, auditable tool effects, typed actors, and OTP supervision, queryable by agents over MCP.",
+      "stars": 8,
+      "updated_at": "2026-12-05T20:31:37Z"
+    },
+    {
+      "id": "mthlopes-ai-engineering",
+      "title": "mthlopes/ai-engineering",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mthlopes/ai-engineering",
+      "description": "Hands-on AI engineering journey: LLM APIs, prompt caching, tool use, MCP, RAG, agents and evals \u2014 with token cost and latency measured at every step.",
+      "stars": 0,
+      "updated_at": "2026-12-16T11:39:48Z"
+    },
+    {
+      "id": "niranravindran-siftctx",
+      "title": "niranravindran/siftctx",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/niranravindran/siftctx",
+      "description": "Sift tool output before it reaches your coding agent's model: a local proxy for Claude Code, Codex, Copilot CLI, Gemini CLI and OpenCode (terminal and IDE). Keeps what matters, stores the rest for retrieval, shows tokens and dollars saved.",
+      "stars": 0,
+      "updated_at": "2026-12-15T05:26:39Z"
+    },
+    {
+      "id": "sumanguptait-multi-agent-onboarding-reviewer",
+      "title": "sumanguptait/multi-agent-onboarding-reviewer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sumanguptait/multi-agent-onboarding-reviewer",
+      "description": "A full-stack AI-powered banking onboarding review system built with React, TypeScript, Python, FastAPI, PostgreSQL, and OpenAI. Features multi-agent orchestration, LLM tool calling, concurrent agent execution, automated risk assessment, human-in-the-loop approvals, and audit tracking.",
+      "stars": 0,
+      "updated_at": "2026-12-16T05:45:05Z"
+    },
+    {
+      "id": "sunmughan-conzyx",
+      "title": "sunmughan/Conzyx",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sunmughan/Conzyx",
+      "description": "Conzyx is an AI mobile IDE for Android: a pocket IDE with a rootless Linux terminal, multi-agent AI coding teams, an AI coding agent, code editor, and on-device Chromium browser automation via CDP. Desktop-class Android IDE with GitHub automation and app factory.",
+      "stars": 9,
+      "updated_at": "2026-12-15T11:09:56Z"
+    },
+    {
+      "id": "misfits-rebels-outcasts-mlxui",
+      "title": "Misfits-Rebels-Outcasts/MLXUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Misfits-Rebels-Outcasts/MLXUI",
+      "description": "MLXUI is a Local AI Browser for MLX. Run MLX models AI Workflows.",
+      "stars": 25,
+      "updated_at": "2026-12-03T00:42:18Z"
+    },
+    {
+      "id": "jackwener-opencli",
+      "title": "jackwener/OpenCLI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "stars": 33531,
+      "updated_at": "2026-12-16T11:26:17Z"
+    },
+    {
+      "id": "nhrbuilds-flashbrowse",
+      "title": "nhrbuilds/flashbrowse",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nhrbuilds/flashbrowse",
+      "description": "Token-compressed, AXTree-native headless browser controller and MCP server for AI agents. Sub-100ms CDP automation in pure Rust. Zero Python.",
+      "stars": 123,
+      "updated_at": "2026-12-08T06:59:59Z"
+    },
+    {
+      "id": "voxdroid-galamay",
+      "title": "VoxDroid/Galamay",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/VoxDroid/Galamay",
+      "description": "Turn the web AI chats you already use into a local agent: browser extension plus desktop companion with permissions and undo.",
+      "stars": 0,
+      "updated_at": "2026-12-15T00:10:20Z"
+    },
+    {
+      "id": "akashdeep-patra-icm-agent-memory",
+      "title": "Akashdeep-Patra/icm-agent-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Akashdeep-Patra/icm-agent-memory",
+      "description": "Reproducible AI agent memory setup with ICM folder structure and Graphify knowledge graph. Auto-persists lessons and auto-removes stale artifacts during normal operation \u2014 no manual commands needed.",
+      "stars": 0,
+      "updated_at": "2026-12-16T11:28:35Z"
+    },
+    {
+      "id": "rapha83-mnemoloom",
+      "title": "rapha83/mnemoloom",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/rapha83/mnemoloom",
+      "description": "Shared, persistent memory for AI agents over MCP: Neo4j knowledge graph + Qdrant hybrid search + Ollama embeddings + Obsidian notes, built for local models.",
+      "stars": 0,
+      "updated_at": "2026-12-09T21:33:02Z"
+    },
+    {
+      "id": "thedarkich-codelore",
+      "title": "thedarkich/codelore",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/thedarkich/codelore",
+      "description": "Local Codebase Knowledge Vault & 18-Tool MCP Server \u2014 Shared Human <-> AI Lore Memory, Polyglot tsconfig/go.mod/tree-sitter Graph, Scope-Aware Callers, Barnes-Hut Graph, Spatial Canvas v3 & Zero-LLM PR Reviewer.",
+      "stars": 1,
+      "updated_at": "2026-12-12T06:57:31Z"
+    },
+    {
+      "id": "neverinfamous-memory-journal-mcp",
+      "title": "neverinfamous/memory-journal-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/neverinfamous/memory-journal-mcp",
+      "description": "AI Memory MCP Server with Encryption, Multi-Tenancy, Dynamic Project Routing, Auto Session Briefing with Repo Maps, Personal+Team Summaries, Hybrid Search, Knowledge Graphs, GitHub (Issues, PRs, Actions, Kanban, Milestones), Git Mining, Team Collaboration, Native CLI, Analytics, Markdown I/O, Audit Logs, OAuth 2.1, HTTP/SSE/stdio & Code Mode.",
+      "stars": 20,
+      "updated_at": "2026-12-16T10:11:58Z"
+    },
+    {
+      "id": "aitenry-ryten-bench",
+      "title": "Aitenry/ryten-bench",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Aitenry/ryten-bench",
+      "description": "Local-first AI desktop workspace built with Electron, React and TypeScript. In-house agent runtime with tool calling, sub-agents, sandboxed commands, memory and MCP; 10+ LLM providers including local Ollama. Embedded PGlite keeps every note, graph and chat on your machine. Plugin hub, TipTap markdown editor, AI knowledge graph.",
+      "stars": 0,
+      "updated_at": "2026-11-25T02:56:40Z"
+    },
+    {
+      "id": "tetherto-qvac",
+      "title": "tetherto/qvac",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tetherto/qvac",
+      "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "stars": 942,
+      "updated_at": "2026-12-16T06:22:39Z"
+    },
+    {
+      "id": "qsolkcb-jarvis",
+      "title": "QSOLKCB/JARVIS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/QSOLKCB/JARVIS",
+      "description": "JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.",
+      "stars": 1,
+      "updated_at": "2026-12-14T03:10:23Z"
+    },
+    {
+      "id": "xero00000-expert-streaming-engine",
+      "title": "xero00000/expert-streaming-engine",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/xero00000/expert-streaming-engine",
+      "description": "Bigger local AI on the PC you already own. Find models, chat locally, and run supported sparse models across SSD, RAM and NVIDIA GPUs with ESE Studio.",
+      "stars": 30,
+      "updated_at": "2026-12-16T02:06:05Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 151552,
+      "updated_at": "2026-12-16T11:36:20Z"
+    },
+    {
+      "id": "hrabanazviking-runeforgeai-hugrgate",
+      "title": "hrabanazviking/RuneForgeAI-HugrGate",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hrabanazviking/RuneForgeAI-HugrGate",
+      "description": "HugrGate is an open-source, local-first decision runtime that adds probabilistic AI judgment to ordinary program logic. It can use rules, classifiers, local models, or optional remote backends without locking software to one vendor, model, or inference method.",
+      "stars": 5,
+      "updated_at": "2026-12-04T09:34:34Z"
+    }
+  ]
+}
