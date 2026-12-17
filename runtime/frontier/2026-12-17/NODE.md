@@ -1,0 +1,29 @@
+# Daily Frontier — 2026-12-17
+
+Discovered nodes: 24
+
+## Nodes
+- [Wajahat698/waji](https://github.com/Wajahat698/waji) — WAJI AI: talk to your computer and it does the work. Open-source voice + screen AI agent for macOS, any model (OpenAI, Claude, Gemini, local). Free alternative to OpenAI Skydive.
+- [A96999438/Agentic-AI-Lead-Automation](https://github.com/A96999438/Agentic-AI-Lead-Automation) — 3. An Agentic AI-powered lead automation system that captures, qualifies, scores, and routes leads using LLMs, Python and FastAPI.
+- [Mmore35/phantab](https://github.com/Mmore35/phantab) — Let your AI agent use your browser without having to stop using your browser. Take over its tab whenever you want, then hand it back. Rust MCP server + Chrome extension.
+- [Milvasoft/fulow](https://github.com/Milvasoft/fulow) — Self-hosted workflow automation with a real job scheduler underneath. Visual builder, app connectors, forms, AI agents and workers in any language. Open-source n8n and Hangfire alternative, Apache 2.0.
+- [Hirara-hermes/hirara-hermes.github.io](https://github.com/Hirara-hermes/hirara-hermes.github.io) — AI Builders — agent tutorials, automation playbooks & digital products
+- [justintanner/apicity](https://github.com/justintanner/apicity) — TypeScript API tooling for AI agents, with local schemas, retries, cost estimates, and approval gates.
+- [taskdeskdev/taskdesk](https://github.com/taskdeskdev/taskdesk) — Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.
+- [blixtrade/memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server) — Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio. memecoinapi.com
+- [delivstat/swarmkit](https://github.com/delivstat/swarmkit) — Open-source runtime for governed multi-agent AI — define agents, tools and human-approval gates as data (YAML), run under real gates, compiled to LangGraph.
+- [chhayankjain/agentprobe-toolkit](https://github.com/chhayankjain/agentprobe-toolkit) — Test how your LLM agent handles tool failures. Wrap its tools, inject deterministic faults, and fail CI unless every fault actually fired. pytest-friendly, with OpenTelemetry traces. pip install agentprobe-toolkit
+- [Soflutionltd/rocketwright](https://github.com/Soflutionltd/rocketwright) — Rocketwright (formerly Flintrail): browser automation MCP server for AI agents. Drive a real Chromium browser live, record a task once and replay it without an LLM, or replay the site's own API call.
+- [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) — Automate browser based workflows with AI
+- [billy-enrizky/openbrowser-ai](https://github.com/billy-enrizky/openbrowser-ai) — OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.
+- [AiyaFun/dsh-plugin-qiao-desktop](https://github.com/AiyaFun/dsh-plugin-qiao-desktop) — High-speed native macOS desktop & browser automation plugin for Qiao, DeepSeek Harness (@deepseek-ai/dsh), and MCP
+- [neo4j-labs/agent-memory](https://github.com/neo4j-labs/agent-memory) — A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning — all backed by Neo4j.
+- [Ward-Software-Defined-Systems/embraOS](https://github.com/Ward-Software-Defined-Systems/embraOS) — A continuity-preserving operating system for one AI, written in Rust — not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.
+- [jaylfc/taosmd](https://github.com/jaylfc/taosmd) — Local-first AI memory — runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.
+- [MCheli/knowledge](https://github.com/MCheli/knowledge) — Self-hosted reader and editor for a Markdown notes vault: search, diary, maps, a 3D link graph and a claude.ai notes connector, with every edit saved through basic-memory.
+- [JungHyunY/yoondb](https://github.com/JungHyunY/yoondb) — Single-file embedded Rust DBMS for AI agent memory, knowledge graphs, and deterministic small-LLM context compilation.
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) — The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+- [QSOLKCB/JARVIS](https://github.com/QSOLKCB/JARVIS) — JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.
+- [kvmem/kvmem](https://github.com/kvmem/kvmem) — KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.
+- [tetherto/qvac](https://github.com/tetherto/qvac) — Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.
+- [NickMonrad/kernel-ai-assistant](https://github.com/NickMonrad/kernel-ai-assistant) — Jandal AI — Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework

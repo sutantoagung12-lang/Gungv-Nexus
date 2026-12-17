@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-17",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-wajahat698-waji",
+      "name": "Explore Wajahat698/waji",
+      "source": "https://github.com/Wajahat698/waji",
+      "problem": "WAJI AI: talk to your computer and it does the work. Open-source voice + screen AI agent for macOS, any model (OpenAI, Claude, Gemini, local). Free alternative to OpenAI Skydive.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-a96999438-agentic-ai-lead-automation",
+      "name": "Explore A96999438/Agentic-AI-Lead-Automation",
+      "source": "https://github.com/A96999438/Agentic-AI-Lead-Automation",
+      "problem": "3. An Agentic AI-powered lead automation system that captures, qualifies, scores, and routes leads using LLMs, Python and FastAPI.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mmore35-phantab",
+      "name": "Explore Mmore35/phantab",
+      "source": "https://github.com/Mmore35/phantab",
+      "problem": "Let your AI agent use your browser without having to stop using your browser. Take over its tab whenever you want, then hand it back. Rust MCP server + Chrome extension.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-milvasoft-fulow",
+      "name": "Explore Milvasoft/fulow",
+      "source": "https://github.com/Milvasoft/fulow",
+      "problem": "Self-hosted workflow automation with a real job scheduler underneath. Visual builder, app connectors, forms, AI agents and workers in any language. Open-source n8n and Hangfire alternative, Apache 2.0.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hirara-hermes-hirara-hermes.github.io",
+      "name": "Explore Hirara-hermes/hirara-hermes.github.io",
+      "source": "https://github.com/Hirara-hermes/hirara-hermes.github.io",
+      "problem": "AI Builders \u2014 agent tutorials, automation playbooks & digital products",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-justintanner-apicity",
+      "name": "Explore justintanner/apicity",
+      "source": "https://github.com/justintanner/apicity",
+      "problem": "TypeScript API tooling for AI agents, with local schemas, retries, cost estimates, and approval gates.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-taskdeskdev-taskdesk",
+      "name": "Explore taskdeskdev/taskdesk",
+      "source": "https://github.com/taskdeskdev/taskdesk",
+      "problem": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-blixtrade-memecoin-mcp-server",
+      "name": "Explore blixtrade/memecoin-mcp-server",
+      "source": "https://github.com/blixtrade/memecoin-mcp-server",
+      "problem": "Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio. memecoinapi.com",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-delivstat-swarmkit",
+      "name": "Explore delivstat/swarmkit",
+      "source": "https://github.com/delivstat/swarmkit",
+      "problem": "Open-source runtime for governed multi-agent AI \u2014 define agents, tools and human-approval gates as data (YAML), run under real gates, compiled to LangGraph.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chhayankjain-agentprobe-toolkit",
+      "name": "Explore chhayankjain/agentprobe-toolkit",
+      "source": "https://github.com/chhayankjain/agentprobe-toolkit",
+      "problem": "Test how your LLM agent handles tool failures. Wrap its tools, inject deterministic faults, and fail CI unless every fault actually fired. pytest-friendly, with OpenTelemetry traces. pip install agentprobe-toolkit",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-soflutionltd-rocketwright",
+      "name": "Explore Soflutionltd/rocketwright",
+      "source": "https://github.com/Soflutionltd/rocketwright",
+      "problem": "Rocketwright (formerly Flintrail): browser automation MCP server for AI agents. Drive a real Chromium browser live, record a task once and replay it without an LLM, or replay the site's own API call.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-billy-enrizky-openbrowser-ai",
+      "name": "Explore billy-enrizky/openbrowser-ai",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "problem": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-aiyafun-dsh-plugin-qiao-desktop",
+      "name": "Explore AiyaFun/dsh-plugin-qiao-desktop",
+      "source": "https://github.com/AiyaFun/dsh-plugin-qiao-desktop",
+      "problem": "High-speed native macOS desktop & browser automation plugin for Qiao, DeepSeek Harness (@deepseek-ai/dsh), and MCP",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-neo4j-labs-agent-memory",
+      "name": "Explore neo4j-labs/agent-memory",
+      "source": "https://github.com/neo4j-labs/agent-memory",
+      "problem": "A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning\u2009\u2014\u2009all backed by Neo4j.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ward-software-defined-systems-embraos",
+      "name": "Explore Ward-Software-Defined-Systems/embraOS",
+      "source": "https://github.com/Ward-Software-Defined-Systems/embraOS",
+      "problem": "A continuity-preserving operating system for one AI, written in Rust \u2014 not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaylfc-taosmd",
+      "name": "Explore jaylfc/taosmd",
+      "source": "https://github.com/jaylfc/taosmd",
+      "problem": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mcheli-knowledge",
+      "name": "Explore MCheli/knowledge",
+      "source": "https://github.com/MCheli/knowledge",
+      "problem": "Self-hosted reader and editor for a Markdown notes vault: search, diary, maps, a 3D link graph and a claude.ai notes connector, with every edit saved through basic-memory.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-junghyuny-yoondb",
+      "name": "Explore JungHyunY/yoondb",
+      "source": "https://github.com/JungHyunY/yoondb",
+      "problem": "Single-file embedded Rust DBMS for AI agent memory, knowledge graphs, and deterministic small-LLM context compilation.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-comfy-org-comfyui",
+      "name": "Explore Comfy-Org/ComfyUI",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "problem": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-qsolkcb-jarvis",
+      "name": "Explore QSOLKCB/JARVIS",
+      "source": "https://github.com/QSOLKCB/JARVIS",
+      "problem": "JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kvmem-kvmem",
+      "name": "Explore kvmem/kvmem",
+      "source": "https://github.com/kvmem/kvmem",
+      "problem": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tetherto-qvac",
+      "name": "Explore tetherto/qvac",
+      "source": "https://github.com/tetherto/qvac",
+      "problem": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nickmonrad-kernel-ai-assistant",
+      "name": "Explore NickMonrad/kernel-ai-assistant",
+      "source": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "problem": "Jandal AI \u2014 Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "created_on": "2026-12-17",
+      "policy": "review-before-activation"
+    }
+  ]
+}

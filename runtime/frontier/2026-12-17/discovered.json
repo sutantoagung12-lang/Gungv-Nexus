@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-17",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "wajahat698-waji",
+      "title": "Wajahat698/waji",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Wajahat698/waji",
+      "description": "WAJI AI: talk to your computer and it does the work. Open-source voice + screen AI agent for macOS, any model (OpenAI, Claude, Gemini, local). Free alternative to OpenAI Skydive.",
+      "stars": 0,
+      "updated_at": "2026-12-16T16:34:04Z"
+    },
+    {
+      "id": "a96999438-agentic-ai-lead-automation",
+      "title": "A96999438/Agentic-AI-Lead-Automation",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/A96999438/Agentic-AI-Lead-Automation",
+      "description": "3. An Agentic AI-powered lead automation system that captures, qualifies, scores, and routes leads using LLMs, Python and FastAPI.",
+      "stars": 0,
+      "updated_at": "2026-12-17T05:46:52Z"
+    },
+    {
+      "id": "mmore35-phantab",
+      "title": "Mmore35/phantab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mmore35/phantab",
+      "description": "Let your AI agent use your browser without having to stop using your browser. Take over its tab whenever you want, then hand it back. Rust MCP server + Chrome extension.",
+      "stars": 1,
+      "updated_at": "2026-12-12T19:29:17Z"
+    },
+    {
+      "id": "milvasoft-fulow",
+      "title": "Milvasoft/fulow",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Milvasoft/fulow",
+      "description": "Self-hosted workflow automation with a real job scheduler underneath. Visual builder, app connectors, forms, AI agents and workers in any language. Open-source n8n and Hangfire alternative, Apache 2.0.",
+      "stars": 84,
+      "updated_at": "2026-12-17T04:10:08Z"
+    },
+    {
+      "id": "hirara-hermes-hirara-hermes.github.io",
+      "title": "Hirara-hermes/hirara-hermes.github.io",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Hirara-hermes/hirara-hermes.github.io",
+      "description": "AI Builders \u2014 agent tutorials, automation playbooks & digital products",
+      "stars": 0,
+      "updated_at": "2026-08-18T08:12:16Z"
+    },
+    {
+      "id": "justintanner-apicity",
+      "title": "justintanner/apicity",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/justintanner/apicity",
+      "description": "TypeScript API tooling for AI agents, with local schemas, retries, cost estimates, and approval gates.",
+      "stars": 1,
+      "updated_at": "2026-12-16T06:30:26Z"
+    },
+    {
+      "id": "taskdeskdev-taskdesk",
+      "title": "taskdeskdev/taskdesk",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/taskdeskdev/taskdesk",
+      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "stars": 186,
+      "updated_at": "2026-12-17T05:45:28Z"
+    },
+    {
+      "id": "blixtrade-memecoin-mcp-server",
+      "title": "blixtrade/memecoin-mcp-server",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/blixtrade/memecoin-mcp-server",
+      "description": "Memecoin MCP server for Claude, Cursor, Windsurf and any AI agent: pump.fun launches, rug checks, holders, bundles, dev history, wallet PnL and trending coins as tools. Hosted, or local via stdio. memecoinapi.com",
+      "stars": 3,
+      "updated_at": "2026-12-16T18:38:51Z"
+    },
+    {
+      "id": "delivstat-swarmkit",
+      "title": "delivstat/swarmkit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/delivstat/swarmkit",
+      "description": "Open-source runtime for governed multi-agent AI \u2014 define agents, tools and human-approval gates as data (YAML), run under real gates, compiled to LangGraph.",
+      "stars": 2,
+      "updated_at": "2026-11-23T23:38:48Z"
+    },
+    {
+      "id": "chhayankjain-agentprobe-toolkit",
+      "title": "chhayankjain/agentprobe-toolkit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/chhayankjain/agentprobe-toolkit",
+      "description": "Test how your LLM agent handles tool failures. Wrap its tools, inject deterministic faults, and fail CI unless every fault actually fired. pytest-friendly, with OpenTelemetry traces. pip install agentprobe-toolkit",
+      "stars": 8,
+      "updated_at": "2026-12-17T02:12:44Z"
+    },
+    {
+      "id": "soflutionltd-rocketwright",
+      "title": "Soflutionltd/rocketwright",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Soflutionltd/rocketwright",
+      "description": "Rocketwright (formerly Flintrail): browser automation MCP server for AI agents. Drive a real Chromium browser live, record a task once and replay it without an LLM, or replay the site's own API call.",
+      "stars": 2,
+      "updated_at": "2026-12-01T17:34:13Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23700,
+      "updated_at": "2026-12-17T02:23:55Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 453,
+      "updated_at": "2026-12-16T19:22:46Z"
+    },
+    {
+      "id": "aiyafun-dsh-plugin-qiao-desktop",
+      "title": "AiyaFun/dsh-plugin-qiao-desktop",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AiyaFun/dsh-plugin-qiao-desktop",
+      "description": "High-speed native macOS desktop & browser automation plugin for Qiao, DeepSeek Harness (@deepseek-ai/dsh), and MCP",
+      "stars": 0,
+      "updated_at": "2026-12-17T04:17:43Z"
+    },
+    {
+      "id": "neo4j-labs-agent-memory",
+      "title": "neo4j-labs/agent-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/neo4j-labs/agent-memory",
+      "description": "A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning\u2009\u2014\u2009all backed by Neo4j.",
+      "stars": 632,
+      "updated_at": "2026-12-17T05:14:54Z"
+    },
+    {
+      "id": "ward-software-defined-systems-embraos",
+      "title": "Ward-Software-Defined-Systems/embraOS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Ward-Software-Defined-Systems/embraOS",
+      "description": "A continuity-preserving operating system for one AI, written in Rust \u2014 not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.",
+      "stars": 1,
+      "updated_at": "2026-11-14T01:36:49Z"
+    },
+    {
+      "id": "jaylfc-taosmd",
+      "title": "jaylfc/taosmd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jaylfc/taosmd",
+      "description": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "stars": 88,
+      "updated_at": "2026-12-11T13:26:45Z"
+    },
+    {
+      "id": "mcheli-knowledge",
+      "title": "MCheli/knowledge",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MCheli/knowledge",
+      "description": "Self-hosted reader and editor for a Markdown notes vault: search, diary, maps, a 3D link graph and a claude.ai notes connector, with every edit saved through basic-memory.",
+      "stars": 0,
+      "updated_at": "2026-12-10T10:23:37Z"
+    },
+    {
+      "id": "junghyuny-yoondb",
+      "title": "JungHyunY/yoondb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JungHyunY/yoondb",
+      "description": "Single-file embedded Rust DBMS for AI agent memory, knowledge graphs, and deterministic small-LLM context compilation.",
+      "stars": 0,
+      "updated_at": "2026-12-17T00:50:40Z"
+    },
+    {
+      "id": "comfy-org-comfyui",
+      "title": "Comfy-Org/ComfyUI",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+      "stars": 151656,
+      "updated_at": "2026-12-17T05:39:46Z"
+    },
+    {
+      "id": "qsolkcb-jarvis",
+      "title": "QSOLKCB/JARVIS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/QSOLKCB/JARVIS",
+      "description": "JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.",
+      "stars": 1,
+      "updated_at": "2026-12-14T03:10:23Z"
+    },
+    {
+      "id": "kvmem-kvmem",
+      "title": "kvmem/kvmem",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kvmem/kvmem",
+      "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "stars": 1734,
+      "updated_at": "2026-12-17T05:18:05Z"
+    },
+    {
+      "id": "tetherto-qvac",
+      "title": "tetherto/qvac",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tetherto/qvac",
+      "description": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS.",
+      "stars": 946,
+      "updated_at": "2026-12-17T05:06:26Z"
+    },
+    {
+      "id": "nickmonrad-kernel-ai-assistant",
+      "title": "NickMonrad/kernel-ai-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "description": "Jandal AI \u2014 Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "stars": 39,
+      "updated_at": "2026-11-28T18:40:45Z"
+    }
+  ]
+}
