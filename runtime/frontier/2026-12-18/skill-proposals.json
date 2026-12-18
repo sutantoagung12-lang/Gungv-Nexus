@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-18",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-mcphq-awesome-mcp-servers",
+      "name": "Explore mcpHQ/awesome-mcp-servers",
+      "source": "https://github.com/mcpHQ/awesome-mcp-servers",
+      "problem": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP servers across databases, developer tools, web automation, cloud infrastructure, productivity, AI agents, analytics, and more.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ha2345567-awesome-autonomus-ai-agents",
+      "name": "Explore HA2345567/awesome-autonomus-ai-agents",
+      "source": "https://github.com/HA2345567/awesome-autonomus-ai-agents",
+      "problem": "1,200+ curated autonomous AI agents, orchestration frameworks, production MCP servers, A2A protocols, sandboxes, and OWASP ASI security tools across 20+ verticals.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mikejesus7-ai-agent-templates",
+      "name": "Explore mikejesus7/ai-agent-templates",
+      "source": "https://github.com/mikejesus7/ai-agent-templates",
+      "problem": "AI Agent Templates - n8n workflow automation suite for property research, email outreach, WhatsApp chatbots, browser agents, and specialized AI tasks",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vortex-os-project-vortex",
+      "name": "Explore vortex-os-project/vortex",
+      "source": "https://github.com/vortex-os-project/vortex",
+      "problem": "VortEX \u2014 a work-memory and automation layer for AI coding agents (Claude Code, Codex CLI, Gemini CLI, Cursor).",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sollbai-ortres",
+      "name": "Explore SOLLBAI/Ortres",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "problem": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-recklessfx0-securityaiaudit",
+      "name": "Explore recklessfx0/securityaiaudit",
+      "source": "https://github.com/recklessfx0/securityaiaudit",
+      "problem": "AI-first security audit pack for LLM coding agents: consent-first optional tools, OWASP/ASVS/CWE/CVSS evidence, a database audit lane, a learning loop, and harness adapters.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ckothapa03-pixel-shopping-agentic-ai-mcp",
+      "name": "Explore ckothapa03-pixel/shopping-agentic-ai-mcp",
+      "source": "https://github.com/ckothapa03-pixel/shopping-agentic-ai-mcp",
+      "problem": "Agentic AI shopping assistant: Streamlit + SQLite + Gemini API + MCP tool calling",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ggbdpq-ggbdpq",
+      "name": "Explore ggbdpq/ggbdpq",
+      "source": "https://github.com/ggbdpq/ggbdpq",
+      "problem": "Frontend Engineer \u2192 AI Developer Tooling \u00b7 LLM gateway \u00b7 agent runtime \u00b7 agent skills",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-preloop-preloop",
+      "name": "Explore preloop/preloop",
+      "source": "https://github.com/preloop/preloop",
+      "problem": "The open-source AI agent control plane and software factory: govern every tool and model call.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-z1010223zero-pixel-telegram-muse-bridge",
+      "name": "Explore z1010223zero-pixel/telegram-muse-bridge",
+      "source": "https://github.com/z1010223zero-pixel/telegram-muse-bridge",
+      "problem": "Self-hosted Telegram & WeChat bridge for Meta Muse AI (Gadget SDK) \u2014 24/7 on-demand cloud VM wake-up, multi-account bots, native approval cards, cloud browser screenshots (/screen), zero-webhook long-polling, and SQLite durable delivery.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-citrolabs-ego-lite",
+      "name": "Explore citrolabs/ego-lite",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "problem": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jameszhaoy-jinghong",
+      "name": "Explore JamesZhaoY/jinghong",
+      "source": "https://github.com/JamesZhaoY/jinghong",
+      "problem": "\u7fe9\u82e5\u60ca\u9e3f\uff0c\u843d\u5730\u65e0\u58f0 \u00b7 Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fadymondy-zekra",
+      "name": "Explore fadymondy/zekra",
+      "source": "https://github.com/fadymondy/zekra",
+      "problem": "Zekra (\u0630\u0643\u0631\u0649): shared long-term memory for AI agents over MCP. Hybrid recall, knowledge graph, data sources and chat with citations. Works with Claude Code, Cursor, Codex.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-oplatech-studio-memory-zone",
+      "name": "Explore OplaTech-Studio/memory-zone",
+      "source": "https://github.com/OplaTech-Studio/memory-zone",
+      "problem": "Self-hosted long-term memory and remote code search for AI coding agents: a Graphiti temporal knowledge graph on Neo4j, a hybrid code index and one MCP endpoint.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-robofinsystems-robosystems-app",
+      "name": "Explore RoboFinSystems/robosystems-app",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "problem": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-itenki-gemini-baize-memory",
+      "name": "Explore iTenki/gemini-baize-memory",
+      "source": "https://github.com/iTenki/gemini-baize-memory",
+      "problem": "Baize Memory (\u767d\u6cfd\u8bb0\u5fc6) for Gemini CLI \u2014 Your memory, settled, so every agent knows you like you do. Cross-AI long-term memory MCP extension with Memory Portrait, Instant Memory, Knowledge Base, Knowledge Graph, and Skills. Connect once, keep context across AIs, and stay in full control to confirm, correct, forget, or export.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-qsolkcb-jarvis",
+      "name": "Explore QSOLKCB/JARVIS",
+      "source": "https://github.com/QSOLKCB/JARVIS",
+      "problem": "JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pingshazikdjnd-ai-cover-workflow",
+      "name": "Explore pingshazikdjnd/ai-cover-workflow",
+      "source": "https://github.com/pingshazikdjnd/ai-cover-workflow",
+      "problem": "\u672c\u5730 AI \u7ffb\u5531\u81ea\u52a8\u5316\u63a7\u5236\u53f0\uff08UVR \u4e09\u6bb5\u5e72\u58f0\u5206\u79bb + Google Drive 0-GPU \u7ba1\u7406/\u8bd5\u542c + Colab Applio \u6279\u91cf\u7ffb\u5531\u4e0e GPU \u81ea\u52a8\u91ca\u653e\uff09 | Local Web Console + Google Colab CLI automation for 3-stage UVR separation and Applio batch cover inference",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-leiz-workspace-local-assistant",
+      "name": "Explore Leiz-Workspace/local-assistant",
+      "source": "https://github.com/Leiz-Workspace/local-assistant",
+      "problem": "A modular, privacy-first local AI assistant powered by open-source LLMs, featuring offline inference, RAG, intelligent tool orchestration, and extensible multimodal capabilities.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mesh-llm-skippy",
+      "name": "Explore Mesh-LLM/skippy",
+      "source": "https://github.com/Mesh-LLM/skippy",
+      "problem": "Skippy is an AI inference engine that powers Mesh LLM, for distributed and local workloads ",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kvmem-kvmem",
+      "name": "Explore kvmem/kvmem",
+      "source": "https://github.com/kvmem/kvmem",
+      "problem": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "created_on": "2026-12-18",
+      "policy": "review-before-activation"
+    }
+  ]
+}

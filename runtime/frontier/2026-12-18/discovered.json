@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-18",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "mcphq-awesome-mcp-servers",
+      "title": "mcpHQ/awesome-mcp-servers",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mcpHQ/awesome-mcp-servers",
+      "description": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP servers across databases, developer tools, web automation, cloud infrastructure, productivity, AI agents, analytics, and more.",
+      "stars": 138,
+      "updated_at": "2026-12-16T23:30:37Z"
+    },
+    {
+      "id": "ha2345567-awesome-autonomus-ai-agents",
+      "title": "HA2345567/awesome-autonomus-ai-agents",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/HA2345567/awesome-autonomus-ai-agents",
+      "description": "1,200+ curated autonomous AI agents, orchestration frameworks, production MCP servers, A2A protocols, sandboxes, and OWASP ASI security tools across 20+ verticals.",
+      "stars": 18,
+      "updated_at": "2026-12-18T01:34:56Z"
+    },
+    {
+      "id": "mikejesus7-ai-agent-templates",
+      "title": "mikejesus7/ai-agent-templates",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mikejesus7/ai-agent-templates",
+      "description": "AI Agent Templates - n8n workflow automation suite for property research, email outreach, WhatsApp chatbots, browser agents, and specialized AI tasks",
+      "stars": 0,
+      "updated_at": "2026-12-18T05:02:57Z"
+    },
+    {
+      "id": "vortex-os-project-vortex",
+      "title": "vortex-os-project/vortex",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vortex-os-project/vortex",
+      "description": "VortEX \u2014 a work-memory and automation layer for AI coding agents (Claude Code, Codex CLI, Gemini CLI, Cursor).",
+      "stars": 1,
+      "updated_at": "2026-12-17T22:46:10Z"
+    },
+    {
+      "id": "sollbai-ortres",
+      "title": "SOLLBAI/Ortres",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "description": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "stars": 3,
+      "updated_at": "2026-12-16T08:18:11Z"
+    },
+    {
+      "id": "recklessfx0-securityaiaudit",
+      "title": "recklessfx0/securityaiaudit",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/recklessfx0/securityaiaudit",
+      "description": "AI-first security audit pack for LLM coding agents: consent-first optional tools, OWASP/ASVS/CWE/CVSS evidence, a database audit lane, a learning loop, and harness adapters.",
+      "stars": 3,
+      "updated_at": "2026-12-18T05:02:01Z"
+    },
+    {
+      "id": "ckothapa03-pixel-shopping-agentic-ai-mcp",
+      "title": "ckothapa03-pixel/shopping-agentic-ai-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ckothapa03-pixel/shopping-agentic-ai-mcp",
+      "description": "Agentic AI shopping assistant: Streamlit + SQLite + Gemini API + MCP tool calling",
+      "stars": 1,
+      "updated_at": "2026-12-16T07:12:38Z"
+    },
+    {
+      "id": "ggbdpq-ggbdpq",
+      "title": "ggbdpq/ggbdpq",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ggbdpq/ggbdpq",
+      "description": "Frontend Engineer \u2192 AI Developer Tooling \u00b7 LLM gateway \u00b7 agent runtime \u00b7 agent skills",
+      "stars": 1,
+      "updated_at": "2026-12-07T05:35:00Z"
+    },
+    {
+      "id": "preloop-preloop",
+      "title": "preloop/preloop",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/preloop/preloop",
+      "description": "The open-source AI agent control plane and software factory: govern every tool and model call.",
+      "stars": 103,
+      "updated_at": "2026-12-15T17:39:32Z"
+    },
+    {
+      "id": "z1010223zero-pixel-telegram-muse-bridge",
+      "title": "z1010223zero-pixel/telegram-muse-bridge",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/z1010223zero-pixel/telegram-muse-bridge",
+      "description": "Self-hosted Telegram & WeChat bridge for Meta Muse AI (Gadget SDK) \u2014 24/7 on-demand cloud VM wake-up, multi-account bots, native approval cards, cloud browser screenshots (/screen), zero-webhook long-polling, and SQLite durable delivery.",
+      "stars": 12,
+      "updated_at": "2026-12-17T21:44:48Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23710,
+      "updated_at": "2026-12-18T04:19:31Z"
+    },
+    {
+      "id": "citrolabs-ego-lite",
+      "title": "citrolabs/ego-lite",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "stars": 28436,
+      "updated_at": "2026-12-18T04:54:00Z"
+    },
+    {
+      "id": "jameszhaoy-jinghong",
+      "title": "JamesZhaoY/jinghong",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JamesZhaoY/jinghong",
+      "description": "\u7fe9\u82e5\u60ca\u9e3f\uff0c\u843d\u5730\u65e0\u58f0 \u00b7 Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+      "stars": 101,
+      "updated_at": "2026-12-17T11:50:47Z"
+    },
+    {
+      "id": "fadymondy-zekra",
+      "title": "fadymondy/zekra",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fadymondy/zekra",
+      "description": "Zekra (\u0630\u0643\u0631\u0649): shared long-term memory for AI agents over MCP. Hybrid recall, knowledge graph, data sources and chat with citations. Works with Claude Code, Cursor, Codex.",
+      "stars": 8,
+      "updated_at": "2026-12-10T00:44:25Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 10,
+      "updated_at": "2026-12-14T14:18:25Z"
+    },
+    {
+      "id": "oplatech-studio-memory-zone",
+      "title": "OplaTech-Studio/memory-zone",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/OplaTech-Studio/memory-zone",
+      "description": "Self-hosted long-term memory and remote code search for AI coding agents: a Graphiti temporal knowledge graph on Neo4j, a hybrid code index and one MCP endpoint.",
+      "stars": 2,
+      "updated_at": "2026-12-17T07:41:35Z"
+    },
+    {
+      "id": "robofinsystems-robosystems-app",
+      "title": "RoboFinSystems/robosystems-app",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "description": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "stars": 2,
+      "updated_at": "2026-11-16T18:23:54Z"
+    },
+    {
+      "id": "itenki-gemini-baize-memory",
+      "title": "iTenki/gemini-baize-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iTenki/gemini-baize-memory",
+      "description": "Baize Memory (\u767d\u6cfd\u8bb0\u5fc6) for Gemini CLI \u2014 Your memory, settled, so every agent knows you like you do. Cross-AI long-term memory MCP extension with Memory Portrait, Instant Memory, Knowledge Base, Knowledge Graph, and Skills. Connect once, keep context across AIs, and stay in full control to confirm, correct, forget, or export.",
+      "stars": 0,
+      "updated_at": "2026-12-18T04:08:29Z"
+    },
+    {
+      "id": "qsolkcb-jarvis",
+      "title": "QSOLKCB/JARVIS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/QSOLKCB/JARVIS",
+      "description": "JARVIS is a QSOL-IMC parody of cinematic AI dashboards, powered by real local language inference, British neural speech and a deliberately excessive classical GPU visualisation. Stock Qwen3 weights, no canned conversational responses, no cloud inference, and no arbitrary shell access.",
+      "stars": 1,
+      "updated_at": "2026-12-14T03:10:23Z"
+    },
+    {
+      "id": "pingshazikdjnd-ai-cover-workflow",
+      "title": "pingshazikdjnd/ai-cover-workflow",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/pingshazikdjnd/ai-cover-workflow",
+      "description": "\u672c\u5730 AI \u7ffb\u5531\u81ea\u52a8\u5316\u63a7\u5236\u53f0\uff08UVR \u4e09\u6bb5\u5e72\u58f0\u5206\u79bb + Google Drive 0-GPU \u7ba1\u7406/\u8bd5\u542c + Colab Applio \u6279\u91cf\u7ffb\u5531\u4e0e GPU \u81ea\u52a8\u91ca\u653e\uff09 | Local Web Console + Google Colab CLI automation for 3-stage UVR separation and Applio batch cover inference",
+      "stars": 1,
+      "updated_at": "2026-12-07T06:24:30Z"
+    },
+    {
+      "id": "leiz-workspace-local-assistant",
+      "title": "Leiz-Workspace/local-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Leiz-Workspace/local-assistant",
+      "description": "A modular, privacy-first local AI assistant powered by open-source LLMs, featuring offline inference, RAG, intelligent tool orchestration, and extensible multimodal capabilities.",
+      "stars": 0,
+      "updated_at": "2026-11-23T06:56:20Z"
+    },
+    {
+      "id": "mesh-llm-skippy",
+      "title": "Mesh-LLM/skippy",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Mesh-LLM/skippy",
+      "description": "Skippy is an AI inference engine that powers Mesh LLM, for distributed and local workloads ",
+      "stars": 9,
+      "updated_at": "2026-12-17T21:12:29Z"
+    },
+    {
+      "id": "kvmem-kvmem",
+      "title": "kvmem/kvmem",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kvmem/kvmem",
+      "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "stars": 1755,
+      "updated_at": "2026-12-18T04:30:37Z"
+    }
+  ]
+}
