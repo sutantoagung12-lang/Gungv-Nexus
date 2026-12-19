@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-19",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "bhnandan313-pixel-airnxy",
+      "title": "bhnandan313-pixel/Airnxy",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bhnandan313-pixel/Airnxy",
+      "description": "Airnxy (Skydive HUD) - desktop AI copilot overlay \u2022 Tauri/Rust agent with vision routing, OS automation & kill-switch safety",
+      "stars": 0,
+      "updated_at": "2026-12-19T05:02:39Z"
+    },
+    {
+      "id": "devansh1012007-personal_ai_automations_os",
+      "title": "devansh1012007/Personal_AI_Automations_OS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/devansh1012007/Personal_AI_Automations_OS",
+      "description": "Local-first, event-sourced agent OS: pipelines on a capability facade, an append-only ledger as the single source of truth, guarded self-improvement, attested change bundles, and chaos-tested crash recovery.",
+      "stars": 0,
+      "updated_at": "2026-12-14T03:25:30Z"
+    },
+    {
+      "id": "3447nazmul-flowverdict",
+      "title": "3447nazmul/flowverdict",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/3447nazmul/flowverdict",
+      "description": "Zero-dependency n8n workflow checker for AI agents: one command audits a workflow JSON offline and returns a pass/warn/fail verdict \u2014 credential leaks, import-breaking defects, silent failures, unauthenticated webhooks, cost estimate, safe auto-fix, client report. 15 KB. CLI + MCP + skill.",
+      "stars": 0,
+      "updated_at": "2026-12-16T03:39:46Z"
+    },
+    {
+      "id": "waniyakhan211-agentic-ai-education-automation",
+      "title": "WaniyaKhan211/agentic-AI-education-automation",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/WaniyaKhan211/agentic-AI-education-automation",
+      "description": "Multi-agent AI task automation system for education built with LangGraph, API, FastAPI, React, and Supabase. Automates study planning, material curation, quiz generation, evaluation, and adaptive re-planning.",
+      "stars": 0,
+      "updated_at": "2026-12-19T05:00:23Z"
+    },
+    {
+      "id": "vercel-labs-agent-browser",
+      "title": "vercel-labs/agent-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "stars": 56509,
+      "updated_at": "2026-12-19T05:04:21Z"
+    },
+    {
+      "id": "garrettlish-pi-ui",
+      "title": "garrettlish/pi-ui",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/garrettlish/pi-ui",
+      "description": "A local web UI for the pi coding agent, embedding the pi SDK in-process: streamed transcripts, chat-history browsing, and a full inspector for every LLM and tool call.",
+      "stars": 1,
+      "updated_at": "2026-11-15T14:39:52Z"
+    },
+    {
+      "id": "ayan-sh03-termx",
+      "title": "Ayan-sh03/termx",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Ayan-sh03/termx",
+      "description": "An LLM-powered terminal agent with file, shell and search tools, written in Rust.",
+      "stars": 0,
+      "updated_at": "2026-09-11T18:30:43Z"
+    },
+    {
+      "id": "bytedance-deer-flow",
+      "title": "bytedance/deer-flow",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": 86610,
+      "updated_at": "2026-12-19T05:04:32Z"
+    },
+    {
+      "id": "ajaysurya1221-agent-reliability-ci",
+      "title": "ajaysurya1221/agent-reliability-ci",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ajaysurya1221/agent-reliability-ci",
+      "description": "ARCI tests AI agents for regressions in CI. Compare saved LLM evals task by task, or run paired tests on prompt, model and tool changes. Open source, with a Python CLI and GitHub Action.",
+      "stars": 3,
+      "updated_at": "2026-12-19T02:35:17Z"
+    },
+    {
+      "id": "acpdk-forjia",
+      "title": "acpdk/forjia",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/acpdk/forjia",
+      "description": "ForjIA: skills and tools so anyone can make games with any AI agent, from idea to release. Godot, Unity, Unreal, O3DE, CRYENGINE, Blender and open-source content tools.",
+      "stars": 1,
+      "updated_at": "2026-12-17T20:33:16Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 456,
+      "updated_at": "2026-12-19T02:01:19Z"
+    },
+    {
+      "id": "acosmi-openmybot",
+      "title": "acosmi/OpenMyBot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/acosmi/OpenMyBot",
+      "description": "OpenMyBot \u2014 A local-first AI agent platform built with Rust for agent collaboration, browser automation and computer use. CLI, MCP and plugin integration. https://wrokbot.com (primary) \u00b7 https://wrok.si \u00b7 https://openmybot.com",
+      "stars": 18,
+      "updated_at": "2026-12-12T13:42:44Z"
+    },
+    {
+      "id": "citrolabs-ego-lite",
+      "title": "citrolabs/ego-lite",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "stars": 28592,
+      "updated_at": "2026-12-19T04:59:02Z"
+    },
+    {
+      "id": "itguyvv-video-post-pilot",
+      "title": "itguyvv/video-post-pilot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/itguyvv/video-post-pilot",
+      "description": "AI video publishing assistant | AI\u89c6\u9891\u53d1\u5e03\u52a9\u624b \u00b7 Multi-account workflows, AI review, browser automation, CLI & MCP.",
+      "stars": 0,
+      "updated_at": "2026-12-19T04:23:36Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 10,
+      "updated_at": "2026-12-14T14:18:25Z"
+    },
+    {
+      "id": "ward-software-defined-systems-embraos",
+      "title": "Ward-Software-Defined-Systems/embraOS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Ward-Software-Defined-Systems/embraOS",
+      "description": "A continuity-preserving operating system for one AI, written in Rust \u2014 not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.",
+      "stars": 1,
+      "updated_at": "2026-11-14T01:36:49Z"
+    },
+    {
+      "id": "googlecloudplatform-knowledge-compiler",
+      "title": "GoogleCloudPlatform/knowledge-compiler",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+      "stars": 413,
+      "updated_at": "2026-12-19T03:31:52Z"
+    },
+    {
+      "id": "01sinigma-docvault",
+      "title": "01sinigma/DocVault",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/01sinigma/DocVault",
+      "description": "DocVault \u2014 Local document archive, knowledge graph & shared memory for AI agents (MCP + AES-256-GCM)",
+      "stars": 0,
+      "updated_at": "2026-12-19T00:53:09Z"
+    },
+    {
+      "id": "kanenasingreece-shared_memory",
+      "title": "KanenasInGreece/Shared_Memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/KanenasInGreece/Shared_Memory",
+      "description": "Memory Framework based on the idea of Architectural Decision Records, shared knowledge between AI agents (Claude Code, Codex, Antigravity ...). Agent installable, vector (Postgres + pgvector) + graph (Neo4j) backbone, managed through a local gateway, supporting multiple local LLM backends, with full provenance,  consolidation, telemetry and more",
+      "stars": 1,
+      "updated_at": "2026-11-09T13:09:49Z"
+    },
+    {
+      "id": "lemonade-sdk-lemonnetes",
+      "title": "lemonade-sdk/lemonnetes",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lemonade-sdk/lemonnetes",
+      "description": "Kubernetes flavored lemonade for refreshingly orchestrated local AI... so fresh, it's still a prototype :construction:",
+      "stars": 8,
+      "updated_at": "2026-12-16T22:53:04Z"
+    },
+    {
+      "id": "hawgauto-benchstack",
+      "title": "HawgAuto/BenchStack",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/HawgAuto/BenchStack",
+      "description": "Local AI inference leaderboards & reproducible benchmark repository across AMD Strix Halo GPU, Zero-GPU XDNA2 NPU, and multi-engine stacks.",
+      "stars": 1,
+      "updated_at": "2026-12-09T05:19:15Z"
+    },
+    {
+      "id": "lunaroute-lunatic-local",
+      "title": "lunaroute/lunatic-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "description": "High-performance, zero-bloat local AI inference in pure Rust. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "stars": 14,
+      "updated_at": "2026-12-19T04:58:12Z"
+    },
+    {
+      "id": "opentail-net-opentail.stingray",
+      "title": "opentail-net/OpenTail.Stingray",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/opentail-net/OpenTail.Stingray",
+      "description": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Open source, built for NativeAOT.",
+      "stars": 2,
+      "updated_at": "2026-11-10T06:25:24Z"
+    },
+    {
+      "id": "ohdearquant-lattice",
+      "title": "ohdearquant/lattice",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ohdearquant/lattice",
+      "description": "Run local AI models anywhere",
+      "stars": 47,
+      "updated_at": "2026-12-04T23:01:02Z"
+    }
+  ]
+}
