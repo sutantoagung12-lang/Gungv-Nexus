@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-21",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-thom1505-enterprise-ai-automation-toolkit",
+      "name": "Explore thom1505/Enterprise-AI-Automation-Toolkit",
+      "source": "https://github.com/thom1505/Enterprise-AI-Automation-Toolkit",
+      "problem": "Enterprise-AI-Automation-Toolkit for institutional knowledge retrieval, intelligent agents, workflow automation and responsible AI governance.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jihoo125-skydive",
+      "name": "Explore Jihoo125/skydive",
+      "source": "https://github.com/Jihoo125/skydive",
+      "problem": "Open Skydive - Independent open-source AI desktop agent for Windows 10/11 with custom AI endpoint support (Chat Completions & Responses APIs, Windows UI Automation, native OCR, safety approvals, and voice).",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-manishiitg-agentworks",
+      "name": "Explore manishiitg/agentworks",
+      "source": "https://github.com/manishiitg/agentworks",
+      "problem": "Multiplayer AI across multiple coding CLIs \u2014 run Claude Code, Codex, Cursor, Antigravity & Pi side by side in a unified team workspace with shared skills, tools, deep context, and 24/7 workflows. MIT open source.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-marcusquinn-aidevops",
+      "name": "Explore marcusquinn/aidevops",
+      "source": "https://github.com/marcusquinn/aidevops",
+      "problem": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Opinionated tools, services, CLI & API stack for speed, security, and 24/7 results. Open-source first. SOTA everything. The best AI harness for GitHub & teamwork.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-langgenius-dify",
+      "name": "Explore langgenius/dify",
+      "source": "https://github.com/langgenius/dify",
+      "problem": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-axisvela-praxo-core-objc",
+      "name": "Explore axisvela/praxo-core-objc",
+      "source": "https://github.com/axisvela/praxo-core-objc",
+      "problem": "PRAXO-CORE (praxocore) Objective-C implementation: embeddable AI agent framework with policy, tools, events, and checkpoints",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-axisvela-praxo-core-delphi",
+      "name": "Explore axisvela/praxo-core-delphi",
+      "source": "https://github.com/axisvela/praxo-core-delphi",
+      "problem": "PRAXO-CORE (praxocore) Delphi / Free Pascal implementation: embeddable AI agent framework with policy, tools, events, and checkpoints",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-axisvela-praxo-core-octave",
+      "name": "Explore axisvela/praxo-core-octave",
+      "source": "https://github.com/axisvela/praxo-core-octave",
+      "problem": "PRAXO-CORE (praxocore) GNU Octave implementation: embeddable AI agent framework with policy, tools, events, and checkpoints",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-axisvela-praxo-core-matlab",
+      "name": "Explore axisvela/praxo-core-matlab",
+      "source": "https://github.com/axisvela/praxo-core-matlab",
+      "problem": "PRAXO-CORE (praxocore) MATLAB implementation: embeddable AI agent framework with policy, tools, events, and checkpoints",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-axisvela-praxo-core-cobol",
+      "name": "Explore axisvela/praxo-core-cobol",
+      "source": "https://github.com/axisvela/praxo-core-cobol",
+      "problem": "PRAXO-CORE (praxocore) COBOL implementation: embeddable AI agent framework with policy, tools, events, and checkpoints",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lightpanda-io-browser",
+      "name": "Explore lightpanda-io/browser",
+      "source": "https://github.com/lightpanda-io/browser",
+      "problem": "Lightpanda: the headless browser designed for AI and automation",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nottelabs-notte",
+      "name": "Explore nottelabs/notte",
+      "source": "https://github.com/nottelabs/notte",
+      "problem": "Cloud browser infrastructure and web automation platform for your AI and coding agents",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-viox-development-alice-agent",
+      "name": "Explore Viox-Development/alice-agent",
+      "source": "https://github.com/Viox-Development/alice-agent",
+      "problem": "Desktop AI agent that runs on your PC: voice, computer use, browser, phone app, memory and autonomous agent teams. Works with free API tiers or your own subscriptions.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-latentcat-syncast-skills",
+      "name": "Explore latentcat/syncast-skills",
+      "source": "https://github.com/latentcat/syncast-skills",
+      "problem": "Syncast skills for AI agents \u2014 CLI generation, browser automation, and project operations",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-coderback-windrush",
+      "name": "Explore coderback/Windrush",
+      "source": "https://github.com/coderback/Windrush",
+      "problem": "Windrush is an AI career transition platform that parses CVs, scores AI automation exposure, finds and ranks matching jobs, generates tailored CVs/cover letters, and can auto-apply via browser automation with built-in guardrails and audit logging.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-junghyuny-yoondb",
+      "name": "Explore JungHyunY/yoondb",
+      "source": "https://github.com/JungHyunY/yoondb",
+      "problem": "Single-file embedded Rust DBMS for AI agent memory, knowledge graphs, and deterministic small-LLM context compilation.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ginpika-rukksh",
+      "name": "Explore ginpika/rukksh",
+      "source": "https://github.com/ginpika/rukksh",
+      "problem": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-doobidoo-mcp-memory-service",
+      "name": "Explore doobidoo/mcp-memory-service",
+      "source": "https://github.com/doobidoo/mcp-memory-service",
+      "problem": "Open-source persistent memory for AI agent pipelines (LangGraph, CrewAI, AutoGen) and Claude. REST API + knowledge graph + autonomous consolidation.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaylfc-taosmd",
+      "name": "Explore jaylfc/taosmd",
+      "source": "https://github.com/jaylfc/taosmd",
+      "problem": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chukarai-vibe_assembly",
+      "name": "Explore ChukarAI/Vibe_Assembly",
+      "source": "https://github.com/ChukarAI/Vibe_Assembly",
+      "problem": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lunaroute-lunatic-local",
+      "name": "Explore lunaroute/lunatic-local",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "problem": "High-performance, zero-bloat local AI inference in pure Rust. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-posidon16-redgum-inference",
+      "name": "Explore posidon16/redgum-inference",
+      "source": "https://github.com/posidon16/redgum-inference",
+      "problem": "High-performance local inference engine for DeepSeek V4.1 Flash 1214 on AMD GPUs. Native MXFP4 and MXFP8 precision, hybrid CPU/GPU execution, NVMe-backed Engram, speculative decoding, 256K context and multimodal support. Achieves 60 tokens/s on dual Radeon AI PRO R9700s.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-leiz-workspace-local-assistant",
+      "name": "Explore Leiz-Workspace/local-assistant",
+      "source": "https://github.com/Leiz-Workspace/local-assistant",
+      "problem": "A modular, privacy-first local AI assistant powered by open-source LLMs, featuring offline inference, RAG, intelligent tool orchestration, and extensible multimodal capabilities.",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-micrinf-micrinf",
+      "name": "Explore Micrinf/micrinf",
+      "source": "https://github.com/Micrinf/micrinf",
+      "problem": "A lightweight, high-performance inference engine for local AI. Chat \u00b7 Select & Ask \u00b7 Capture & Ask \u00b7 Document OCR \u00b7 Document Q&A   \u00b7   All on your Mac",
+      "created_on": "2026-12-21",
+      "policy": "review-before-activation"
+    }
+  ]
+}
