@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-22",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-logeshlodi-ai-qa-platform",
+      "name": "Explore logeshlodi/AI-QA-Platform",
+      "source": "https://github.com/logeshlodi/AI-QA-Platform",
+      "problem": "AI-assisted Playwright + TypeScript test automation platform: self-healing, agents with measured accuracy, run history, CI on GitHub Actions, Azure DevOps and Jenkins.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-greenmachine582-train-valley-world-solver",
+      "name": "Explore GreenMachine582/train-valley-world-solver",
+      "source": "https://github.com/GreenMachine582/train-valley-world-solver",
+      "problem": "An intelligent railway automation and puzzle-solving agent for Train Valley World, using Python, computer vision, AI and optimisation algorithms to analyse game states, plan efficient rail networks, and autonomously solve levels against configurable objectives.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chippingway-chipping-orchestrator",
+      "name": "Explore chippingway/chipping-orchestrator",
+      "source": "https://github.com/chippingway/chipping-orchestrator",
+      "problem": "Autonomous AI coding agent orchestrator. Watches GitHub issues, spawns Claude Code, Codex CLI, or Antigravity CLI in isolated git worktrees, opens PRs, and runs an independent reviewer pass. Self-hosted, Python, multi-repo.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-bobbychoudhary7707-bobby-s-ultron",
+      "name": "Explore BobbyChoudhary7707/Bobby-s-ULTRON",
+      "source": "https://github.com/BobbyChoudhary7707/Bobby-s-ULTRON",
+      "problem": "Ultron is an open-source personal AI assistant that brings voice interaction, intelligent automation, and PC control into one platform. Featuring local AI models, memory, vision, and smart agents, Ultron helps you automate tasks, interact naturally, and stay in control of your digital world.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-viox-development-alice-agent",
+      "name": "Explore Viox-Development/alice-agent",
+      "source": "https://github.com/Viox-Development/alice-agent",
+      "problem": "Desktop AI agent that runs on your PC: voice, computer use, browser, phone app, memory and autonomous agent teams. Works with free API tiers or your own subscriptions.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yuanquanlink-wechat-ai-agent",
+      "name": "Explore yuanquanlink/wechat-ai-agent",
+      "source": "https://github.com/yuanquanlink/wechat-ai-agent",
+      "problem": "5-layer WeChat AI Agent MVP (Python + Webhook + SQLite + Docker + OpenAI-compatible LLMs) with persona isolation, dedup, debounce, tool calling & mock mode.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-the-protobuf-project-codemode",
+      "name": "Explore the-protobuf-project/codemode",
+      "source": "https://github.com/the-protobuf-project/codemode",
+      "problem": "Protoc plugin generating typed, sandboxed Code Mode APIs from gRPC protos: AI agents write TypeScript instead of tool calls.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-balamuruganpg-trustbreaker",
+      "name": "Explore balamuruganpg/trustbreaker",
+      "source": "https://github.com/balamuruganpg/trustbreaker",
+      "problem": "Agent trace scanner for unsafe LLM tool use \u2014 deterministic trace-policy rules plus a learned sequence classifier, measured on an adversarial trace benchmark.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-arnoldoaguilardeleon-eng-aether",
+      "name": "Explore arnoldoaguilardeleon-eng/Aether",
+      "source": "https://github.com/arnoldoaguilardeleon-eng/Aether",
+      "problem": "A local-first AI assistant for developers, built around intelligent agents, persistent memory, and secure tool execution.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-asifmd1806-leeway",
+      "name": "Explore asifmd1806/leeway",
+      "source": "https://github.com/asifmd1806/leeway",
+      "problem": "an extensible agent harness with bot orchestration: teams of AI bots, each with its own purpose, memory and tools, that plan work and hand tasks to each other, on any model.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hackero112-nimo-pilot",
+      "name": "Explore HackerO112/Nimo-pilot",
+      "source": "https://github.com/HackerO112/Nimo-pilot",
+      "problem": "NimoPilot \u2014 free AI web agent in a browser side panel powered by NVIDIA NIM. Reads pages, clicks, fills forms and uploads files with human-in-the-loop confirmation.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kevin527-kar-dsh-browser-bridge-persistent-browser-automation-environment-for-deepseek-harness-dsh-mcp-ai-",
+      "name": "Explore Kevin527-kar/DSH-Browser-Bridge-Persistent-Browser-Automation-Environment-for-DeepSeek-Harness-DSH-MCP-AI-",
+      "source": "https://github.com/Kevin527-kar/DSH-Browser-Bridge-Persistent-Browser-Automation-Environment-for-DeepSeek-Harness-DSH-MCP-AI-",
+      "problem": " BridgePersistent Browser Automation Environment for \u4e00\u4e2a\u9762\u5411 DSH \u7684\u6301\u4e45\u5316\u6d4f\u89c8\u5668\u81ea\u52a8\u5316\u90e8\u7f72\u5de5\u5177\uff0c\u901a\u8fc7\u72ec\u7acb\u6d4f\u89c8\u5668\u914d\u7f6e\u6587\u4ef6\u548c MCP \u534f\u8bae\uff0c\u8ba9 AI \u667a\u80fd\u4f53\u80fd\u591f\u5728\u7528\u6237\u6388\u6743\u4e0b\u64cd\u4f5c\u5df2\u7ecf\u767b\u5f55\u7684\u7f51\u7ad9\uff0c\u65e0\u9700\u6307\u5b9a\u6d4f\u89c8\u5668\uff0c\u5404\u4e2a\u667a\u80fd\u4f53\u901a\u7528\u8be5\u6d4f\u89c8\u5668\u3002",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-parkblues-spertable",
+      "name": "Explore parkblues/spertable",
+      "source": "https://github.com/parkblues/spertable",
+      "problem": "Local photo organizer that runs in your browser. Sort photos into folders with keys 1-9 or drag and drop, tag them, and recover rejects from _Trash. No install, no upload. Folder access needs Chrome or Edge.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-moretea-labs-forge",
+      "name": "Explore moretea-labs/forge",
+      "source": "https://github.com/moretea-labs/forge",
+      "problem": "Local-first, model-agnostic MCP execution runtime for AI assistants \u2014 permission-scoped computer use, code, browser automation, and recoverable workflows.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-swapnildahiphale-opensre",
+      "name": "Explore swapnildahiphale/OpenSRE",
+      "source": "https://github.com/swapnildahiphale/OpenSRE",
+      "problem": "OpenSRE \u2014 the memory-first AI SRE. Self-hosted incident investigation with episodic memory, knowledge graph, web console, Slack & Teams. opensre.in",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-cellaxon-seogo",
+      "name": "Explore cellaxon/seogo",
+      "source": "https://github.com/cellaxon/seogo",
+      "problem": "Configurable Markdown knowledge graph and memory server for AI agents (MCP)",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mhat-dev-khemnora",
+      "name": "Explore MHAT-DEV/KHEMNORA",
+      "source": "https://github.com/MHAT-DEV/KHEMNORA",
+      "problem": "Local-first AI Memory & Knowledge OS built with Rust. A persistent, searchable knowledge system for humans and AI agents, featuring hybrid retrieval, knowledge graphs, context assembly, MCP integration, and a native Windows desktop application.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ironrace-ironmem",
+      "name": "Explore ironrace/ironmem",
+      "source": "https://github.com/ironrace/ironmem",
+      "problem": "AI memory MCP server \u2014 semantic search + knowledge graph in a single binary",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-myrgic-cogos",
+      "name": "Explore myrgic/cogos",
+      "source": "https://github.com/myrgic/cogos",
+      "problem": "Local Go daemon that gives AI tools persistent shared workspace state. Context assembly, multi-provider inference routing, hash-chained ledger, MCP server.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-99plug-llm-inference-latency-index-2026",
+      "name": "Explore 99plug/llm-inference-latency-index-2026",
+      "source": "https://github.com/99plug/llm-inference-latency-index-2026",
+      "problem": "2026 LLM, GPU & Voice AI Inference Latency, Tokens/Sec & $/1M Token TCO Benchmark Dataset (Frontier API vs vLLM/SGLang NVFP4 vs Replicate vs ElevenAgents vs Local MLX) \u2014 by 99plug.com",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chukarai-vibe_assembly",
+      "name": "Explore ChukarAI/Vibe_Assembly",
+      "source": "https://github.com/ChukarAI/Vibe_Assembly",
+      "problem": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rferrari-boar-app",
+      "name": "Explore rferrari/boar-app",
+      "source": "https://github.com/rferrari/boar-app",
+      "problem": "BOAR - Adaptive Local Intelligence",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jahseh618-jahseh618",
+      "name": "Explore JAHSEH618/JAHSEH618",
+      "source": "https://github.com/JAHSEH618/JAHSEH618",
+      "problem": "Jahseh Liu \u2014 AI Agent Builder & Local Inference Optimizer",
+      "created_on": "2026-12-22",
+      "policy": "review-before-activation"
+    }
+  ]
+}
