@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-23",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "footloose9-hyperfabric-evolution",
+      "title": "Footloose9/hyperfabric-evolution",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Footloose9/hyperfabric-evolution",
+      "description": "Open-source research lab for blockchain, AI agents, automation, security, privacy, cryptography, and communication protocols. Reproducible tests, synthetic evidence tools, and a manual read-only XRPL preview.",
+      "stars": 2,
+      "updated_at": "2026-12-13T23:25:15Z"
+    },
+    {
+      "id": "e6nola-ai-agent-bridge-showcase",
+      "title": "E6nola/ai-agent-bridge-showcase",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/E6nola/ai-agent-bridge-showcase",
+      "description": "Architecture showcase and audit case study for Agent Bridge \u2014 a local 9-agent AI workspace with single-source rule sync.",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:47:35Z"
+    },
+    {
+      "id": "alexmah123-dotasset-unity",
+      "title": "AlexMah123/dotasset-unity",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AlexMah123/dotasset-unity",
+      "description": "DotAsset for Unity: export, create, edit, migrate and audit Unity assets from the command line, editor open or closed. Built for scripts and AI agents.",
+      "stars": 3,
+      "updated_at": "2026-11-12T03:40:19Z"
+    },
+    {
+      "id": "langgenius-dify",
+      "title": "langgenius/dify",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 163566,
+      "updated_at": "2026-12-23T05:27:10Z"
+    },
+    {
+      "id": "zephyr7030-droidbridge",
+      "title": "zephyr7030/DroidBridge",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/zephyr7030/DroidBridge",
+      "description": "On-device MCP server for Android. Let ChatGPT, Gemini, Claude and other AI agents see and operate your phone, work on a second screen while you keep using it, and run saved automations. App edition (Accessibility/Shizuku) or root edition (Magisk/KernelSU/APatch). No PC, no ADB. \u5353\u7231\u6865",
+      "stars": 56,
+      "updated_at": "2026-12-23T02:52:00Z"
+    },
+    {
+      "id": "mazharmik-python-ai-agent-ollama",
+      "title": "MAZHARMIK/python-ai-agent-ollama",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MAZHARMIK/python-ai-agent-ollama",
+      "description": "A local AI agent built from scratch in Python with Ollama: conversation memory, system prompts, and multi-step tool calling.",
+      "stars": 57,
+      "updated_at": "2026-12-18T11:28:14Z"
+    },
+    {
+      "id": "jsonbored-awesome-claude",
+      "title": "JSONbored/awesome-claude",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/JSONbored/awesome-claude",
+      "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
+      "stars": 311,
+      "updated_at": "2026-12-22T10:08:11Z"
+    },
+    {
+      "id": "saxeum-phlaude-code",
+      "title": "saxeum/phlaude-code",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/saxeum/phlaude-code",
+      "description": "A CLI chat agent in C: OpenRouter, one bash tool, streaming SSE, context eviction, and an experimental pane view.",
+      "stars": 0,
+      "updated_at": "2026-12-13T00:44:38Z"
+    },
+    {
+      "id": "ashlrai-spool",
+      "title": "ashlrai/spool",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ashlrai/spool",
+      "description": "Every tool in one loop. Runs your coding agents, models and computers as one team that shares the work, checks itself and ships what holds up.",
+      "stars": 1,
+      "updated_at": "2026-12-22T10:56:58Z"
+    },
+    {
+      "id": "answertsundere-browserpilot",
+      "title": "answertsundere/browserpilot",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/answertsundere/browserpilot",
+      "description": "Local-first AI browser copilot in your Chrome side panel. Teach once, replay at 0 tokens (Trace-to-Skill), human-like DOM + native CDP input, anti-ban Stealth mode & hard-risk cooldown lock, API replay & 7x24 sentinel monitors. Zero-dependency Python backend / one-click Windows .exe.",
+      "stars": 1,
+      "updated_at": "2026-12-23T00:44:57Z"
+    },
+    {
+      "id": "tort1k558-camouflow",
+      "title": "Tort1k558/Camouflow",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Tort1k558/Camouflow",
+      "description": "Local-first anti-detect browser workspace: isolated profiles, AI agents, visual automation, Record & Replay, proxies and team workflows. Powered by Camoufox and CloakBrowser; Glint, our own Chromium engine, is in development.",
+      "stars": 66,
+      "updated_at": "2026-12-19T10:13:19Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23742,
+      "updated_at": "2026-12-23T03:16:10Z"
+    },
+    {
+      "id": "abela4-exam",
+      "title": "abela4/Exam",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/abela4/Exam",
+      "description": "SEB AI Agent is a stealthy automation tool that captures screenshots to read and answer questions in Safe Exam Browser using AI, while staying hidden in the background.",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:34:03Z"
+    },
+    {
+      "id": "lucifero-beep-jarvis",
+      "title": "LUCIFERO-beep/jarvis",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/LUCIFERO-beep/jarvis",
+      "description": "J.A.R.V.I.S - autonomous AI operating assistant for Windows: transparent glass-cockpit HUD, GPU WebGL eye, Electron overlay, voice (EN/TA), features (browser/apps, MCP/KiCad, skills.sh, automations, Skydive) and bring-your-own AI provider (Google AI Studio, Ollama, OpenAI-compatible).",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:40:46Z"
+    },
+    {
+      "id": "studiomeyer-io-studiomeyer-memory",
+      "title": "studiomeyer-io/studiomeyer-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/studiomeyer-io/studiomeyer-memory",
+      "description": "StudioMeyer Memory connects AI clients to a shared knowledge graph via MCP. Tools depend on the connection profile. Monthly plans for new subscriptions include Free, Pro (\u20ac19) and Team (\u20ac59). Custom plans on request.",
+      "stars": 6,
+      "updated_at": "2026-12-22T19:21:31Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 10,
+      "updated_at": "2026-12-14T14:18:25Z"
+    },
+    {
+      "id": "agentbigbrain-tedd",
+      "title": "AgentBigBrain/Tedd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "description": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "stars": 1,
+      "updated_at": "2026-11-11T18:49:57Z"
+    },
+    {
+      "id": "hyperb1iss-sibyl",
+      "title": "hyperb1iss/sibyl",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hyperb1iss/sibyl",
+      "description": "Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by Claude Code, Codex, OpenCode, Cursor, and the agents you build.",
+      "stars": 71,
+      "updated_at": "2026-11-28T10:23:51Z"
+    },
+    {
+      "id": "jaylfc-taosmd",
+      "title": "jaylfc/taosmd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jaylfc/taosmd",
+      "description": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "stars": 88,
+      "updated_at": "2026-12-11T13:26:45Z"
+    },
+    {
+      "id": "lunaroute-lunatic-local",
+      "title": "lunaroute/lunatic-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "description": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "stars": 16,
+      "updated_at": "2026-12-23T00:31:44Z"
+    },
+    {
+      "id": "huadongzhang97-mana",
+      "title": "huadongzhang97/Mana",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/huadongzhang97/Mana",
+      "description": "Local inference and personal AI agents for Windows and Linux",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:02:41Z"
+    },
+    {
+      "id": "maccracken-hoosh",
+      "title": "MacCracken/hoosh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MacCracken/hoosh",
+      "description": "AI inference Gateway \u2014 multi-provider LLM routing, local model serving, speech-to-text, and token budget management",
+      "stars": 4,
+      "updated_at": "2026-11-11T22:40:37Z"
+    },
+    {
+      "id": "iron-24-inferlab",
+      "title": "iron-24/InferLab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iron-24/InferLab",
+      "description": "Lightweight local AI inference",
+      "stars": 0,
+      "updated_at": "2026-12-23T05:35:27Z"
+    },
+    {
+      "id": "phucpm89-hydra-studio",
+      "title": "PhucPM89/hydra-studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/PhucPM89/hydra-studio",
+      "description": "Zero-SDK 3-tier OpenCL/AVX2 MoE inference engine (Qwen4-35B on 4GB VRAM) + VS Code-style Local/Cloud AI Agent IDE with real Chrome CDP",
+      "stars": 0,
+      "updated_at": "2026-12-22T19:45:53Z"
+    }
+  ]
+}

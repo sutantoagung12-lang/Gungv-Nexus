@@ -1,0 +1,29 @@
+# Daily Frontier — 2026-12-23
+
+Discovered nodes: 24
+
+## Nodes
+- [Footloose9/hyperfabric-evolution](https://github.com/Footloose9/hyperfabric-evolution) — Open-source research lab for blockchain, AI agents, automation, security, privacy, cryptography, and communication protocols. Reproducible tests, synthetic evidence tools, and a manual read-only XRPL preview.
+- [E6nola/ai-agent-bridge-showcase](https://github.com/E6nola/ai-agent-bridge-showcase) — Architecture showcase and audit case study for Agent Bridge — a local 9-agent AI workspace with single-source rule sync.
+- [AlexMah123/dotasset-unity](https://github.com/AlexMah123/dotasset-unity) — DotAsset for Unity: export, create, edit, migrate and audit Unity assets from the command line, editor open or closed. Built for scripts and AI agents.
+- [langgenius/dify](https://github.com/langgenius/dify) — Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
+- [zephyr7030/DroidBridge](https://github.com/zephyr7030/DroidBridge) — On-device MCP server for Android. Let ChatGPT, Gemini, Claude and other AI agents see and operate your phone, work on a second screen while you keep using it, and run saved automations. App edition (Accessibility/Shizuku) or root edition (Magisk/KernelSU/APatch). No PC, no ADB. 卓爱桥
+- [MAZHARMIK/python-ai-agent-ollama](https://github.com/MAZHARMIK/python-ai-agent-ollama) — A local AI agent built from scratch in Python with Ollama: conversation memory, system prompts, and multi-step tool calling.
+- [JSONbored/awesome-claude](https://github.com/JSONbored/awesome-claude) — HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.
+- [saxeum/phlaude-code](https://github.com/saxeum/phlaude-code) — A CLI chat agent in C: OpenRouter, one bash tool, streaming SSE, context eviction, and an experimental pane view.
+- [ashlrai/spool](https://github.com/ashlrai/spool) — Every tool in one loop. Runs your coding agents, models and computers as one team that shares the work, checks itself and ships what holds up.
+- [answertsundere/browserpilot](https://github.com/answertsundere/browserpilot) — Local-first AI browser copilot in your Chrome side panel. Teach once, replay at 0 tokens (Trace-to-Skill), human-like DOM + native CDP input, anti-ban Stealth mode & hard-risk cooldown lock, API replay & 7x24 sentinel monitors. Zero-dependency Python backend / one-click Windows .exe.
+- [Tort1k558/Camouflow](https://github.com/Tort1k558/Camouflow) — Local-first anti-detect browser workspace: isolated profiles, AI agents, visual automation, Record & Replay, proxies and team workflows. Powered by Camoufox and CloakBrowser; Glint, our own Chromium engine, is in development.
+- [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) — Automate browser based workflows with AI
+- [abela4/Exam](https://github.com/abela4/Exam) — SEB AI Agent is a stealthy automation tool that captures screenshots to read and answer questions in Safe Exam Browser using AI, while staying hidden in the background.
+- [LUCIFERO-beep/jarvis](https://github.com/LUCIFERO-beep/jarvis) — J.A.R.V.I.S - autonomous AI operating assistant for Windows: transparent glass-cockpit HUD, GPU WebGL eye, Electron overlay, voice (EN/TA), features (browser/apps, MCP/KiCad, skills.sh, automations, Skydive) and bring-your-own AI provider (Google AI Studio, Ollama, OpenAI-compatible).
+- [studiomeyer-io/studiomeyer-memory](https://github.com/studiomeyer-io/studiomeyer-memory) — StudioMeyer Memory connects AI clients to a shared knowledge graph via MCP. Tools depend on the connection profile. Monthly plans for new subscriptions include Free, Pro (€19) and Team (€59). Custom plans on request.
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [AgentBigBrain/Tedd](https://github.com/AgentBigBrain/Tedd) — 🧠 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.
+- [hyperb1iss/sibyl](https://github.com/hyperb1iss/sibyl) — Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by Claude Code, Codex, OpenCode, Cursor, and the agents you build.
+- [jaylfc/taosmd](https://github.com/jaylfc/taosmd) — Local-first AI memory — runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.
+- [lunaroute/lunatic-local](https://github.com/lunaroute/lunatic-local) — High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute
+- [huadongzhang97/Mana](https://github.com/huadongzhang97/Mana) — Local inference and personal AI agents for Windows and Linux
+- [MacCracken/hoosh](https://github.com/MacCracken/hoosh) — AI inference Gateway — multi-provider LLM routing, local model serving, speech-to-text, and token budget management
+- [iron-24/InferLab](https://github.com/iron-24/InferLab) — Lightweight local AI inference
+- [PhucPM89/hydra-studio](https://github.com/PhucPM89/hydra-studio) — Zero-SDK 3-tier OpenCL/AVX2 MoE inference engine (Qwen4-35B on 4GB VRAM) + VS Code-style Local/Cloud AI Agent IDE with real Chrome CDP

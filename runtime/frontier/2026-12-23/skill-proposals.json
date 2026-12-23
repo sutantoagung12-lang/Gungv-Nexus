@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-23",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-footloose9-hyperfabric-evolution",
+      "name": "Explore Footloose9/hyperfabric-evolution",
+      "source": "https://github.com/Footloose9/hyperfabric-evolution",
+      "problem": "Open-source research lab for blockchain, AI agents, automation, security, privacy, cryptography, and communication protocols. Reproducible tests, synthetic evidence tools, and a manual read-only XRPL preview.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-e6nola-ai-agent-bridge-showcase",
+      "name": "Explore E6nola/ai-agent-bridge-showcase",
+      "source": "https://github.com/E6nola/ai-agent-bridge-showcase",
+      "problem": "Architecture showcase and audit case study for Agent Bridge \u2014 a local 9-agent AI workspace with single-source rule sync.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-alexmah123-dotasset-unity",
+      "name": "Explore AlexMah123/dotasset-unity",
+      "source": "https://github.com/AlexMah123/dotasset-unity",
+      "problem": "DotAsset for Unity: export, create, edit, migrate and audit Unity assets from the command line, editor open or closed. Built for scripts and AI agents.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-langgenius-dify",
+      "name": "Explore langgenius/dify",
+      "source": "https://github.com/langgenius/dify",
+      "problem": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-zephyr7030-droidbridge",
+      "name": "Explore zephyr7030/DroidBridge",
+      "source": "https://github.com/zephyr7030/DroidBridge",
+      "problem": "On-device MCP server for Android. Let ChatGPT, Gemini, Claude and other AI agents see and operate your phone, work on a second screen while you keep using it, and run saved automations. App edition (Accessibility/Shizuku) or root edition (Magisk/KernelSU/APatch). No PC, no ADB. \u5353\u7231\u6865",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mazharmik-python-ai-agent-ollama",
+      "name": "Explore MAZHARMIK/python-ai-agent-ollama",
+      "source": "https://github.com/MAZHARMIK/python-ai-agent-ollama",
+      "problem": "A local AI agent built from scratch in Python with Ollama: conversation memory, system prompts, and multi-step tool calling.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jsonbored-awesome-claude",
+      "name": "Explore JSONbored/awesome-claude",
+      "source": "https://github.com/JSONbored/awesome-claude",
+      "problem": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-saxeum-phlaude-code",
+      "name": "Explore saxeum/phlaude-code",
+      "source": "https://github.com/saxeum/phlaude-code",
+      "problem": "A CLI chat agent in C: OpenRouter, one bash tool, streaming SSE, context eviction, and an experimental pane view.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ashlrai-spool",
+      "name": "Explore ashlrai/spool",
+      "source": "https://github.com/ashlrai/spool",
+      "problem": "Every tool in one loop. Runs your coding agents, models and computers as one team that shares the work, checks itself and ships what holds up.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-answertsundere-browserpilot",
+      "name": "Explore answertsundere/browserpilot",
+      "source": "https://github.com/answertsundere/browserpilot",
+      "problem": "Local-first AI browser copilot in your Chrome side panel. Teach once, replay at 0 tokens (Trace-to-Skill), human-like DOM + native CDP input, anti-ban Stealth mode & hard-risk cooldown lock, API replay & 7x24 sentinel monitors. Zero-dependency Python backend / one-click Windows .exe.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tort1k558-camouflow",
+      "name": "Explore Tort1k558/Camouflow",
+      "source": "https://github.com/Tort1k558/Camouflow",
+      "problem": "Local-first anti-detect browser workspace: isolated profiles, AI agents, visual automation, Record & Replay, proxies and team workflows. Powered by Camoufox and CloakBrowser; Glint, our own Chromium engine, is in development.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-abela4-exam",
+      "name": "Explore abela4/Exam",
+      "source": "https://github.com/abela4/Exam",
+      "problem": "SEB AI Agent is a stealthy automation tool that captures screenshots to read and answer questions in Safe Exam Browser using AI, while staying hidden in the background.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lucifero-beep-jarvis",
+      "name": "Explore LUCIFERO-beep/jarvis",
+      "source": "https://github.com/LUCIFERO-beep/jarvis",
+      "problem": "J.A.R.V.I.S - autonomous AI operating assistant for Windows: transparent glass-cockpit HUD, GPU WebGL eye, Electron overlay, voice (EN/TA), features (browser/apps, MCP/KiCad, skills.sh, automations, Skydive) and bring-your-own AI provider (Google AI Studio, Ollama, OpenAI-compatible).",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-studiomeyer-io-studiomeyer-memory",
+      "name": "Explore studiomeyer-io/studiomeyer-memory",
+      "source": "https://github.com/studiomeyer-io/studiomeyer-memory",
+      "problem": "StudioMeyer Memory connects AI clients to a shared knowledge graph via MCP. Tools depend on the connection profile. Monthly plans for new subscriptions include Free, Pro (\u20ac19) and Team (\u20ac59). Custom plans on request.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-agentbigbrain-tedd",
+      "name": "Explore AgentBigBrain/Tedd",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "problem": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hyperb1iss-sibyl",
+      "name": "Explore hyperb1iss/sibyl",
+      "source": "https://github.com/hyperb1iss/sibyl",
+      "problem": "Cross-agent memory for AI coding tools: one self-hostable knowledge graph shared by Claude Code, Codex, OpenCode, Cursor, and the agents you build.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-jaylfc-taosmd",
+      "name": "Explore jaylfc/taosmd",
+      "source": "https://github.com/jaylfc/taosmd",
+      "problem": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lunaroute-lunatic-local",
+      "name": "Explore lunaroute/lunatic-local",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "problem": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-huadongzhang97-mana",
+      "name": "Explore huadongzhang97/Mana",
+      "source": "https://github.com/huadongzhang97/Mana",
+      "problem": "Local inference and personal AI agents for Windows and Linux",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-maccracken-hoosh",
+      "name": "Explore MacCracken/hoosh",
+      "source": "https://github.com/MacCracken/hoosh",
+      "problem": "AI inference Gateway \u2014 multi-provider LLM routing, local model serving, speech-to-text, and token budget management",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-iron-24-inferlab",
+      "name": "Explore iron-24/InferLab",
+      "source": "https://github.com/iron-24/InferLab",
+      "problem": "Lightweight local AI inference",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-phucpm89-hydra-studio",
+      "name": "Explore PhucPM89/hydra-studio",
+      "source": "https://github.com/PhucPM89/hydra-studio",
+      "problem": "Zero-SDK 3-tier OpenCL/AVX2 MoE inference engine (Qwen4-35B on 4GB VRAM) + VS Code-style Local/Cloud AI Agent IDE with real Chrome CDP",
+      "created_on": "2026-12-23",
+      "policy": "review-before-activation"
+    }
+  ]
+}
