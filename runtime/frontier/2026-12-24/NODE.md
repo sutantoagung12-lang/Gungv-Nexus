@@ -1,0 +1,29 @@
+# Daily Frontier — 2026-12-24
+
+Discovered nodes: 24
+
+## Nodes
+- [ImperialSpy/framebrief](https://github.com/ImperialSpy/framebrief) — Offline desktop tool to turn any video frame or 3D GLB animation pose into a structured visual brief for AI agents and collaborators.
+- [Upshivam786/Serviqra---Enterprise-Agentic-Service-Operations-Platform](https://github.com/Upshivam786/Serviqra---Enterprise-Agentic-Service-Operations-Platform) — An enterprise-grade multi-agent AI platform using langGraph for intelligent case management, customer support automation, RAG-powered knowledge retrieval, and human-approved business workflows.
+- [sommons-1589/headhunter-ai-job-search-agent](https://github.com/sommons-1589/headhunter-ai-job-search-agent) — HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.
+- [dmytro-piatnytskyi/n8n-workflows](https://github.com/dmytro-piatnytskyi/n8n-workflows) — n8n automation workflows: AI agents, Telegram bots, CRM and email automation
+- [hupe1980/pageon](https://github.com/hupe1980/pageon) — The browser engine built for AI agents.
+- [nvcnvn/agent-loop](https://github.com/nvcnvn/agent-loop) — Event-sourced Go runtime for long-running, tool-using, multi-agent workflows: every chat turn, tool call and result is an append-only event in Postgres.
+- [Vinist123/zhuling](https://github.com/Vinist123/zhuling) — ZhuLing — Zero-config AI Agent framework for Java. One YAML to launch Agents on Spring AI + DDD, with MCP tools, full observability and a ReAct core.  Ai Agent 快速开发框架
+- [bobmatnyc/trusty-tools](https://github.com/bobmatnyc/trusty-tools) — Unified Rust workspace for the trusty-* AI developer-tooling ecosystem: hybrid code search, memory palace, code analysis, PR review, and the MPM multi-agent platform — MCP servers, daemons & CLIs.
+- [portfonia/portfonia](https://github.com/portfonia/portfonia) — Portfonia maps public market events onto your own holdings in scheduled briefings, with portfolio risk tools and an Agent API. Not investment advice.
+- [Aryan-max-bit/intelligent-rag-assistant](https://github.com/Aryan-max-bit/intelligent-rag-assistant) — An extensible AI assistant built with LLMs, featuring RAG, vector databases, tool calling, conversation memory, and streaming responses. Continuously evolving with advanced AI capabilities, MCP integration, and agentic workflows.
+- [cavi-ai/bobby-browser](https://github.com/cavi-ai/bobby-browser) — Browser automation for AI agents: reusable workflows, remembered site structure and recoverable progress across Firefox and Chromium.
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation
+- [QDHShamiro/Wisply](https://github.com/QDHShamiro/Wisply) — AI agents drive your real browser and every Windows app as a few lines of text instead of screenshots (~97% fewer tokens per page). Claude Code + Codex plugin, MCP server for any client.
+- [Meng-Zhen1208/mengzhen-ai-browser](https://github.com/Meng-Zhen1208/mengzhen-ai-browser) — 梦真AI浏览器（C++双核防关联指纹浏览器）官方 Local API & MCP 自动化开发套件 | Official Playwright, Puppeteer & MCP Automation SDK for MengZhen AI Antidetect Browser
+- [EtanHey/brainlayer](https://github.com/EtanHey/brainlayer) — Persistent memory MCP for AI agents — SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations
+- [saiarjunkoyalkar756-sudo/Phantomnet](https://github.com/saiarjunkoyalkar756-sudo/Phantomnet) — Open-source, self-hosted AI agent platform featuring visual workflows, persistent memory, interactive knowledge graphs, multi-LLM support, task orchestration, and a modern dashboard. Built with FastAPI, React, PostgreSQL, Redis, and Docker.
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [jaylfc/taosmd](https://github.com/jaylfc/taosmd) — Local-first AI memory — runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.
+- [graphit-labs/graphit-code](https://github.com/graphit-labs/graphit-code) — The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.
+- [SeanHogg/builderforce-inference](https://github.com/SeanHogg/builderforce-inference) — Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.
+- [MacCracken/hoosh](https://github.com/MacCracken/hoosh) — AI inference Gateway — multi-provider LLM routing, local model serving, speech-to-text, and token budget management
+- [ChukarAI/Vibe_Assembly](https://github.com/ChukarAI/Vibe_Assembly) — Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.
+- [opentail-net/OpenTail.Stingray](https://github.com/opentail-net/OpenTail.Stingray) — Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Built for NativeAOT.
+- [myrgic/cogos](https://github.com/myrgic/cogos) — Local Go daemon that gives AI tools persistent shared workspace state. Context assembly, multi-provider inference routing, hash-chained ledger, MCP server.

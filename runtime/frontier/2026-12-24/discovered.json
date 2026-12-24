@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-24",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "imperialspy-framebrief",
+      "title": "ImperialSpy/framebrief",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ImperialSpy/framebrief",
+      "description": "Offline desktop tool to turn any video frame or 3D GLB animation pose into a structured visual brief for AI agents and collaborators.",
+      "stars": 0,
+      "updated_at": "2026-12-24T05:36:32Z"
+    },
+    {
+      "id": "upshivam786-serviqra---enterprise-agentic-service-operations-platform",
+      "title": "Upshivam786/Serviqra---Enterprise-Agentic-Service-Operations-Platform",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Upshivam786/Serviqra---Enterprise-Agentic-Service-Operations-Platform",
+      "description": "An enterprise-grade multi-agent AI platform using langGraph for intelligent case management, customer support automation, RAG-powered knowledge retrieval, and human-approved business workflows.",
+      "stars": 0,
+      "updated_at": "2026-12-19T02:59:52Z"
+    },
+    {
+      "id": "sommons-1589-headhunter-ai-job-search-agent",
+      "title": "sommons-1589/headhunter-ai-job-search-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sommons-1589/headhunter-ai-job-search-agent",
+      "description": "HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.",
+      "stars": 44,
+      "updated_at": "2026-12-24T05:54:31Z"
+    },
+    {
+      "id": "dmytro-piatnytskyi-n8n-workflows",
+      "title": "dmytro-piatnytskyi/n8n-workflows",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dmytro-piatnytskyi/n8n-workflows",
+      "description": "n8n automation workflows: AI agents, Telegram bots, CRM and email automation",
+      "stars": 0,
+      "updated_at": "2026-11-21T07:38:05Z"
+    },
+    {
+      "id": "hupe1980-pageon",
+      "title": "hupe1980/pageon",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hupe1980/pageon",
+      "description": "The browser engine built for AI agents.",
+      "stars": 1,
+      "updated_at": "2026-11-15T08:41:09Z"
+    },
+    {
+      "id": "nvcnvn-agent-loop",
+      "title": "nvcnvn/agent-loop",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nvcnvn/agent-loop",
+      "description": "Event-sourced Go runtime for long-running, tool-using, multi-agent workflows: every chat turn, tool call and result is an append-only event in Postgres.",
+      "stars": 0,
+      "updated_at": "2026-11-27T05:10:52Z"
+    },
+    {
+      "id": "vinist123-zhuling",
+      "title": "Vinist123/zhuling",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Vinist123/zhuling",
+      "description": "ZhuLing \u2014 Zero-config AI Agent framework for Java. One YAML to launch Agents on Spring AI + DDD, with MCP tools, full observability and a ReAct core.  Ai Agent \u5feb\u901f\u5f00\u53d1\u6846\u67b6",
+      "stars": 54,
+      "updated_at": "2026-12-09T03:02:18Z"
+    },
+    {
+      "id": "bobmatnyc-trusty-tools",
+      "title": "bobmatnyc/trusty-tools",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bobmatnyc/trusty-tools",
+      "description": "Unified Rust workspace for the trusty-* AI developer-tooling ecosystem: hybrid code search, memory palace, code analysis, PR review, and the MPM multi-agent platform \u2014 MCP servers, daemons & CLIs.",
+      "stars": 24,
+      "updated_at": "2026-12-21T17:27:18Z"
+    },
+    {
+      "id": "portfonia-portfonia",
+      "title": "portfonia/portfonia",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/portfonia/portfonia",
+      "description": "Portfonia maps public market events onto your own holdings in scheduled briefings, with portfolio risk tools and an Agent API. Not investment advice.",
+      "stars": 1,
+      "updated_at": "2026-12-23T12:07:10Z"
+    },
+    {
+      "id": "aryan-max-bit-intelligent-rag-assistant",
+      "title": "Aryan-max-bit/intelligent-rag-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Aryan-max-bit/intelligent-rag-assistant",
+      "description": "An extensible AI assistant built with LLMs, featuring RAG, vector databases, tool calling, conversation memory, and streaming responses. Continuously evolving with advanced AI capabilities, MCP integration, and agentic workflows.",
+      "stars": 0,
+      "updated_at": "2026-12-24T05:53:39Z"
+    },
+    {
+      "id": "cavi-ai-bobby-browser",
+      "title": "cavi-ai/bobby-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/cavi-ai/bobby-browser",
+      "description": "Browser automation for AI agents: reusable workflows, remembered site structure and recoverable progress across Firefox and Chromium.",
+      "stars": 6,
+      "updated_at": "2026-12-17T23:20:57Z"
+    },
+    {
+      "id": "lightpanda-io-browser",
+      "title": "lightpanda-io/browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "stars": 43807,
+      "updated_at": "2026-12-24T05:58:28Z"
+    },
+    {
+      "id": "qdhshamiro-wisply",
+      "title": "QDHShamiro/Wisply",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/QDHShamiro/Wisply",
+      "description": "AI agents drive your real browser and every Windows app as a few lines of text instead of screenshots (~97% fewer tokens per page). Claude Code + Codex plugin, MCP server for any client.",
+      "stars": 2,
+      "updated_at": "2026-12-09T20:44:58Z"
+    },
+    {
+      "id": "meng-zhen1208-mengzhen-ai-browser",
+      "title": "Meng-Zhen1208/mengzhen-ai-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Meng-Zhen1208/mengzhen-ai-browser",
+      "description": "\u68a6\u771fAI\u6d4f\u89c8\u5668\uff08C++\u53cc\u6838\u9632\u5173\u8054\u6307\u7eb9\u6d4f\u89c8\u5668\uff09\u5b98\u65b9 Local API & MCP \u81ea\u52a8\u5316\u5f00\u53d1\u5957\u4ef6 | Official Playwright, Puppeteer & MCP Automation SDK for MengZhen AI Antidetect Browser",
+      "stars": 0,
+      "updated_at": "2026-12-23T15:01:00Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "saiarjunkoyalkar756-sudo-phantomnet",
+      "title": "saiarjunkoyalkar756-sudo/Phantomnet",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/saiarjunkoyalkar756-sudo/Phantomnet",
+      "description": "Open-source, self-hosted AI agent platform featuring visual workflows, persistent memory, interactive knowledge graphs, multi-LLM support, task orchestration, and a modern dashboard. Built with FastAPI, React, PostgreSQL, Redis, and Docker.",
+      "stars": 0,
+      "updated_at": "2026-12-23T18:04:58Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 10,
+      "updated_at": "2026-12-14T14:18:25Z"
+    },
+    {
+      "id": "jaylfc-taosmd",
+      "title": "jaylfc/taosmd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jaylfc/taosmd",
+      "description": "Local-first AI memory \u2014 runs offline on any machine with 8 GB+ RAM (SBC, mini PC, laptop, workstation). Zero-loss verbatim archive, knowledge graph, hybrid retrieval. Framework-agnostic, no cloud.",
+      "stars": 88,
+      "updated_at": "2026-12-11T13:26:45Z"
+    },
+    {
+      "id": "graphit-labs-graphit-code",
+      "title": "graphit-labs/graphit-code",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/graphit-labs/graphit-code",
+      "description": "The context and control plane for AI software engineering: local-first code graph, memory, tasks and knowledge for coding agents.",
+      "stars": 1,
+      "updated_at": "2026-12-07T15:38:02Z"
+    },
+    {
+      "id": "seanhogg-builderforce-inference",
+      "title": "SeanHogg/builderforce-inference",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SeanHogg/builderforce-inference",
+      "description": "Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.",
+      "stars": 0,
+      "updated_at": "2026-11-08T21:18:22Z"
+    },
+    {
+      "id": "maccracken-hoosh",
+      "title": "MacCracken/hoosh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MacCracken/hoosh",
+      "description": "AI inference Gateway \u2014 multi-provider LLM routing, local model serving, speech-to-text, and token budget management",
+      "stars": 4,
+      "updated_at": "2026-11-11T22:40:37Z"
+    },
+    {
+      "id": "chukarai-vibe_assembly",
+      "title": "ChukarAI/Vibe_Assembly",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ChukarAI/Vibe_Assembly",
+      "description": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.",
+      "stars": 13,
+      "updated_at": "2026-12-16T14:28:27Z"
+    },
+    {
+      "id": "opentail-net-opentail.stingray",
+      "title": "opentail-net/OpenTail.Stingray",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/opentail-net/OpenTail.Stingray",
+      "description": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Built for NativeAOT.",
+      "stars": 2,
+      "updated_at": "2026-12-22T22:39:16Z"
+    },
+    {
+      "id": "myrgic-cogos",
+      "title": "myrgic/cogos",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/myrgic/cogos",
+      "description": "Local Go daemon that gives AI tools persistent shared workspace state. Context assembly, multi-provider inference routing, hash-chained ledger, MCP server.",
+      "stars": 2,
+      "updated_at": "2026-11-11T23:35:48Z"
+    }
+  ]
+}
