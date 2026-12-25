@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-25",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-dev-jimin-ai-engineering-lab",
+      "name": "Explore dev-jimin/ai-engineering-lab",
+      "source": "https://github.com/dev-jimin/ai-engineering-lab",
+      "problem": "AI-assisted engineering experiments: Swift, mobile architecture, agent harnesses, automation and testing.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-langgenius-dify",
+      "name": "Explore langgenius/dify",
+      "source": "https://github.com/langgenius/dify",
+      "problem": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mustafabushra-windolive",
+      "name": "Explore mustafabushra/WINDOLIVE",
+      "source": "https://github.com/mustafabushra/WINDOLIVE",
+      "problem": "Open-source AI agent for Windows that you talk to: it sees your screen and does the clicking. Any model: OpenAI, Claude, Gemini, Ollama.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-muniprasad9921-ai-recruitment-talent-screening-agent",
+      "name": "Explore muniprasad9921/AI-Recruitment-Talent-Screening-Agent",
+      "source": "https://github.com/muniprasad9921/AI-Recruitment-Talent-Screening-Agent",
+      "problem": "AI-powered recruitment agent that automates resume screening, skill matching, candidate evaluation, and intelligent shortlisting using AI and workflow automation to help recruiters make faster, data-driven hiring decisions.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kalyan870-ai-job-agent",
+      "name": "Explore kalyan870/AI-Job-Agent",
+      "source": "https://github.com/kalyan870/AI-Job-Agent",
+      "problem": "Project concept for AI-assisted job matching and career workflows; runnable application source is not included.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kumarsachin012007-ctrl-deep-research-ai-agent",
+      "name": "Explore kumarsachin012007-ctrl/Deep-Research-AI-Agent",
+      "source": "https://github.com/kumarsachin012007-ctrl/Deep-Research-AI-Agent",
+      "problem": "It's a AI Agent which uses web search as a tool and give a detailed report for the query by orchestrating via LLMs .",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ssauuuuuu-agent-core",
+      "name": "Explore ssauuuuuu/agent-core",
+      "source": "https://github.com/ssauuuuuu/agent-core",
+      "problem": "Lightweight Python AI Agent runtime core: durable runs, streaming ReAct, controlled tools, workflows, evaluation & auditability.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-syed-waleed-ahmed-syed-waleed-ahmed",
+      "name": "Explore syed-waleed-ahmed/syed-waleed-ahmed",
+      "source": "https://github.com/syed-waleed-ahmed/syed-waleed-ahmed",
+      "problem": "Profile README for Syed Waleed Ahmed, AI software engineer building agentic systems, RAG pipelines and LLM evaluation tools. Experience, selected projects and skills.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-muthuishere-askx",
+      "name": "Explore muthuishere/askx",
+      "source": "https://github.com/muthuishere/askx",
+      "problem": "One completion CLI across OpenAI/Anthropic APIs, ACP agents, and custom CLI adapters \u2014 with host-owned tools, MCP, skills, policy guardrails, and audit logs.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-holynova-broclean",
+      "name": "Explore holynova/BroClean",
+      "source": "https://github.com/holynova/BroClean",
+      "problem": "Native macOS menu bar app for inspecting and closing browser instances from AI tools and automation.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-billy-enrizky-openbrowser-ai",
+      "name": "Explore billy-enrizky/openbrowser-ai",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "problem": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nddev-technocracy-opennetwork-oxi-browser-use",
+      "name": "Explore NDDev-Technocracy-OpenNetwork/oxi-browser-use",
+      "source": "https://github.com/NDDev-Technocracy-OpenNetwork/oxi-browser-use",
+      "problem": "Safe, multi-profile, cross-device browser automation for AI agents and developers (Apache-2.0)",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-parksben-opensider",
+      "name": "Explore parksben/opensider",
+      "source": "https://github.com/parksben/opensider",
+      "problem": "A browser extension that drives local Agent CLIs that speak ACP from within your browser for web information gathering, web automation, and more. \u4e00\u4e2a\u6d4f\u89c8\u5668\u6269\u5c55\u7a0b\u5e8f\uff0c\u652f\u6301\u5728\u6d4f\u89c8\u5668\u4e2d\u9a71\u52a8\u672c\u5730 AI Agent \u8fdb\u884c\u7f51\u9875\u4fe1\u606f\u91c7\u96c6\u3001\u7f51\u9875\u81ea\u52a8\u5316\u64cd\u4f5c\u7b49\u5de5\u4f5c\u3002",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-raghavpillai-openteam",
+      "name": "Explore raghavpillai/openteam",
+      "source": "https://github.com/raghavpillai/openteam",
+      "problem": "Self-hosted AI agents with persistent memory, browser and computer access, and scheduled workflows.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yantrikos-yantrikdb",
+      "name": "Explore yantrikos/yantrikdb",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "problem": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-spaider-studio-spaider",
+      "name": "Explore Spaider-studio/spaider",
+      "source": "https://github.com/Spaider-studio/spaider",
+      "problem": "MCP-native knowledge-graph memory for AI agents",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-etanhey-brainlayer",
+      "name": "Explore EtanHey/brainlayer",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "problem": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-inite-ai-inite-brain-service",
+      "name": "Explore inite-ai/inite-brain-service",
+      "source": "https://github.com/inite-ai/inite-brain-service",
+      "problem": "Open-source bitemporal knowledge graph \u2014 long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ginpika-rukksh",
+      "name": "Explore ginpika/rukksh",
+      "source": "https://github.com/ginpika/rukksh",
+      "problem": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-seanhogg-builderforce-inference",
+      "name": "Explore SeanHogg/builderforce-inference",
+      "source": "https://github.com/SeanHogg/builderforce-inference",
+      "problem": "Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kalkshrey-debug-freearchai",
+      "name": "Explore kalkshrey-debug/freearchai",
+      "source": "https://github.com/kalkshrey-debug/freearchai",
+      "problem": "100% offline local AI inference engine, Web UI, and OpenAI-compatible REST API server running locally on Windows.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-roberto-vilela-rmv-system-neural-lab-ai",
+      "name": "Explore Roberto-Vilela/rmv-system-neural-lab-ai",
+      "source": "https://github.com/Roberto-Vilela/rmv-system-neural-lab-ai",
+      "problem": "Full-stack local AI control panel for llama.cpp inference management. React + FastAPI + SQLAlchemy \u2014 model scanner, builder, dashboard, and real-time system monitor.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-randys-workshop-kagerou",
+      "name": "Explore randys-workshop/Kagerou",
+      "source": "https://github.com/randys-workshop/Kagerou",
+      "problem": "Zero-config local AI inference for Apple Silicon \u2014 pre-benchmarked Splash-M1 recipes, live macOS menu bar telemetry, and one-click profiles.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-wbirkmaier-training-sparky",
+      "name": "Explore wbirkmaier/training-sparky",
+      "source": "https://github.com/wbirkmaier/training-sparky",
+      "problem": "An open-source enterprise AI engineering lab exploring NVIDIA DGX Spark, local inference, secure multi-agent systems, AI reliability engineering and management as code.",
+      "created_on": "2026-12-25",
+      "policy": "review-before-activation"
+    }
+  ]
+}

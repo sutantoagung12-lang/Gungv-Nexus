@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-25",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "dev-jimin-ai-engineering-lab",
+      "title": "dev-jimin/ai-engineering-lab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dev-jimin/ai-engineering-lab",
+      "description": "AI-assisted engineering experiments: Swift, mobile architecture, agent harnesses, automation and testing.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:51:27Z"
+    },
+    {
+      "id": "langgenius-dify",
+      "title": "langgenius/dify",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "stars": 163689,
+      "updated_at": "2026-12-25T05:53:17Z"
+    },
+    {
+      "id": "mustafabushra-windolive",
+      "title": "mustafabushra/WINDOLIVE",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mustafabushra/WINDOLIVE",
+      "description": "Open-source AI agent for Windows that you talk to: it sees your screen and does the clicking. Any model: OpenAI, Claude, Gemini, Ollama.",
+      "stars": 4,
+      "updated_at": "2026-12-24T07:20:20Z"
+    },
+    {
+      "id": "muniprasad9921-ai-recruitment-talent-screening-agent",
+      "title": "muniprasad9921/AI-Recruitment-Talent-Screening-Agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/muniprasad9921/AI-Recruitment-Talent-Screening-Agent",
+      "description": "AI-powered recruitment agent that automates resume screening, skill matching, candidate evaluation, and intelligent shortlisting using AI and workflow automation to help recruiters make faster, data-driven hiring decisions.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:50:19Z"
+    },
+    {
+      "id": "kalyan870-ai-job-agent",
+      "title": "kalyan870/AI-Job-Agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kalyan870/AI-Job-Agent",
+      "description": "Project concept for AI-assisted job matching and career workflows; runnable application source is not included.",
+      "stars": 0,
+      "updated_at": "2026-09-27T12:19:07Z"
+    },
+    {
+      "id": "kumarsachin012007-ctrl-deep-research-ai-agent",
+      "title": "kumarsachin012007-ctrl/Deep-Research-AI-Agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kumarsachin012007-ctrl/Deep-Research-AI-Agent",
+      "description": "It's a AI Agent which uses web search as a tool and give a detailed report for the query by orchestrating via LLMs .",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:54:31Z"
+    },
+    {
+      "id": "ssauuuuuu-agent-core",
+      "title": "ssauuuuuu/agent-core",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ssauuuuuu/agent-core",
+      "description": "Lightweight Python AI Agent runtime core: durable runs, streaming ReAct, controlled tools, workflows, evaluation & auditability.",
+      "stars": 0,
+      "updated_at": "2026-12-21T15:44:25Z"
+    },
+    {
+      "id": "syed-waleed-ahmed-syed-waleed-ahmed",
+      "title": "syed-waleed-ahmed/syed-waleed-ahmed",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/syed-waleed-ahmed/syed-waleed-ahmed",
+      "description": "Profile README for Syed Waleed Ahmed, AI software engineer building agentic systems, RAG pipelines and LLM evaluation tools. Experience, selected projects and skills.",
+      "stars": 0,
+      "updated_at": "2026-12-20T04:55:16Z"
+    },
+    {
+      "id": "muthuishere-askx",
+      "title": "muthuishere/askx",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/muthuishere/askx",
+      "description": "One completion CLI across OpenAI/Anthropic APIs, ACP agents, and custom CLI adapters \u2014 with host-owned tools, MCP, skills, policy guardrails, and audit logs.",
+      "stars": 0,
+      "updated_at": "2026-11-28T18:13:42Z"
+    },
+    {
+      "id": "holynova-broclean",
+      "title": "holynova/BroClean",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/holynova/BroClean",
+      "description": "Native macOS menu bar app for inspecting and closing browser instances from AI tools and automation.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:55:03Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 459,
+      "updated_at": "2026-12-25T02:40:50Z"
+    },
+    {
+      "id": "nddev-technocracy-opennetwork-oxi-browser-use",
+      "title": "NDDev-Technocracy-OpenNetwork/oxi-browser-use",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/NDDev-Technocracy-OpenNetwork/oxi-browser-use",
+      "description": "Safe, multi-profile, cross-device browser automation for AI agents and developers (Apache-2.0)",
+      "stars": 0,
+      "updated_at": "2026-12-25T00:46:59Z"
+    },
+    {
+      "id": "parksben-opensider",
+      "title": "parksben/opensider",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/parksben/opensider",
+      "description": "A browser extension that drives local Agent CLIs that speak ACP from within your browser for web information gathering, web automation, and more. \u4e00\u4e2a\u6d4f\u89c8\u5668\u6269\u5c55\u7a0b\u5e8f\uff0c\u652f\u6301\u5728\u6d4f\u89c8\u5668\u4e2d\u9a71\u52a8\u672c\u5730 AI Agent \u8fdb\u884c\u7f51\u9875\u4fe1\u606f\u91c7\u96c6\u3001\u7f51\u9875\u81ea\u52a8\u5316\u64cd\u4f5c\u7b49\u5de5\u4f5c\u3002",
+      "stars": 20,
+      "updated_at": "2026-12-23T22:10:49Z"
+    },
+    {
+      "id": "raghavpillai-openteam",
+      "title": "raghavpillai/openteam",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/raghavpillai/openteam",
+      "description": "Self-hosted AI agents with persistent memory, browser and computer access, and scheduled workflows.",
+      "stars": 40,
+      "updated_at": "2026-12-12T23:25:26Z"
+    },
+    {
+      "id": "yantrikos-yantrikdb",
+      "title": "yantrikos/yantrikdb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "description": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "stars": 86,
+      "updated_at": "2026-12-17T05:15:44Z"
+    },
+    {
+      "id": "spaider-studio-spaider",
+      "title": "Spaider-studio/spaider",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Spaider-studio/spaider",
+      "description": "MCP-native knowledge-graph memory for AI agents",
+      "stars": 6,
+      "updated_at": "2026-11-09T10:01:20Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "inite-ai-inite-brain-service",
+      "title": "inite-ai/inite-brain-service",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/inite-ai/inite-brain-service",
+      "description": "Open-source bitemporal knowledge graph \u2014 long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.",
+      "stars": 45,
+      "updated_at": "2026-12-04T17:49:03Z"
+    },
+    {
+      "id": "ginpika-rukksh",
+      "title": "ginpika/rukksh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ginpika/rukksh",
+      "description": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "stars": 0,
+      "updated_at": "2026-12-21T16:29:18Z"
+    },
+    {
+      "id": "seanhogg-builderforce-inference",
+      "title": "SeanHogg/builderforce-inference",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SeanHogg/builderforce-inference",
+      "description": "Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.",
+      "stars": 0,
+      "updated_at": "2026-11-08T21:18:22Z"
+    },
+    {
+      "id": "kalkshrey-debug-freearchai",
+      "title": "kalkshrey-debug/freearchai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kalkshrey-debug/freearchai",
+      "description": "100% offline local AI inference engine, Web UI, and OpenAI-compatible REST API server running locally on Windows.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:42:20Z"
+    },
+    {
+      "id": "roberto-vilela-rmv-system-neural-lab-ai",
+      "title": "Roberto-Vilela/rmv-system-neural-lab-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Roberto-Vilela/rmv-system-neural-lab-ai",
+      "description": "Full-stack local AI control panel for llama.cpp inference management. React + FastAPI + SQLAlchemy \u2014 model scanner, builder, dashboard, and real-time system monitor.",
+      "stars": 0,
+      "updated_at": "2026-10-22T23:38:09Z"
+    },
+    {
+      "id": "randys-workshop-kagerou",
+      "title": "randys-workshop/Kagerou",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/randys-workshop/Kagerou",
+      "description": "Zero-config local AI inference for Apple Silicon \u2014 pre-benchmarked Splash-M1 recipes, live macOS menu bar telemetry, and one-click profiles.",
+      "stars": 0,
+      "updated_at": "2026-12-23T08:13:57Z"
+    },
+    {
+      "id": "wbirkmaier-training-sparky",
+      "title": "wbirkmaier/training-sparky",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wbirkmaier/training-sparky",
+      "description": "An open-source enterprise AI engineering lab exploring NVIDIA DGX Spark, local inference, secure multi-agent systems, AI reliability engineering and management as code.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:27:07Z"
+    }
+  ]
+}
