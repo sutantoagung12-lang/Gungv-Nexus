@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-26",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-kitty191-git-atomic-skill",
+      "name": "Explore kitty191/git-atomic-skill",
+      "source": "https://github.com/kitty191/git-atomic-skill",
+      "problem": "An Agent Skill with a zero-dependency hunk-level Git engine that turns messy AI edits into verified atomic commits.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-dcc-mcp-dcc-mcp-nuke",
+      "name": "Explore dcc-mcp/dcc-mcp-nuke",
+      "source": "https://github.com/dcc-mcp/dcc-mcp-nuke",
+      "problem": "Foundry Nuke MCP adapter for AI agents to inspect and author compositing node graphs and layered AOV workflows, with host-specific discovery in the DCC-MCP ecosystem.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sollbai-ortres",
+      "name": "Explore SOLLBAI/Ortres",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "problem": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-c362305404-dot-wechat-group-ai",
+      "name": "Explore c362305404-dot/wechat-group-ai",
+      "source": "https://github.com/c362305404-dot/wechat-group-ai",
+      "problem": "\u96f6\u5916\u6302\u3001\u96f6\u5c01\u53f7\u98ce\u9669\u7684 Windows \u5fae\u4fe1 4.x \u667a\u80fd\u4f53\u4e0e\u804a\u5929\u52a9\u624b\uff1a\u5185\u7f6e\u667a\u80fd\u56de\u590d\u673a\u5668\u4eba\uff08\u4eba\u8bbe/\u5171\u4eab\u672c\u5730\u77e5\u8bc6\u5e93 RAG/\u9632\u80e1\u7f16\u62a4\u680f/\u5b9e\u65f6\u8bd5\u804a\u6c99\u76d2\uff09\u3001\u81ea\u52a8\u533a\u5206 1 \u5bf9 1 \u79c1\u804a\u4e0e\u591a\u4eba\u5fae\u4fe1\u7fa4\u3001\u591a\u7fa4\u5b9a\u65f6\u81ea\u7136\u64ad\u62a5\u3001\u81ea\u4e3b\u601d\u8003 Agent \u4e0e\u53f0\u8d26\u5bfc\u51fa\uff08\u652f\u6301 DeepSeek/\u5343\u95ee/Kimi/\u8c46\u5305/Gemini\uff09",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-openvibers-openvibe.actor",
+      "name": "Explore OpenVibers/OpenVibe.Actor",
+      "source": "https://github.com/OpenVibers/OpenVibe.Actor",
+      "problem": "Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-atrislabs-atris",
+      "name": "Explore atrislabs/atris",
+      "source": "https://github.com/atrislabs/atris",
+      "problem": "The operating system for agent teams: shared memory, workspaces, and tools that run entire operations across code, research, and business.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-egao1980-ai-agent-protocol",
+      "name": "Explore egao1980/ai-agent-protocol",
+      "source": "https://github.com/egao1980/ai-agent-protocol",
+      "problem": "Async-first CLOS agent protocol over llm-protocol (CL tools, invocations, approvals)",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-27aaron-oops",
+      "name": "Explore 27Aaron/Oops",
+      "source": "https://github.com/27Aaron/Oops",
+      "problem": "Single-binary terminal coding agent in Rust \u2014 interactive TUI, headless CLI, OpenAI & Anthropic support, hardened tool approvals, and JSONL sessions",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nchashch-bevy_mcp_harness",
+      "name": "Explore nchashch/bevy_mcp_harness",
+      "source": "https://github.com/nchashch/bevy_mcp_harness",
+      "problem": "Harness for LLM agents to inspect, interact with, and playtest Bevy apps via MCP tools",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-zzhang82-agent-memory-bridge",
+      "name": "Explore zzhang82/Agent-Memory-Bridge",
+      "source": "https://github.com/zzhang82/Agent-Memory-Bridge",
+      "problem": "Your coding agent keeps following rules you already changed. AMB makes it stop: one current decision and its reason, in every tool and every PR.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sametbasbug-equinox-local",
+      "name": "Explore sametbasbug/equinox-local",
+      "source": "https://github.com/sametbasbug/equinox-local",
+      "problem": "Local-first AI workspace for ChatGPT: MCP tunnel, native macOS/Windows control, browser automation, Telegram tasks and signed updates.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-citrolabs-ego-lite",
+      "name": "Explore citrolabs/ego-lite",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "problem": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-zpoint-vibe-seller",
+      "name": "Explore zpoint/vibe-seller",
+      "source": "https://github.com/zpoint/vibe-seller",
+      "problem": "\u8de8\u5883\u5356\u5bb6\u7684 AI \u81ea\u52a8\u5316\u6846\u67b6\uff08\u652f\u6301\u4e9a\u9a6c\u900a\u3001Noon\u3001\u7f8e\u5ba2\u591a\u3001\u5343\u725b\u7b49\u5e73\u53f0\uff0c\u7d2b\u9e1f\u3001\u7ad9\u65a7\u3001\u7a33\u5356\u3001\u6bd4\u7279\u3001\u60a6\u4e92\u8054\u3001AdsPower\u3001Chrome \u7b49\u6d4f\u89c8\u5668\uff09\uff0c\u81ea\u7531\u63a5\u5165\u4efb\u610f\u5927\u6a21\u578b(AI automation framework for cross-border sellers (supports Amazon, Noon, Mercado Libre, Qianniu and more; Ziniao, Zhanfu, Wenmai, BitBrowser, AdsPower, Chrome and other browsers). Freely connect any LLM.)",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ghnl01s2x4-fp-browser",
+      "name": "Explore ghnl01s2x4/fp-browser",
+      "source": "https://github.com/ghnl01s2x4/fp-browser",
+      "problem": "Standalone C++ 159 Anti-Detect Fingerprint Browser, Silent AI Automation, Residential Proxy Purity & Multi-Account Workspace",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-parthbhosale007-jarvis",
+      "name": "Explore parthbhosale007/JARVIS",
+      "source": "https://github.com/parthbhosale007/JARVIS",
+      "problem": "Jarvis is an evolving, local-first Windows AI desktop assistant combining an always-available transparent 3D particle orb, offline neural speech recognition and synthesis, persistent SQLite semantic memory, and multi-provider hybrid model orchestration with guarded Windows and browser automation.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-agentbigbrain-tedd",
+      "name": "Explore AgentBigBrain/Tedd",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "problem": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-n2ns-n2n-memory",
+      "name": "Explore n2ns/n2n-memory",
+      "source": "https://github.com/n2ns/n2n-memory",
+      "problem": "Project-local MCP memory server for AI coding agents. Knowledge graph stored in .mcp/ inside each repo \u2014 isolated per project, Git-friendly JSON, dual-buffer (durable graph + active context).",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-southwest-ai-labs-xavier",
+      "name": "Explore southwest-ai-labs/xavier",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "problem": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lachowkinman-bot-ai-kb-engineering",
+      "name": "Explore lachowkinman-bot/ai-kb-engineering",
+      "source": "https://github.com/lachowkinman-bot/ai-kb-engineering",
+      "problem": "Distilled Agent Skill for AI knowledge-base engineering: choose, build, govern and audit LLM wikis, Obsidian vaults, tree indexes, AST graphs and agent memory. 20 method atoms, read-only vault audit script, bilingual README. Apache-2.0; built with kb-dd-distill.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lunaroute-lunatic-local",
+      "name": "Explore lunaroute/lunatic-local",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "problem": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kalkshrey-debug-freearchai",
+      "name": "Explore kalkshrey-debug/freearchai",
+      "source": "https://github.com/kalkshrey-debug/freearchai",
+      "problem": "100% offline local AI inference engine, Web UI, and OpenAI-compatible REST API server running locally on Windows.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-krtvysinghhhh-mars",
+      "name": "Explore krtvysinghhhh/Mars",
+      "source": "https://github.com/krtvysinghhhh/Mars",
+      "problem": "Native, local-first AI workspace for Apple Silicon. Rust core, SwiftUI interface, local inference, and encrypted project history.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-maximiliankhan-openbeast",
+      "name": "Explore MaximilianKhan/openbeast",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "problem": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nickmonrad-kernel-ai-assistant",
+      "name": "Explore NickMonrad/kernel-ai-assistant",
+      "source": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "problem": "Jandal AI \u2014 Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "created_on": "2026-12-26",
+      "policy": "review-before-activation"
+    }
+  ]
+}

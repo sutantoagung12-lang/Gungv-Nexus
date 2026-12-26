@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-26",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "kitty191-git-atomic-skill",
+      "title": "kitty191/git-atomic-skill",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kitty191/git-atomic-skill",
+      "description": "An Agent Skill with a zero-dependency hunk-level Git engine that turns messy AI edits into verified atomic commits.",
+      "stars": 0,
+      "updated_at": "2026-12-26T04:09:46Z"
+    },
+    {
+      "id": "dcc-mcp-dcc-mcp-nuke",
+      "title": "dcc-mcp/dcc-mcp-nuke",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dcc-mcp/dcc-mcp-nuke",
+      "description": "Foundry Nuke MCP adapter for AI agents to inspect and author compositing node graphs and layered AOV workflows, with host-specific discovery in the DCC-MCP ecosystem.",
+      "stars": 3,
+      "updated_at": "2026-11-12T07:53:32Z"
+    },
+    {
+      "id": "sollbai-ortres",
+      "title": "SOLLBAI/Ortres",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "description": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "stars": 3,
+      "updated_at": "2026-12-19T02:51:39Z"
+    },
+    {
+      "id": "c362305404-dot-wechat-group-ai",
+      "title": "c362305404-dot/wechat-group-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/c362305404-dot/wechat-group-ai",
+      "description": "\u96f6\u5916\u6302\u3001\u96f6\u5c01\u53f7\u98ce\u9669\u7684 Windows \u5fae\u4fe1 4.x \u667a\u80fd\u4f53\u4e0e\u804a\u5929\u52a9\u624b\uff1a\u5185\u7f6e\u667a\u80fd\u56de\u590d\u673a\u5668\u4eba\uff08\u4eba\u8bbe/\u5171\u4eab\u672c\u5730\u77e5\u8bc6\u5e93 RAG/\u9632\u80e1\u7f16\u62a4\u680f/\u5b9e\u65f6\u8bd5\u804a\u6c99\u76d2\uff09\u3001\u81ea\u52a8\u533a\u5206 1 \u5bf9 1 \u79c1\u804a\u4e0e\u591a\u4eba\u5fae\u4fe1\u7fa4\u3001\u591a\u7fa4\u5b9a\u65f6\u81ea\u7136\u64ad\u62a5\u3001\u81ea\u4e3b\u601d\u8003 Agent \u4e0e\u53f0\u8d26\u5bfc\u51fa\uff08\u652f\u6301 DeepSeek/\u5343\u95ee/Kimi/\u8c46\u5305/Gemini\uff09",
+      "stars": 7,
+      "updated_at": "2026-12-26T05:43:05Z"
+    },
+    {
+      "id": "openvibers-openvibe.actor",
+      "title": "OpenVibers/OpenVibe.Actor",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/OpenVibers/OpenVibe.Actor",
+      "description": "Route a task to the best AI agent, check the answer with a second model, and see the cost and the why, at openvibe.actor.",
+      "stars": 0,
+      "updated_at": "2026-11-12T15:09:44Z"
+    },
+    {
+      "id": "atrislabs-atris",
+      "title": "atrislabs/atris",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/atrislabs/atris",
+      "description": "The operating system for agent teams: shared memory, workspaces, and tools that run entire operations across code, research, and business.",
+      "stars": 72,
+      "updated_at": "2026-12-01T22:22:13Z"
+    },
+    {
+      "id": "egao1980-ai-agent-protocol",
+      "title": "egao1980/ai-agent-protocol",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/egao1980/ai-agent-protocol",
+      "description": "Async-first CLOS agent protocol over llm-protocol (CL tools, invocations, approvals)",
+      "stars": 0,
+      "updated_at": "2026-09-13T13:21:51Z"
+    },
+    {
+      "id": "27aaron-oops",
+      "title": "27Aaron/Oops",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/27Aaron/Oops",
+      "description": "Single-binary terminal coding agent in Rust \u2014 interactive TUI, headless CLI, OpenAI & Anthropic support, hardened tool approvals, and JSONL sessions",
+      "stars": 1,
+      "updated_at": "2026-12-26T01:35:47Z"
+    },
+    {
+      "id": "nchashch-bevy_mcp_harness",
+      "title": "nchashch/bevy_mcp_harness",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nchashch/bevy_mcp_harness",
+      "description": "Harness for LLM agents to inspect, interact with, and playtest Bevy apps via MCP tools",
+      "stars": 8,
+      "updated_at": "2026-12-21T12:11:03Z"
+    },
+    {
+      "id": "zzhang82-agent-memory-bridge",
+      "title": "zzhang82/Agent-Memory-Bridge",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/zzhang82/Agent-Memory-Bridge",
+      "description": "Your coding agent keeps following rules you already changed. AMB makes it stop: one current decision and its reason, in every tool and every PR.",
+      "stars": 7,
+      "updated_at": "2026-12-18T06:14:03Z"
+    },
+    {
+      "id": "sametbasbug-equinox-local",
+      "title": "sametbasbug/equinox-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sametbasbug/equinox-local",
+      "description": "Local-first AI workspace for ChatGPT: MCP tunnel, native macOS/Windows control, browser automation, Telegram tasks and signed updates.",
+      "stars": 4,
+      "updated_at": "2026-11-07T20:00:04Z"
+    },
+    {
+      "id": "citrolabs-ego-lite",
+      "title": "citrolabs/ego-lite",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "stars": 29838,
+      "updated_at": "2026-12-26T05:47:49Z"
+    },
+    {
+      "id": "zpoint-vibe-seller",
+      "title": "zpoint/vibe-seller",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/zpoint/vibe-seller",
+      "description": "\u8de8\u5883\u5356\u5bb6\u7684 AI \u81ea\u52a8\u5316\u6846\u67b6\uff08\u652f\u6301\u4e9a\u9a6c\u900a\u3001Noon\u3001\u7f8e\u5ba2\u591a\u3001\u5343\u725b\u7b49\u5e73\u53f0\uff0c\u7d2b\u9e1f\u3001\u7ad9\u65a7\u3001\u7a33\u5356\u3001\u6bd4\u7279\u3001\u60a6\u4e92\u8054\u3001AdsPower\u3001Chrome \u7b49\u6d4f\u89c8\u5668\uff09\uff0c\u81ea\u7531\u63a5\u5165\u4efb\u610f\u5927\u6a21\u578b(AI automation framework for cross-border sellers (supports Amazon, Noon, Mercado Libre, Qianniu and more; Ziniao, Zhanfu, Wenmai, BitBrowser, AdsPower, Chrome and other browsers). Freely connect any LLM.)",
+      "stars": 270,
+      "updated_at": "2026-12-25T20:30:43Z"
+    },
+    {
+      "id": "ghnl01s2x4-fp-browser",
+      "title": "ghnl01s2x4/fp-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ghnl01s2x4/fp-browser",
+      "description": "Standalone C++ 159 Anti-Detect Fingerprint Browser, Silent AI Automation, Residential Proxy Purity & Multi-Account Workspace",
+      "stars": 0,
+      "updated_at": "2026-12-26T05:23:20Z"
+    },
+    {
+      "id": "parthbhosale007-jarvis",
+      "title": "parthbhosale007/JARVIS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/parthbhosale007/JARVIS",
+      "description": "Jarvis is an evolving, local-first Windows AI desktop assistant combining an always-available transparent 3D particle orb, offline neural speech recognition and synthesis, persistent SQLite semantic memory, and multi-provider hybrid model orchestration with guarded Windows and browser automation.",
+      "stars": 0,
+      "updated_at": "2026-12-26T05:26:52Z"
+    },
+    {
+      "id": "agentbigbrain-tedd",
+      "title": "AgentBigBrain/Tedd",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/AgentBigBrain/Tedd",
+      "description": "\ud83e\udde0 Persistent local memory for AI coding agents: a private knowledge graph, MCP server, and Obsidian view for Claude Code and Codex. A shared agent brain.",
+      "stars": 1,
+      "updated_at": "2026-11-11T18:49:57Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 10,
+      "updated_at": "2026-12-14T14:18:25Z"
+    },
+    {
+      "id": "n2ns-n2n-memory",
+      "title": "n2ns/n2n-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/n2ns/n2n-memory",
+      "description": "Project-local MCP memory server for AI coding agents. Knowledge graph stored in .mcp/ inside each repo \u2014 isolated per project, Git-friendly JSON, dual-buffer (durable graph + active context).",
+      "stars": 12,
+      "updated_at": "2026-12-23T18:31:23Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "stars": 3,
+      "updated_at": "2026-12-22T19:28:27Z"
+    },
+    {
+      "id": "lachowkinman-bot-ai-kb-engineering",
+      "title": "lachowkinman-bot/ai-kb-engineering",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lachowkinman-bot/ai-kb-engineering",
+      "description": "Distilled Agent Skill for AI knowledge-base engineering: choose, build, govern and audit LLM wikis, Obsidian vaults, tree indexes, AST graphs and agent memory. 20 method atoms, read-only vault audit script, bilingual README. Apache-2.0; built with kb-dd-distill.",
+      "stars": 0,
+      "updated_at": "2026-12-26T04:21:02Z"
+    },
+    {
+      "id": "lunaroute-lunatic-local",
+      "title": "lunaroute/lunatic-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "description": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "stars": 20,
+      "updated_at": "2026-12-25T11:24:28Z"
+    },
+    {
+      "id": "kalkshrey-debug-freearchai",
+      "title": "kalkshrey-debug/freearchai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kalkshrey-debug/freearchai",
+      "description": "100% offline local AI inference engine, Web UI, and OpenAI-compatible REST API server running locally on Windows.",
+      "stars": 0,
+      "updated_at": "2026-12-25T05:42:20Z"
+    },
+    {
+      "id": "krtvysinghhhh-mars",
+      "title": "krtvysinghhhh/Mars",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/krtvysinghhhh/Mars",
+      "description": "Native, local-first AI workspace for Apple Silicon. Rust core, SwiftUI interface, local inference, and encrypted project history.",
+      "stars": 1,
+      "updated_at": "2026-12-26T05:43:17Z"
+    },
+    {
+      "id": "maximiliankhan-openbeast",
+      "title": "MaximilianKhan/openbeast",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "description": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "stars": 9,
+      "updated_at": "2026-12-19T20:48:29Z"
+    },
+    {
+      "id": "nickmonrad-kernel-ai-assistant",
+      "title": "NickMonrad/kernel-ai-assistant",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/NickMonrad/kernel-ai-assistant",
+      "description": "Jandal AI \u2014 Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+      "stars": 40,
+      "updated_at": "2026-12-23T10:00:28Z"
+    }
+  ]
+}
