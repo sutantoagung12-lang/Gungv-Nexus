@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-27",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "cherryhq-cherry-studio",
+      "title": "CherryHQ/cherry-studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "stars": 54841,
+      "updated_at": "2026-12-27T05:35:37Z"
+    },
+    {
+      "id": "mirzatghayrat-arslan",
+      "title": "mirzatghayrat/arslan",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mirzatghayrat/arslan",
+      "description": "Open-source AI agent for your Mac and iPhone \u2014 runs your terminal and apps in the background, and asks before it acts. Local-first, bring your own key.",
+      "stars": 2,
+      "updated_at": "2026-12-14T22:08:21Z"
+    },
+    {
+      "id": "app-actions-app-actions",
+      "title": "app-actions/app-actions",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/app-actions/app-actions",
+      "description": "Draft spec and reference broker that let Linux desktop apps declare actions over D-Bus, for launchers, scripts, voice assistants and AI agents",
+      "stars": 0,
+      "updated_at": "2026-12-26T01:27:48Z"
+    },
+    {
+      "id": "boltzintelligence-ai-evaluation-engineering",
+      "title": "boltzintelligence/ai-evaluation-engineering",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/boltzintelligence/ai-evaluation-engineering",
+      "description": "AI evaluation engineering: benchmark design, hidden tests, agent trajectory review, and regression detection. Public proof of work by Boltz Automation LLC.",
+      "stars": 0,
+      "updated_at": "2026-12-27T05:24:04Z"
+    },
+    {
+      "id": "brandy2015-xyzlcu",
+      "title": "brandy2015/XYZLCU",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/brandy2015/XYZLCU",
+      "description": "Fast macOS computer-use CLI & MCP server for AI agents (Claude, Codex, ChatGPT, Grok, DeepSeek): screenshots, mouse, keyboard, accessibility tree, GUI automation. Zero-dependency Swift.",
+      "stars": 3,
+      "updated_at": "2026-12-24T13:10:52Z"
+    },
+    {
+      "id": "zelos02-memweave",
+      "title": "Zelos02/MemWeave",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Zelos02/MemWeave",
+      "description": "Grounded cross-session memory engine for LLM & coding agents \u2014 zero Neo4j, SQLite/PG16 parity, 0% obsolete-value leaks, verbatim turn_id auditing, MCP v2 (10 tools)",
+      "stars": 1,
+      "updated_at": "2026-12-16T04:54:24Z"
+    },
+    {
+      "id": "crossly-dev-crossly-mcp",
+      "title": "crossly-dev/crossly-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/crossly-dev/crossly-mcp",
+      "description": "Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.",
+      "stars": 0,
+      "updated_at": "2026-11-30T03:27:38Z"
+    },
+    {
+      "id": "govcraft-acton-ai",
+      "title": "Govcraft/acton-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Govcraft/acton-ai",
+      "description": "Rust framework and CLI for building AI agents with tool calling, MCP, and structured output. Use OpenAI, Anthropic, or Ollama. Run the agent loop on an ESP32 with inference on a host.",
+      "stars": 5,
+      "updated_at": "2026-12-21T21:22:15Z"
+    },
+    {
+      "id": "numtide-llm-agents.nix",
+      "title": "numtide/llm-agents.nix",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/numtide/llm-agents.nix",
+      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "stars": 2438,
+      "updated_at": "2026-12-27T02:24:44Z"
+    },
+    {
+      "id": "hooxing-hoox",
+      "title": "hooxing/hoox",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hooxing/hoox",
+      "description": "Open-source, self-hostable cloud agent platform: write instructions, connect your tools, publish Skills. \u5f00\u6e90\u3001\u53ef\u81ea\u6258\u7ba1\u7684\u4e91\u7aef Agent \u5e73\u53f0\u3002",
+      "stars": 2,
+      "updated_at": "2026-12-25T03:24:48Z"
+    },
+    {
+      "id": "carlwilliam0112-antigravity-computer-use",
+      "title": "CarlWilliam0112/antigravity-computer-use",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CarlWilliam0112/antigravity-computer-use",
+      "description": "Safe, observable Windows desktop and browser automation MCP plugin for Antigravity with an independent visible AI cursor.",
+      "stars": 2,
+      "updated_at": "2026-12-27T05:12:48Z"
+    },
+    {
+      "id": "fullselfbrowsing-fsb",
+      "title": "fullselfbrowsing/FSB",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fullselfbrowsing/FSB",
+      "description": "DOM-first AI browser automation for Chrome and MCP clients.",
+      "stars": 215,
+      "updated_at": "2026-12-22T07:27:44Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 462,
+      "updated_at": "2026-12-27T00:27:50Z"
+    },
+    {
+      "id": "chao-qin-ultrago",
+      "title": "Chao-qin/ultrago",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Chao-qin/ultrago",
+      "description": "Open-source browser automation for AI agents via MCP",
+      "stars": 7,
+      "updated_at": "2026-12-15T10:12:36Z"
+    },
+    {
+      "id": "citrolabs-ego-lite",
+      "title": "citrolabs/ego-lite",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "stars": 29944,
+      "updated_at": "2026-12-27T05:39:08Z"
+    },
+    {
+      "id": "fc4b-axildb",
+      "title": "FC4b/axildb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/FC4b/axildb",
+      "description": "Cognitive memory for AI agents. One binary, no LLM required \u2014 vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.",
+      "stars": 1,
+      "updated_at": "2026-12-17T05:44:10Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "stars": 3,
+      "updated_at": "2026-12-22T19:28:27Z"
+    },
+    {
+      "id": "rajkumar-ravichandran-agent-context-graph",
+      "title": "Rajkumar-Ravichandran/agent-context-graph",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Rajkumar-Ravichandran/agent-context-graph",
+      "description": "Local-first knowledge graphs for AI agent context, memory, and temporal events (Apache-2.0)",
+      "stars": 0,
+      "updated_at": "2026-12-21T17:41:34Z"
+    },
+    {
+      "id": "ward-software-defined-systems-embraos",
+      "title": "Ward-Software-Defined-Systems/embraOS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Ward-Software-Defined-Systems/embraOS",
+      "description": "A continuity-preserving operating system for one AI, written in Rust \u2014 not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.",
+      "stars": 3,
+      "updated_at": "2026-12-26T13:34:12Z"
+    },
+    {
+      "id": "nambok-mentedb",
+      "title": "nambok/mentedb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nambok/mentedb",
+      "description": "A cognition aware database engine for AI agent memory. Purpose built in Rust with WAL, HNSW, knowledge graphs, and speculative context pre assembly. Not a wrapper, a ground up storage engine that thinks.",
+      "stars": 129,
+      "updated_at": "2026-12-25T15:59:36Z"
+    },
+    {
+      "id": "o-lra-cb5t-fep-organism",
+      "title": "O-lra/cb5t-fep-organism",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/O-lra/cb5t-fep-organism",
+      "description": "CB5T + FEP-AI Cognitive Organism (v21.2): Local Active Inference, 768d Dual-Layer RAG, Multi-Speaker ToM, and Shared /api/v1 Interface for Game & Companion Robots",
+      "stars": 0,
+      "updated_at": "2026-12-26T10:15:10Z"
+    },
+    {
+      "id": "ringo7pie-single-gpu-local-ai",
+      "title": "ringo7pie/single-gpu-local-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ringo7pie/single-gpu-local-ai",
+      "description": "Running and measuring a pack of local AI services on one 24 GB GPU \u2014 GPU arbitration, MoE LLM inference, 3D, music / SFX, TTS, ComfyUI video and transparent game VFX, usable from other PCs via MCP (Claude Code / Codex) and an HTTP API; plus an evaluation harness",
+      "stars": 0,
+      "updated_at": "2026-11-25T07:37:45Z"
+    },
+    {
+      "id": "juliensimon-ai-inference-tco-calculator",
+      "title": "juliensimon/ai-inference-tco-calculator",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/juliensimon/ai-inference-tco-calculator",
+      "description": "AI Inference TCO Calculator \u2014 compare API vs self-hosted GPU vs local/edge inference costs",
+      "stars": 1,
+      "updated_at": "2026-11-08T05:20:14Z"
+    },
+    {
+      "id": "lunaroute-lunatic-local",
+      "title": "lunaroute/lunatic-local",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "description": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "stars": 20,
+      "updated_at": "2026-12-25T11:24:28Z"
+    },
+    {
+      "id": "pragalbhshandilya-ai-brain-visualiser",
+      "title": "PragalbhShandilya/ai-brain-visualiser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/PragalbhShandilya/ai-brain-visualiser",
+      "description": "Local AI usage tracker for Apple Silicon Macs: reported Ollama tokens, experimental llama.cpp server metrics, Mac resource and power estimates, and interactive 3D visualisers.",
+      "stars": 0,
+      "updated_at": "2026-12-26T20:34:31Z"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Daily Frontier — 2026-12-27
+
+Discovered nodes: 25
+
+## Nodes
+- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
+- [mirzatghayrat/arslan](https://github.com/mirzatghayrat/arslan) — Open-source AI agent for your Mac and iPhone — runs your terminal and apps in the background, and asks before it acts. Local-first, bring your own key.
+- [app-actions/app-actions](https://github.com/app-actions/app-actions) — Draft spec and reference broker that let Linux desktop apps declare actions over D-Bus, for launchers, scripts, voice assistants and AI agents
+- [boltzintelligence/ai-evaluation-engineering](https://github.com/boltzintelligence/ai-evaluation-engineering) — AI evaluation engineering: benchmark design, hidden tests, agent trajectory review, and regression detection. Public proof of work by Boltz Automation LLC.
+- [brandy2015/XYZLCU](https://github.com/brandy2015/XYZLCU) — Fast macOS computer-use CLI & MCP server for AI agents (Claude, Codex, ChatGPT, Grok, DeepSeek): screenshots, mouse, keyboard, accessibility tree, GUI automation. Zero-dependency Swift.
+- [Zelos02/MemWeave](https://github.com/Zelos02/MemWeave) — Grounded cross-session memory engine for LLM & coding agents — zero Neo4j, SQLite/PG16 parity, 0% obsolete-value leaks, verbatim turn_id auditing, MCP v2 (10 tools)
+- [crossly-dev/crossly-mcp](https://github.com/crossly-dev/crossly-mcp) — Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.
+- [Govcraft/acton-ai](https://github.com/Govcraft/acton-ai) — Rust framework and CLI for building AI agents with tool calling, MCP, and structured output. Use OpenAI, Anthropic, or Ollama. Run the agent loop on an ESP32 with inference on a host.
+- [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix) — Nix packages for AI coding agents and development tools. Automatically updated daily.
+- [hooxing/hoox](https://github.com/hooxing/hoox) — Open-source, self-hostable cloud agent platform: write instructions, connect your tools, publish Skills. 开源、可自托管的云端 Agent 平台。
+- [CarlWilliam0112/antigravity-computer-use](https://github.com/CarlWilliam0112/antigravity-computer-use) — Safe, observable Windows desktop and browser automation MCP plugin for Antigravity with an independent visible AI cursor.
+- [fullselfbrowsing/FSB](https://github.com/fullselfbrowsing/FSB) — DOM-first AI browser automation for Chrome and MCP clients.
+- [billy-enrizky/openbrowser-ai](https://github.com/billy-enrizky/openbrowser-ai) — OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.
+- [Chao-qin/ultrago](https://github.com/Chao-qin/ultrago) — Open-source browser automation for AI agents via MCP
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) — The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+- [FC4b/axildb](https://github.com/FC4b/axildb) — Cognitive memory for AI agents. One binary, no LLM required — vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.
+- [southwest-ai-labs/xavier](https://github.com/southwest-ai-labs/xavier) — Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.
+- [Rajkumar-Ravichandran/agent-context-graph](https://github.com/Rajkumar-Ravichandran/agent-context-graph) — Local-first knowledge graphs for AI agent context, memory, and temporal events (Apache-2.0)
+- [Ward-Software-Defined-Systems/embraOS](https://github.com/Ward-Software-Defined-Systems/embraOS) — A continuity-preserving operating system for one AI, written in Rust — not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.
+- [nambok/mentedb](https://github.com/nambok/mentedb) — A cognition aware database engine for AI agent memory. Purpose built in Rust with WAL, HNSW, knowledge graphs, and speculative context pre assembly. Not a wrapper, a ground up storage engine that thinks.
+- [O-lra/cb5t-fep-organism](https://github.com/O-lra/cb5t-fep-organism) — CB5T + FEP-AI Cognitive Organism (v21.2): Local Active Inference, 768d Dual-Layer RAG, Multi-Speaker ToM, and Shared /api/v1 Interface for Game & Companion Robots
+- [ringo7pie/single-gpu-local-ai](https://github.com/ringo7pie/single-gpu-local-ai) — Running and measuring a pack of local AI services on one 24 GB GPU — GPU arbitration, MoE LLM inference, 3D, music / SFX, TTS, ComfyUI video and transparent game VFX, usable from other PCs via MCP (Claude Code / Codex) and an HTTP API; plus an evaluation harness
+- [juliensimon/ai-inference-tco-calculator](https://github.com/juliensimon/ai-inference-tco-calculator) — AI Inference TCO Calculator — compare API vs self-hosted GPU vs local/edge inference costs
+- [lunaroute/lunatic-local](https://github.com/lunaroute/lunatic-local) — High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute
+- [PragalbhShandilya/ai-brain-visualiser](https://github.com/PragalbhShandilya/ai-brain-visualiser) — Local AI usage tracker for Apple Silicon Macs: reported Ollama tokens, experimental llama.cpp server metrics, Mac resource and power estimates, and interactive 3D visualisers.

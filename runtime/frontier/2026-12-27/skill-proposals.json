@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-27",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-cherryhq-cherry-studio",
+      "name": "Explore CherryHQ/cherry-studio",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "problem": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-mirzatghayrat-arslan",
+      "name": "Explore mirzatghayrat/arslan",
+      "source": "https://github.com/mirzatghayrat/arslan",
+      "problem": "Open-source AI agent for your Mac and iPhone \u2014 runs your terminal and apps in the background, and asks before it acts. Local-first, bring your own key.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-app-actions-app-actions",
+      "name": "Explore app-actions/app-actions",
+      "source": "https://github.com/app-actions/app-actions",
+      "problem": "Draft spec and reference broker that let Linux desktop apps declare actions over D-Bus, for launchers, scripts, voice assistants and AI agents",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-boltzintelligence-ai-evaluation-engineering",
+      "name": "Explore boltzintelligence/ai-evaluation-engineering",
+      "source": "https://github.com/boltzintelligence/ai-evaluation-engineering",
+      "problem": "AI evaluation engineering: benchmark design, hidden tests, agent trajectory review, and regression detection. Public proof of work by Boltz Automation LLC.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-brandy2015-xyzlcu",
+      "name": "Explore brandy2015/XYZLCU",
+      "source": "https://github.com/brandy2015/XYZLCU",
+      "problem": "Fast macOS computer-use CLI & MCP server for AI agents (Claude, Codex, ChatGPT, Grok, DeepSeek): screenshots, mouse, keyboard, accessibility tree, GUI automation. Zero-dependency Swift.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-zelos02-memweave",
+      "name": "Explore Zelos02/MemWeave",
+      "source": "https://github.com/Zelos02/MemWeave",
+      "problem": "Grounded cross-session memory engine for LLM & coding agents \u2014 zero Neo4j, SQLite/PG16 parity, 0% obsolete-value leaks, verbatim turn_id auditing, MCP v2 (10 tools)",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-crossly-dev-crossly-mcp",
+      "name": "Explore crossly-dev/crossly-mcp",
+      "source": "https://github.com/crossly-dev/crossly-mcp",
+      "problem": "Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-govcraft-acton-ai",
+      "name": "Explore Govcraft/acton-ai",
+      "source": "https://github.com/Govcraft/acton-ai",
+      "problem": "Rust framework and CLI for building AI agents with tool calling, MCP, and structured output. Use OpenAI, Anthropic, or Ollama. Run the agent loop on an ESP32 with inference on a host.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-numtide-llm-agents.nix",
+      "name": "Explore numtide/llm-agents.nix",
+      "source": "https://github.com/numtide/llm-agents.nix",
+      "problem": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hooxing-hoox",
+      "name": "Explore hooxing/hoox",
+      "source": "https://github.com/hooxing/hoox",
+      "problem": "Open-source, self-hostable cloud agent platform: write instructions, connect your tools, publish Skills. \u5f00\u6e90\u3001\u53ef\u81ea\u6258\u7ba1\u7684\u4e91\u7aef Agent \u5e73\u53f0\u3002",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-carlwilliam0112-antigravity-computer-use",
+      "name": "Explore CarlWilliam0112/antigravity-computer-use",
+      "source": "https://github.com/CarlWilliam0112/antigravity-computer-use",
+      "problem": "Safe, observable Windows desktop and browser automation MCP plugin for Antigravity with an independent visible AI cursor.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fullselfbrowsing-fsb",
+      "name": "Explore fullselfbrowsing/FSB",
+      "source": "https://github.com/fullselfbrowsing/FSB",
+      "problem": "DOM-first AI browser automation for Chrome and MCP clients.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-billy-enrizky-openbrowser-ai",
+      "name": "Explore billy-enrizky/openbrowser-ai",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "problem": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chao-qin-ultrago",
+      "name": "Explore Chao-qin/ultrago",
+      "source": "https://github.com/Chao-qin/ultrago",
+      "problem": "Open-source browser automation for AI agents via MCP",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-citrolabs-ego-lite",
+      "name": "Explore citrolabs/ego-lite",
+      "source": "https://github.com/citrolabs/ego-lite",
+      "problem": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fc4b-axildb",
+      "name": "Explore FC4b/axildb",
+      "source": "https://github.com/FC4b/axildb",
+      "problem": "Cognitive memory for AI agents. One binary, no LLM required \u2014 vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-southwest-ai-labs-xavier",
+      "name": "Explore southwest-ai-labs/xavier",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "problem": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rajkumar-ravichandran-agent-context-graph",
+      "name": "Explore Rajkumar-Ravichandran/agent-context-graph",
+      "source": "https://github.com/Rajkumar-Ravichandran/agent-context-graph",
+      "problem": "Local-first knowledge graphs for AI agent context, memory, and temporal events (Apache-2.0)",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ward-software-defined-systems-embraos",
+      "name": "Explore Ward-Software-Defined-Systems/embraOS",
+      "source": "https://github.com/Ward-Software-Defined-Systems/embraOS",
+      "problem": "A continuity-preserving operating system for one AI, written in Rust \u2014 not a chatbot, not an agent framework. An immutable image, an identity sealed at first boot and verified by SHA-256 on every boot, memory that persists in a knowledge graph. Anthropic, Gemini, Ollama or LM Studio; QEMU and hypervisors on x86_64 and aarch64, and bare metal.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nambok-mentedb",
+      "name": "Explore nambok/mentedb",
+      "source": "https://github.com/nambok/mentedb",
+      "problem": "A cognition aware database engine for AI agent memory. Purpose built in Rust with WAL, HNSW, knowledge graphs, and speculative context pre assembly. Not a wrapper, a ground up storage engine that thinks.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-o-lra-cb5t-fep-organism",
+      "name": "Explore O-lra/cb5t-fep-organism",
+      "source": "https://github.com/O-lra/cb5t-fep-organism",
+      "problem": "CB5T + FEP-AI Cognitive Organism (v21.2): Local Active Inference, 768d Dual-Layer RAG, Multi-Speaker ToM, and Shared /api/v1 Interface for Game & Companion Robots",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ringo7pie-single-gpu-local-ai",
+      "name": "Explore ringo7pie/single-gpu-local-ai",
+      "source": "https://github.com/ringo7pie/single-gpu-local-ai",
+      "problem": "Running and measuring a pack of local AI services on one 24 GB GPU \u2014 GPU arbitration, MoE LLM inference, 3D, music / SFX, TTS, ComfyUI video and transparent game VFX, usable from other PCs via MCP (Claude Code / Codex) and an HTTP API; plus an evaluation harness",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-juliensimon-ai-inference-tco-calculator",
+      "name": "Explore juliensimon/ai-inference-tco-calculator",
+      "source": "https://github.com/juliensimon/ai-inference-tco-calculator",
+      "problem": "AI Inference TCO Calculator \u2014 compare API vs self-hosted GPU vs local/edge inference costs",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-lunaroute-lunatic-local",
+      "name": "Explore lunaroute/lunatic-local",
+      "source": "https://github.com/lunaroute/lunatic-local",
+      "problem": "High-performance, zero-bloat local AI inference. Run LLMs, vision, decisions, and speech-to-text with native Metal, CUDA, and Vulkan kernels. Single binary, maximum hardware utilization. Developed by LunaRoute",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-pragalbhshandilya-ai-brain-visualiser",
+      "name": "Explore PragalbhShandilya/ai-brain-visualiser",
+      "source": "https://github.com/PragalbhShandilya/ai-brain-visualiser",
+      "problem": "Local AI usage tracker for Apple Silicon Macs: reported Ollama tokens, experimental llama.cpp server metrics, Mac resource and power estimates, and interactive 3D visualisers.",
+      "created_on": "2026-12-27",
+      "policy": "review-before-activation"
+    }
+  ]
+}
