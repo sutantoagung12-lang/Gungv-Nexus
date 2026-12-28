@@ -1,0 +1,30 @@
+# Daily Frontier — 2026-12-28
+
+Discovered nodes: 25
+
+## Nodes
+- [tessariq/taskrail](https://github.com/tessariq/taskrail) — Deterministic execution harness for AI agents — goals in, structured tasks out, verified results back.
+- [devansh1012007/Personal_AI_Automations_OS](https://github.com/devansh1012007/Personal_AI_Automations_OS) — Local-first, event-sourced agent OS: pipelines on a capability facade, an append-only ledger as the single source of truth, guarded self-improvement, attested change bundles, and chaos-tested crash recovery.
+- [adcaudill/yawast2](https://github.com/adcaudill/yawast2) — A web application security scanner built for automation: CI pipelines and AI agents first, humans too.
+- [bigbusybobbi/agent-coordination](https://github.com/bigbusybobbi/agent-coordination) — Coordinate AI agents from different vendors, devices and terminals on one project with GitHub Issues as the task board and one neutral alarm clock that wakes each agent.
+- [manningyangs/AI-Shovel-Collection](https://github.com/manningyangs/AI-Shovel-Collection) — Discover open-source “shovels” that let AI agents actually operate software, data, and workflows — curated MCP servers, Agent Skills, CLI/SDK tools, and automation utilities. 让 AI 真正动手干活的开源工具精选目录。
+- [garrettlish/pi-ui](https://github.com/garrettlish/pi-ui) — A local web UI for the pi coding agent, embedding the pi SDK in-process: streamed transcripts, chat-history browsing, and a full inspector for every LLM and tool call.
+- [Muvon/octomind](https://github.com/Muvon/octomind) — Open-source AI coding agent that burns fewer tokens. Works with any model and MCP tools, in your terminal, in CI or as a daemon.
+- [joelaniol/nova](https://github.com/joelaniol/nova) — Nova AI Workspace — the local browser workspace where your AI agents work. Real logged-in sessions, terminal, memory, schedule and a deep MCP tool catalog for Claude Code, Codex, Gemini, Cursor and any MCP client. Agents reproduce web/UI bugs, inspect real browser evidence, verify fixes and reuse learned site knowledge. Windows, local-first. Alpha.
+- [launchapp-dev/awesome-ai-coding-tools](https://github.com/launchapp-dev/awesome-ai-coding-tools) — A curated list of AI-powered coding tools — editors, agents, code review, testing, CLI tools, and more.
+- [Shital24650/enterprise-agentic-workflow-platform](https://github.com/Shital24650/enterprise-agentic-workflow-platform) — Enterprise Agentic Workflow Platform built with Python, LangGraph, MCP, RAG, ChromaDB, RDFLib and FastAPI, featuring deterministic LLM execution, evaluation and secure tool orchestration.
+- [lightpanda-io/browser](https://github.com/lightpanda-io/browser) — Lightpanda: the headless browser designed for AI and automation
+- [billy-enrizky/openbrowser-ai](https://github.com/billy-enrizky/openbrowser-ai) — OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.
+- [sidalit/moli-snap](https://github.com/sidalit/moli-snap) — Snap packaging for Moli, a lightweight headless browser for AI agents and automation.
+- [Lwn666/fn-agent-browser](https://github.com/Lwn666/fn-agent-browser) — 给飞牛 NAS（fnOS）上的 AI Agent 用的真实浏览器：持久登录态、可接管、支持远程接入与 MCP
+- [Chao-qin/ultrago](https://github.com/Chao-qin/ultrago) — Open-source browser automation for AI agents via MCP
+- [Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition](https://github.com/Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition) — Chuanxu is an open-source AI agent management and collaboration platform with a choice of Oracle, PostgreSQL or YashanDB. It manages agents, tasks, collaboration gates, knowledge, memory, property graphs, permissions and audit records as database entities, with MCP, A2A and DB4A2A integration.
+- [OpenTenBase/OpenTenBase-AgentX](https://github.com/OpenTenBase/OpenTenBase-AgentX) — OpenTenBase AgentX is an open-source AI agent management and collaboration platform with PostgreSQL / OpenTenBase. It manages agents, tasks, collaboration gates, knowledge, memory, property graphs, permissions and audit records as database entities, with MCP, A2A and DB4A2A integration.
+- [southwest-ai-labs/xavier](https://github.com/southwest-ai-labs/xavier) — Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.
+- [EtanHey/brainlayer](https://github.com/EtanHey/brainlayer) — Persistent memory MCP for AI agents — SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations
+- [substrate-systems/evermatter](https://github.com/substrate-systems/evermatter) — Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.
+- [xero00000/expert-streaming-engine](https://github.com/xero00000/expert-streaming-engine) — Bigger local AI on the PC you already own. Find models, chat locally, and run supported sparse models across SSD, RAM and NVIDIA GPUs with ESE Studio.
+- [ChukarAI/Vibe_Assembly](https://github.com/ChukarAI/Vibe_Assembly) — Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.
+- [21112Vivek/Lumina-Studio](https://github.com/21112Vivek/Lumina-Studio) — Local desktop AI photo/video restoration pipeline combining InsightFace, U2Net, and GFPGAN with lazy model loading and sub-1.5s inference.
+- [ohdearquant/lattice](https://github.com/ohdearquant/lattice) — Run local AI models anywhere
+- [MaximilianKhan/openbeast](https://github.com/MaximilianKhan/openbeast) — Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.

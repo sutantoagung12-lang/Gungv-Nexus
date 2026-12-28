@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-28",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "tessariq-taskrail",
+      "title": "tessariq/taskrail",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tessariq/taskrail",
+      "description": "Deterministic execution harness for AI agents \u2014 goals in, structured tasks out, verified results back.",
+      "stars": 3,
+      "updated_at": "2026-12-18T08:47:19Z"
+    },
+    {
+      "id": "devansh1012007-personal_ai_automations_os",
+      "title": "devansh1012007/Personal_AI_Automations_OS",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/devansh1012007/Personal_AI_Automations_OS",
+      "description": "Local-first, event-sourced agent OS: pipelines on a capability facade, an append-only ledger as the single source of truth, guarded self-improvement, attested change bundles, and chaos-tested crash recovery.",
+      "stars": 0,
+      "updated_at": "2026-12-14T03:25:30Z"
+    },
+    {
+      "id": "adcaudill-yawast2",
+      "title": "adcaudill/yawast2",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/adcaudill/yawast2",
+      "description": "A web application security scanner built for automation: CI pipelines and AI agents first, humans too.",
+      "stars": 1,
+      "updated_at": "2026-12-05T21:38:50Z"
+    },
+    {
+      "id": "bigbusybobbi-agent-coordination",
+      "title": "bigbusybobbi/agent-coordination",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bigbusybobbi/agent-coordination",
+      "description": "Coordinate AI agents from different vendors, devices and terminals on one project with GitHub Issues as the task board and one neutral alarm clock that wakes each agent.",
+      "stars": 0,
+      "updated_at": "2026-12-28T05:05:58Z"
+    },
+    {
+      "id": "manningyangs-ai-shovel-collection",
+      "title": "manningyangs/AI-Shovel-Collection",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/manningyangs/AI-Shovel-Collection",
+      "description": "Discover open-source \u201cshovels\u201d that let AI agents actually operate software, data, and workflows \u2014 curated MCP servers, Agent Skills, CLI/SDK tools, and automation utilities. \u8ba9 AI \u771f\u6b63\u52a8\u624b\u5e72\u6d3b\u7684\u5f00\u6e90\u5de5\u5177\u7cbe\u9009\u76ee\u5f55\u3002",
+      "stars": 1,
+      "updated_at": "2026-12-10T00:54:25Z"
+    },
+    {
+      "id": "garrettlish-pi-ui",
+      "title": "garrettlish/pi-ui",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/garrettlish/pi-ui",
+      "description": "A local web UI for the pi coding agent, embedding the pi SDK in-process: streamed transcripts, chat-history browsing, and a full inspector for every LLM and tool call.",
+      "stars": 1,
+      "updated_at": "2026-11-15T14:39:52Z"
+    },
+    {
+      "id": "muvon-octomind",
+      "title": "Muvon/octomind",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Muvon/octomind",
+      "description": "Open-source AI coding agent that burns fewer tokens. Works with any model and MCP tools, in your terminal, in CI or as a daemon.",
+      "stars": 683,
+      "updated_at": "2026-12-28T06:04:51Z"
+    },
+    {
+      "id": "joelaniol-nova",
+      "title": "joelaniol/nova",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/joelaniol/nova",
+      "description": "Nova AI Workspace \u2014 the local browser workspace where your AI agents work. Real logged-in sessions, terminal, memory, schedule and a deep MCP tool catalog for Claude Code, Codex, Gemini, Cursor and any MCP client. Agents reproduce web/UI bugs, inspect real browser evidence, verify fixes and reuse learned site knowledge. Windows, local-first. Alpha.",
+      "stars": 1,
+      "updated_at": "2026-11-11T15:48:13Z"
+    },
+    {
+      "id": "launchapp-dev-awesome-ai-coding-tools",
+      "title": "launchapp-dev/awesome-ai-coding-tools",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/launchapp-dev/awesome-ai-coding-tools",
+      "description": "A curated list of AI-powered coding tools \u2014 editors, agents, code review, testing, CLI tools, and more.",
+      "stars": 13,
+      "updated_at": "2026-12-14T00:17:06Z"
+    },
+    {
+      "id": "shital24650-enterprise-agentic-workflow-platform",
+      "title": "Shital24650/enterprise-agentic-workflow-platform",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Shital24650/enterprise-agentic-workflow-platform",
+      "description": "Enterprise Agentic Workflow Platform built with Python, LangGraph, MCP, RAG, ChromaDB, RDFLib and FastAPI, featuring deterministic LLM execution, evaluation and secure tool orchestration.",
+      "stars": 0,
+      "updated_at": "2026-12-28T05:28:35Z"
+    },
+    {
+      "id": "lightpanda-io-browser",
+      "title": "lightpanda-io/browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "stars": 43948,
+      "updated_at": "2026-12-28T06:19:06Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 464,
+      "updated_at": "2026-12-27T20:28:54Z"
+    },
+    {
+      "id": "sidalit-moli-snap",
+      "title": "sidalit/moli-snap",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sidalit/moli-snap",
+      "description": "Snap packaging for Moli, a lightweight headless browser for AI agents and automation.",
+      "stars": 1,
+      "updated_at": "2026-12-02T20:52:35Z"
+    },
+    {
+      "id": "lwn666-fn-agent-browser",
+      "title": "Lwn666/fn-agent-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Lwn666/fn-agent-browser",
+      "description": "\u7ed9\u98de\u725b NAS\uff08fnOS\uff09\u4e0a\u7684 AI Agent \u7528\u7684\u771f\u5b9e\u6d4f\u89c8\u5668\uff1a\u6301\u4e45\u767b\u5f55\u6001\u3001\u53ef\u63a5\u7ba1\u3001\u652f\u6301\u8fdc\u7a0b\u63a5\u5165\u4e0e MCP",
+      "stars": 0,
+      "updated_at": "2026-12-28T04:15:11Z"
+    },
+    {
+      "id": "chao-qin-ultrago",
+      "title": "Chao-qin/ultrago",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Chao-qin/ultrago",
+      "description": "Open-source browser automation for AI agents via MCP",
+      "stars": 7,
+      "updated_at": "2026-12-15T10:12:36Z"
+    },
+    {
+      "id": "haiwen-yin-ai-agent-infra-with-db-community-edition",
+      "title": "Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Haiwen-Yin/AI-Agent-Infra-with-DB-Community-Edition",
+      "description": "Chuanxu is an open-source AI agent management and collaboration platform with a choice of Oracle, PostgreSQL or YashanDB. It manages agents, tasks, collaboration gates, knowledge, memory, property graphs, permissions and audit records as database entities, with MCP, A2A and DB4A2A integration.",
+      "stars": 37,
+      "updated_at": "2026-12-16T09:11:10Z"
+    },
+    {
+      "id": "opentenbase-opentenbase-agentx",
+      "title": "OpenTenBase/OpenTenBase-AgentX",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/OpenTenBase/OpenTenBase-AgentX",
+      "description": "OpenTenBase AgentX is an open-source AI agent management and collaboration platform with PostgreSQL / OpenTenBase. It manages agents, tasks, collaboration gates, knowledge, memory, property graphs, permissions and audit records as database entities, with MCP, A2A and DB4A2A integration.",
+      "stars": 15,
+      "updated_at": "2026-12-16T09:10:56Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "stars": 3,
+      "updated_at": "2026-12-22T19:28:27Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 11,
+      "updated_at": "2026-12-28T01:04:03Z"
+    },
+    {
+      "id": "xero00000-expert-streaming-engine",
+      "title": "xero00000/expert-streaming-engine",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/xero00000/expert-streaming-engine",
+      "description": "Bigger local AI on the PC you already own. Find models, chat locally, and run supported sparse models across SSD, RAM and NVIDIA GPUs with ESE Studio.",
+      "stars": 37,
+      "updated_at": "2026-12-27T14:08:15Z"
+    },
+    {
+      "id": "chukarai-vibe_assembly",
+      "title": "ChukarAI/Vibe_Assembly",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ChukarAI/Vibe_Assembly",
+      "description": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.",
+      "stars": 13,
+      "updated_at": "2026-12-16T14:28:27Z"
+    },
+    {
+      "id": "21112vivek-lumina-studio",
+      "title": "21112Vivek/Lumina-Studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/21112Vivek/Lumina-Studio",
+      "description": "Local desktop AI photo/video restoration pipeline combining InsightFace, U2Net, and GFPGAN with lazy model loading and sub-1.5s inference.",
+      "stars": 0,
+      "updated_at": "2026-12-28T06:21:05Z"
+    },
+    {
+      "id": "ohdearquant-lattice",
+      "title": "ohdearquant/lattice",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ohdearquant/lattice",
+      "description": "Run local AI models anywhere",
+      "stars": 47,
+      "updated_at": "2026-12-04T23:01:02Z"
+    },
+    {
+      "id": "maximiliankhan-openbeast",
+      "title": "MaximilianKhan/openbeast",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "description": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "stars": 9,
+      "updated_at": "2026-12-19T20:48:29Z"
+    }
+  ]
+}
