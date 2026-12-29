@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-29",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-pradipdkshirsagar-smart-downloads-organizer",
+      "name": "Explore PradipDKshirsagar/smart-downloads-organizer",
+      "source": "https://github.com/PradipDKshirsagar/smart-downloads-organizer",
+      "problem": "A tool-using AI agent (Gemini function calling) that organizes your Downloads folder. Every action validated in code, reviewed by you, undoable. CLI and local web UI.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-chi3953-wayfair-ai-automation-2027",
+      "name": "Explore chi3953/wayfair-ai-automation-2027",
+      "source": "https://github.com/chi3953/wayfair-ai-automation-2027",
+      "problem": "ai agents built for wayfair's rugs team",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-abc181w012-hue-yu-control",
+      "name": "Explore abc181w012-hue/yu-control",
+      "source": "https://github.com/abc181w012-hue/yu-control",
+      "problem": "5.6MB Rust-native Windows Dynamic Island AI Agent \u2014 0-VRAM local ONNX (DINOv2 + JEPA v2 + SenseVoice), 12-tool MCP Server, CAD/SVG & Office Studio. \u96f6\u663e\u5b58\u7eafRust\u684c\u9762\u667a\u80fd\u4f53",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-snamper-our-skydive",
+      "name": "Explore snamper/our-skydive",
+      "source": "https://github.com/snamper/our-skydive",
+      "problem": "Our-Skydive: Cross-platform Headless Computer Use & Desktop Control Gateway (Skydive / Open-Skydive / Freefall style, BYOM). HTTP/WS/gRPC/MCP for AI Agents, IM automation, Remote Ops & family device guarding.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-khalidhasanbhuiyan-orbital-agent",
+      "name": "Explore khalidhasanbhuiyan/orbital-agent",
+      "source": "https://github.com/khalidhasanbhuiyan/orbital-agent",
+      "problem": "Orbital Agent \u2014 free Windows AI agent & voice assistant in English and Bangla | offline AI assistant, wake word, local LLM, no API key",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sajidhussainraza-llm-agent-human-approval-gate-auditor",
+      "name": "Explore sajidhussainraza/llm-agent-human-approval-gate-auditor",
+      "source": "https://github.com/sajidhussainraza/llm-agent-human-approval-gate-auditor",
+      "problem": "Audit human-in-the-loop approval gates around LLM agent tool calls: executed-without-approval, self-approval, amount/destination mismatch after approval, approval reuse, expiry, dual control, rubber-stamp and approval fatigue. Dependency-free Python CLI.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-nadirblazesoar-xdjwte",
+      "name": "Explore nadirblazesoar/xdjwte",
+      "source": "https://github.com/nadirblazesoar/xdjwte",
+      "problem": "Local-first data analysis agent with multi-step tool orchestration, deterministic computation, sandboxed Python execution, evidence tracing and reproducible live LLM evaluations. \u00b7 \ud83d\udce1 https://194-242-56-10.sslip.io/m/gh",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-legendghost17-verdict-ci",
+      "name": "Explore legendghost17/verdict-ci",
+      "source": "https://github.com/legendghost17/verdict-ci",
+      "problem": "Deterministic CI/PR gate for AI agent tool calls & MCP servers \u2014 catch schema, sequence, leak, and budget regressions with zero LLM calls.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-s4239994-agent-loop",
+      "name": "Explore s4239994/agent-loop",
+      "source": "https://github.com/s4239994/agent-loop",
+      "problem": "Watch an AI agent think, call tools and check its work, replayed step by step from real runs",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-subarnomondal-subarnomondal",
+      "name": "Explore subarnomondal/subarnomondal",
+      "source": "https://github.com/subarnomondal/subarnomondal",
+      "problem": "GitHub profile README \u2014 Full-Stack Developer & SaaS Architect focused on local-first AI agents, autonomous browser automation, and high-performance web interfaces.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-k39139215-gif-aerobrowse",
+      "name": "Explore k39139215-gif/aerobrowse",
+      "source": "https://github.com/k39139215-gif/aerobrowse",
+      "problem": "Browser automation for AI agents with Python and MCP: HTTP retrieval, isolated Linux Chromium and structured snapshots. Hardening in progress.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-tatarsayyar-windive",
+      "name": "Explore tatarsayyar/WinDive",
+      "source": "https://github.com/tatarsayyar/WinDive",
+      "problem": "WinDive \u2014 open-source Windows voice control in Rust. Offline Russian dictation with GigaAM, AI desktop automation, Excel, PowerPoint and browser workflows.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rnd-pro-mcp-agent-portal",
+      "name": "Explore rnd-pro/mcp-agent-portal",
+      "source": "https://github.com/rnd-pro/mcp-agent-portal",
+      "problem": "MCP control plane for AI agents, tool aggregation, orchestration, and browser-based operations.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-veypi-aic-pod",
+      "name": "Explore veypi/aic-pod",
+      "source": "https://github.com/veypi/aic-pod",
+      "problem": "Turn any machine into an LLM-callable execution node \u2014 sandboxed exec, files, browser and native GUI automation over NATS. No inbound ports.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-junghyuny-yoondb",
+      "name": "Explore JungHyunY/yoondb",
+      "source": "https://github.com/JungHyunY/yoondb",
+      "problem": "Single-file embedded Rust DBMS for AI agent memory, knowledge graphs, and deterministic small-LLM context compilation.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ginpika-rukksh",
+      "name": "Explore ginpika/rukksh",
+      "source": "https://github.com/ginpika/rukksh",
+      "problem": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rayhanson-git-enigma",
+      "name": "Explore Rayhanson-Git/enigma",
+      "source": "https://github.com/Rayhanson-Git/enigma",
+      "problem": "One memory for all your AI agents: an MCP server over a plain-Markdown Obsidian vault, with hybrid search, a knowledge graph you can open and a nightly caretaker.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-studiomeyer-io-studiomeyer-memory",
+      "name": "Explore studiomeyer-io/studiomeyer-memory",
+      "source": "https://github.com/studiomeyer-io/studiomeyer-memory",
+      "problem": "Shared memory for your AI assistants. Work with ChatGPT today and pick up with Claude tomorrow: one knowledge graph for facts, decisions and lessons, connected over MCP.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-substrate-systems-evermatter",
+      "name": "Explore substrate-systems/evermatter",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "problem": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-waige1234-localaicluster",
+      "name": "Explore waige1234/LocalAICluster",
+      "source": "https://github.com/waige1234/LocalAICluster",
+      "problem": "Local inference across Windows and Android with measured links and llama.cpp RPC. Experimental.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-footloose9-agent-conformance-lab",
+      "name": "Explore Footloose9/agent-conformance-lab",
+      "source": "https://github.com/Footloose9/agent-conformance-lab",
+      "problem": "Independent public conformance and interoperability research for AI agent frameworks, local inference and execution protocols; resource-bounded reproducible evidence.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-wallawalla47-infernix",
+      "name": "Explore Wallawalla47/Infernix",
+      "source": "https://github.com/Wallawalla47/Infernix",
+      "problem": "C++/CUDA single-GPU inference engine for leading local AI models on the RTX 5090; grew from NInfer",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-maximiliankhan-openbeast",
+      "name": "Explore MaximilianKhan/openbeast",
+      "source": "https://github.com/MaximilianKhan/openbeast",
+      "problem": "Private AI workstation on hardware you own. Local inference, 19 MCP tools, offline operation, and measured serving on RTX 5090 and DGX Spark.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-clocksmith-doppler",
+      "name": "Explore clocksmith/doppler",
+      "source": "https://github.com/clocksmith/doppler",
+      "problem": "Local AI model preparation, optimization, and WebGPU execution engine in JavaScript and WGSL for browsers and Node via dopplerx.",
+      "created_on": "2026-12-29",
+      "policy": "review-before-activation"
+    }
+  ]
+}
