@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-30",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "siddhant1879singh-siddhant1879singh",
+      "title": "Siddhant1879Singh/Siddhant1879Singh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Siddhant1879Singh/Siddhant1879Singh",
+      "description": "Ex-SDE Intern @ Oracle, built AI agent automation | CS @ NIT Warangal | RAG, LLM agents & backend systems",
+      "stars": 0,
+      "updated_at": "2026-12-28T07:21:01Z"
+    },
+    {
+      "id": "cherryhq-cherry-studio",
+      "title": "CherryHQ/cherry-studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "stars": 54967,
+      "updated_at": "2026-12-30T06:17:04Z"
+    },
+    {
+      "id": "bhaweshtibrewal-build-machine-steward-agent",
+      "title": "bhaweshtibrewal/build-machine-steward-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bhaweshtibrewal/build-machine-steward-agent",
+      "description": "Build Machine Steward Agent: AI build machine maintenance agent, a free, open-source AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It owns a cleanup sweep that plans a dry run unless told to apply and moves project files to the trash, never deletes them, with safety checks before every removal. Apache-2.0.",
+      "stars": 0,
+      "updated_at": "2026-12-30T06:05:31Z"
+    },
+    {
+      "id": "glebis-cull",
+      "title": "glebis/cull",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/glebis/cull",
+      "description": "Local-first desktop Mac image viewer for fast review and curation of AI-generated image sets, built with Tauri, Svelte, Rust, SQLite, embeddings, and agent automation.",
+      "stars": 13,
+      "updated_at": "2026-12-07T17:53:12Z"
+    },
+    {
+      "id": "dr3whop-relay-pc",
+      "title": "dr3whop/Relay-PC",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/dr3whop/Relay-PC",
+      "description": "Personal Windows AI assistant with local language models, visual recognition, multi-agent reasoning and desktop automation",
+      "stars": 1,
+      "updated_at": "2026-12-29T22:28:05Z"
+    },
+    {
+      "id": "axisvela-praxo-core",
+      "title": "axisvela/praxo-core",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/axisvela/praxo-core",
+      "description": "PRAXO-CORE (praxocore): MIT-licensed embeddable AI agent framework with policy, HITL, checkpoints, events and tool calling. Go reference and independent language SDKs with declared scope and evidence.",
+      "stars": 16,
+      "updated_at": "2026-12-22T00:06:37Z"
+    },
+    {
+      "id": "gptme-gptme",
+      "title": "gptme/gptme",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/gptme/gptme",
+      "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
+      "stars": 4604,
+      "updated_at": "2026-12-29T01:02:17Z"
+    },
+    {
+      "id": "crossly-dev-crossly-mcp",
+      "title": "crossly-dev/crossly-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/crossly-dev/crossly-mcp",
+      "description": "Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.",
+      "stars": 0,
+      "updated_at": "2026-11-30T03:27:38Z"
+    },
+    {
+      "id": "hilbras-omnicode",
+      "title": "Hilbras/OmniCode",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Hilbras/OmniCode",
+      "description": "Local-first, Rust-native coding agent runtime \u2014 durable event-sourced sessions, full terminal UI, strict security defaults, extensible tools/skills/MCP/subagents/memory/hooks, and an embeddable SDK.",
+      "stars": 1,
+      "updated_at": "2026-12-28T21:21:19Z"
+    },
+    {
+      "id": "wwch123-minimal-agent",
+      "title": "wwch123/minimal-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wwch123/minimal-agent",
+      "description": "Agent = Model + 1 Loop + 1 Folder + 3 Tools (shell, ask, sleep). A 486-line zero-dependency self-evolving Python agent with a built-in dashboard.",
+      "stars": 0,
+      "updated_at": "2026-12-30T06:04:25Z"
+    },
+    {
+      "id": "sudoprivacy-ai-dev-browser",
+      "title": "sudoprivacy/ai-dev-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sudoprivacy/ai-dev-browser",
+      "description": "Browser automation toolkit built on nodriver - AI-first design",
+      "stars": 4,
+      "updated_at": "2026-11-09T22:21:57Z"
+    },
+    {
+      "id": "fishsoup1-seitti",
+      "title": "fishsoup1/Seitti",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fishsoup1/Seitti",
+      "description": "Local-first web scraping and browser automation. Visual workflows, code canvas, AI assistance, task scheduling, and data review. Built with Rust + Tauri.",
+      "stars": 0,
+      "updated_at": "2026-12-26T13:48:31Z"
+    },
+    {
+      "id": "zpoint-vibe-seller",
+      "title": "zpoint/vibe-seller",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/zpoint/vibe-seller",
+      "description": "\u8de8\u5883\u5356\u5bb6\u7684 AI \u81ea\u52a8\u5316\u6846\u67b6\uff08\u652f\u6301\u4e9a\u9a6c\u900a\u3001Noon\u3001\u7f8e\u5ba2\u591a\u3001\u5343\u725b\u7b49\u5e73\u53f0\uff0c\u7d2b\u9e1f\u3001\u7ad9\u65a7\u3001\u7a33\u5356\u3001\u6bd4\u7279\u3001\u60a6\u4e92\u8054\u3001AdsPower\u3001Chrome \u7b49\u6d4f\u89c8\u5668\uff09\uff0c\u81ea\u7531\u63a5\u5165\u4efb\u610f\u5927\u6a21\u578b(AI automation framework for cross-border sellers (supports Amazon, Noon, Mercado Libre, Qianniu and more; Ziniao, Zhanfu, Wenmai, BitBrowser, AdsPower, Chrome and other browsers). Freely connect any LLM.)",
+      "stars": 285,
+      "updated_at": "2026-12-30T06:15:40Z"
+    },
+    {
+      "id": "cherukuripavankumar-agent-vortex",
+      "title": "CherukuriPavanKumar/Agent-Vortex",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CherukuriPavanKumar/Agent-Vortex",
+      "description": "AI-powered personal assistant built with LangGraph, PostgreSQL, Browser MCP, WhatsApp, Gmail, and Calendar integrations, featuring persistent memory, automation, and document generation.",
+      "stars": 0,
+      "updated_at": "2026-12-30T06:08:32Z"
+    },
+    {
+      "id": "lightpanda-io-browser",
+      "title": "lightpanda-io/browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/lightpanda-io/browser",
+      "description": "Lightpanda: the headless browser designed for AI and automation",
+      "stars": 44075,
+      "updated_at": "2026-12-30T06:12:50Z"
+    },
+    {
+      "id": "doodle-lin-graph-memory",
+      "title": "Doodle-Lin/graph-memory",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Doodle-Lin/graph-memory",
+      "description": "Local knowledge-graph memory for AI coding agents \u2014 cross-project graph with PageRank diffusion retrieval, MCP integration, and Cytoscape.js visualization",
+      "stars": 0,
+      "updated_at": "2026-12-30T03:08:32Z"
+    },
+    {
+      "id": "swapnildahiphale-opensre",
+      "title": "swapnildahiphale/OpenSRE",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/swapnildahiphale/OpenSRE",
+      "description": "OpenSRE \u2014 the memory-first AI SRE. Self-hosted incident investigation with episodic memory, knowledge graph, web console, Slack & Teams. opensre.in",
+      "stars": 193,
+      "updated_at": "2026-12-28T02:37:53Z"
+    },
+    {
+      "id": "southwest-ai-labs-xavier",
+      "title": "southwest-ai-labs/xavier",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/southwest-ai-labs/xavier",
+      "description": "Memory for AI agents, in Rust: hybrid search, knowledge and code graphs, over HTTP, CLI and MCP. Local-first.",
+      "stars": 3,
+      "updated_at": "2026-12-22T19:28:27Z"
+    },
+    {
+      "id": "itenki-baize-memory-mcp",
+      "title": "iTenki/baize-memory-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iTenki/baize-memory-mcp",
+      "description": "Multi AI Memory layer for individuals and teams \u2014 remote Streamable HTTP MCP server with Memory Spaces, Portrait, Knowledge Graph, Skills & bi-temporal recall.",
+      "stars": 1,
+      "updated_at": "2026-12-30T05:11:00Z"
+    },
+    {
+      "id": "itenki-baize-memory-plugins",
+      "title": "iTenki/baize-memory-plugins",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iTenki/baize-memory-plugins",
+      "description": "Official client plugins for Baize Memory \u2014 a Multi AI Memory layer for individuals and teams (Memory Spaces, Portrait, Knowledge Graph, Skills & Active Hooks).",
+      "stars": 0,
+      "updated_at": "2026-12-30T04:54:19Z"
+    },
+    {
+      "id": "andrewhanlt-hamgpt",
+      "title": "andrewhanlt/HamGPT",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/andrewhanlt/HamGPT",
+      "description": "Self-hosted AI infrastructure with intelligent multi-model routing, GPU-accelerated local inference, vector memory and automated workflows on a single 12 GB GPU.",
+      "stars": 0,
+      "updated_at": "2026-12-30T02:01:39Z"
+    },
+    {
+      "id": "phala-network-phala-app",
+      "title": "Phala-Network/phala-app",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Phala-Network/phala-app",
+      "description": "Phala: private AI on your computer. Desktop app, pap CLI and local API with verified confidential inference.",
+      "stars": 0,
+      "updated_at": "2026-12-30T05:55:36Z"
+    },
+    {
+      "id": "chukarai-vibe_assembly",
+      "title": "ChukarAI/Vibe_Assembly",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ChukarAI/Vibe_Assembly",
+      "description": "Vibe Assembly - pure-Rust multi-agent coding harness. Human desktop GUI + CLI and an MCP-first agent binary other agents can drive, one shared version. Hash-anchored patches, check+test gate, recovery stack, structured stop reasons, runs diff, doctor probe. Vibe Router + Vibe Local zero-cost inference.",
+      "stars": 13,
+      "updated_at": "2026-12-16T14:28:27Z"
+    },
+    {
+      "id": "opentail-net-opentail.stingray",
+      "title": "opentail-net/OpenTail.Stingray",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/opentail-net/OpenTail.Stingray",
+      "description": "Local AI, native to .NET. Run language models, vision, speech, and generative AI directly in your C# applications. No Python. No external inference server. CPU or GPU. Built for NativeAOT.",
+      "stars": 2,
+      "updated_at": "2026-12-22T22:39:16Z"
+    },
+    {
+      "id": "iliachry-sovereign-mini-datacenter",
+      "title": "iliachry/sovereign-mini-datacenter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/iliachry/sovereign-mini-datacenter",
+      "description": "Self-powered solar micro-datacenter stack for complete data & compute sovereignty. Features local AI inference, multi-agent copilots, space DTN (RFC 9171), post-quantum security, and enterprise workload onboarding.",
+      "stars": 0,
+      "updated_at": "2026-12-30T05:22:04Z"
+    }
+  ]
+}
