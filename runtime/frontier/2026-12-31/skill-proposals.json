@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-31",
+  "status": "proposed",
+  "skills": [
+    {
+      "id": "generated-mukim-shah-mukim-shah",
+      "name": "Explore mukim-shah/mukim-shah",
+      "source": "https://github.com/mukim-shah/mukim-shah",
+      "problem": "AI Developer | Backend Engineering | AI Agents & Workflow Automation",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-wecode-ai-wegent",
+      "name": "Explore wecode-ai/Wegent",
+      "source": "https://github.com/wecode-ai/Wegent",
+      "problem": "Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sakashanil-agentic-ai-supply-chain-automation",
+      "name": "Explore SAkashAnil/agentic-ai-supply-chain-automation",
+      "source": "https://github.com/SAkashAnil/agentic-ai-supply-chain-automation",
+      "problem": "ONGC case study | n8n workflow for supply chain risk reviews with LangGraph, Ollama, FastAPI and verified inventory alerts.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-sollbai-ortres",
+      "name": "Explore SOLLBAI/Ortres",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "problem": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-cherryhq-cherry-studio",
+      "name": "Explore CherryHQ/cherry-studio",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "problem": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-hesreallyhim-awesome-claude-code",
+      "name": "Explore hesreallyhim/awesome-claude-code",
+      "source": "https://github.com/hesreallyhim/awesome-claude-code",
+      "problem": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yuri-os-awesome-agentic-ai-waifus",
+      "name": "Explore yuri-os/awesome-agentic-ai-waifus",
+      "source": "https://github.com/yuri-os/awesome-agentic-ai-waifus",
+      "problem": "A curated, open-source-first list of agentic AI companion (\"AI waifu\") frameworks, full-stack VTuber projects, memory/voice/avatar tooling, models, and communities.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-laplacianai-openarity",
+      "name": "Explore LaplacianAI/openarity",
+      "source": "https://github.com/LaplacianAI/openarity",
+      "problem": "An open-source graph native agentic harness platform where agents, tools, skills and learnings are a knowledge graph, not a list.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-spacecowboy0-study-planner-agent",
+      "name": "Explore SpaceCowboy0/study-planner-agent",
+      "source": "https://github.com/SpaceCowboy0/study-planner-agent",
+      "problem": "A small AI agent in plain Python that uses a local LLM and tool calling to manage study tasks.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-crossly-dev-crossly-mcp",
+      "name": "Explore crossly-dev/crossly-mcp",
+      "source": "https://github.com/crossly-dev/crossly-mcp",
+      "problem": "Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-kasuni98-orangehrm-e2e-automation",
+      "name": "Explore Kasuni98/orangehrm-e2e-automation",
+      "source": "https://github.com/Kasuni98/orangehrm-e2e-automation",
+      "problem": "\ud83e\uddea An individual QA automation project for OrangeHRM using Playwright and TypeScript. Covers login, HR workflows, CRUD operations, API checks, responsive testing, cross-browser validation, and AI-assisted test script development. \ud83d\ude80",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-gost-co-termagent",
+      "name": "Explore Gost-co/termagent",
+      "source": "https://github.com/Gost-co/termagent",
+      "problem": "From-scratch terminal browser + search engine built only for AI agents: no Chromium/WebKit, no JS, minimum-token extraction",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-glittering-bface",
+      "name": "Explore Glittering/BFace",
+      "source": "https://github.com/Glittering/BFace",
+      "problem": "BFace\uff08\u53cc\u9762\uff09\u2014 a real, visible desktop browser shared by humans and AI agents. Semantic-first MCP controls; sign in once and stay logged in.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-skyvern-ai-skyvern",
+      "name": "Explore Skyvern-AI/skyvern",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "problem": "Automate browser based workflows with AI",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ximing-csi",
+      "name": "Explore ximing/csi",
+      "source": "https://github.com/ximing/csi",
+      "problem": "Let AI agents control your real Chrome browser \u2014 navigate, click, read pages, screenshot, save PDF \u2014 with your actual login sessions. \u8ba9 AI \u7528\u4f60\u771f\u5b9e\u7684\u767b\u5f55\u6001\u64cd\u63a7 Chrome\u3002Ctrl+Shift-I: AI investigates the browser crime scene.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-robofinsystems-robosystems-app",
+      "name": "Explore RoboFinSystems/robosystems-app",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "problem": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yantrikos-yantrikdb",
+      "name": "Explore yantrikos/yantrikdb",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "problem": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-yohi-chronos-graph",
+      "name": "Explore yohi/chronos-graph",
+      "source": "https://github.com/yohi/chronos-graph",
+      "problem": "MCP-based long-term memory system for AI agents using temporal knowledge graphs.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-fc4b-axildb",
+      "name": "Explore FC4b/axildb",
+      "source": "https://github.com/FC4b/axildb",
+      "problem": "Cognitive memory for AI agents. One binary, no LLM required \u2014 vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-ginpika-rukksh",
+      "name": "Explore ginpika/rukksh",
+      "source": "https://github.com/ginpika/rukksh",
+      "problem": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-vanshgour-learnmate-local-ai-tutor",
+      "name": "Explore VanshGour/learnmate-local-ai-tutor",
+      "source": "https://github.com/VanshGour/learnmate-local-ai-tutor",
+      "problem": "Privacy-first Personalized Local AI Tutor with Hybrid RAG (BM25 + Vector RRF), Ollama local inference, SM-2 spaced repetition, and React/TypeScript UI.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-bpdmt-edgedeck",
+      "name": "Explore bpdmt/EdgeDeck",
+      "source": "https://github.com/bpdmt/EdgeDeck",
+      "problem": "LiteRT-LM local multi-agent inference service layer: task pool, shared-prefix KV cache, SSE streaming, hybrid edge-cloud routing (ModelScope AI Open 2027 topic 7.2)",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-rltn85-ship-it-intel-arc-a770-dual-ai-optimization",
+      "name": "Explore rltn85-ship-it/intel-arc-a770-dual-ai-optimization",
+      "source": "https://github.com/rltn85-ship-it/intel-arc-a770-dual-ai-optimization",
+      "problem": "Dual Intel Arc A770 optimization for Strata, Hermes, SYCL and local LLM inference.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-seanhogg-builderforce-inference",
+      "name": "Explore SeanHogg/builderforce-inference",
+      "source": "https://github.com/SeanHogg/builderforce-inference",
+      "problem": "Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    },
+    {
+      "id": "generated-flisk-sh-flisk-cli",
+      "name": "Explore flisk-sh/flisk-cli",
+      "source": "https://github.com/flisk-sh/flisk-cli",
+      "problem": "The open-source local orchestrator for agents & devs. Including APIs, Frontends, Workers, AI Agents, MCP Servers, Databases, Queues, Storage, Mail, Payments, Inference, Local LLMs, Embeddings, RAG, MLflow, Live Reload and more https://flisk.sh",
+      "created_on": "2026-12-31",
+      "policy": "review-before-activation"
+    }
+  ]
+}

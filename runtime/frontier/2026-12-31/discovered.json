@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-31",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "mukim-shah-mukim-shah",
+      "title": "mukim-shah/mukim-shah",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mukim-shah/mukim-shah",
+      "description": "AI Developer | Backend Engineering | AI Agents & Workflow Automation",
+      "stars": 0,
+      "updated_at": "2026-11-11T23:45:34Z"
+    },
+    {
+      "id": "wecode-ai-wegent",
+      "title": "wecode-ai/Wegent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wecode-ai/Wegent",
+      "description": "Plan, build, and deliver with an open-source, self-hostable AI workspace for coding, collaboration, and automation.",
+      "stars": 917,
+      "updated_at": "2026-12-31T06:14:36Z"
+    },
+    {
+      "id": "sakashanil-agentic-ai-supply-chain-automation",
+      "title": "SAkashAnil/agentic-ai-supply-chain-automation",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SAkashAnil/agentic-ai-supply-chain-automation",
+      "description": "ONGC case study | n8n workflow for supply chain risk reviews with LangGraph, Ollama, FastAPI and verified inventory alerts.",
+      "stars": 0,
+      "updated_at": "2026-12-31T06:13:26Z"
+    },
+    {
+      "id": "sollbai-ortres",
+      "title": "SOLLBAI/Ortres",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SOLLBAI/Ortres",
+      "description": "A multi-harness orchestration platform that unifies multiple AI coding harnesses into a single workspace, enabling teams to manage, coordinate, and orchestrate agents, sessions, and collaborative workflows across harnesses.",
+      "stars": 4,
+      "updated_at": "2026-12-29T14:55:41Z"
+    },
+    {
+      "id": "cherryhq-cherry-studio",
+      "title": "CherryHQ/cherry-studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "stars": 54994,
+      "updated_at": "2026-12-31T06:10:33Z"
+    },
+    {
+      "id": "hesreallyhim-awesome-claude-code",
+      "title": "hesreallyhim/awesome-claude-code",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hesreallyhim/awesome-claude-code",
+      "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
+      "stars": 61137,
+      "updated_at": "2026-12-31T06:13:13Z"
+    },
+    {
+      "id": "yuri-os-awesome-agentic-ai-waifus",
+      "title": "yuri-os/awesome-agentic-ai-waifus",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yuri-os/awesome-agentic-ai-waifus",
+      "description": "A curated, open-source-first list of agentic AI companion (\"AI waifu\") frameworks, full-stack VTuber projects, memory/voice/avatar tooling, models, and communities.",
+      "stars": 13,
+      "updated_at": "2026-12-31T05:13:01Z"
+    },
+    {
+      "id": "laplacianai-openarity",
+      "title": "LaplacianAI/openarity",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/LaplacianAI/openarity",
+      "description": "An open-source graph native agentic harness platform where agents, tools, skills and learnings are a knowledge graph, not a list.",
+      "stars": 2,
+      "updated_at": "2026-12-11T04:16:53Z"
+    },
+    {
+      "id": "spacecowboy0-study-planner-agent",
+      "title": "SpaceCowboy0/study-planner-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SpaceCowboy0/study-planner-agent",
+      "description": "A small AI agent in plain Python that uses a local LLM and tool calling to manage study tasks.",
+      "stars": 0,
+      "updated_at": "2026-12-31T06:08:25Z"
+    },
+    {
+      "id": "crossly-dev-crossly-mcp",
+      "title": "crossly-dev/crossly-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/crossly-dev/crossly-mcp",
+      "description": "Crossly MCP server: Model Context Protocol tools that give Claude, Cursor and any AI agent full control of a reselling account. Crosspost to eBay, Poshmark, Mercari, Depop and Etsy, manage inventory, orders and offers. Seller and buyer servers.",
+      "stars": 0,
+      "updated_at": "2026-11-30T03:27:38Z"
+    },
+    {
+      "id": "kasuni98-orangehrm-e2e-automation",
+      "title": "Kasuni98/orangehrm-e2e-automation",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Kasuni98/orangehrm-e2e-automation",
+      "description": "\ud83e\uddea An individual QA automation project for OrangeHRM using Playwright and TypeScript. Covers login, HR workflows, CRUD operations, API checks, responsive testing, cross-browser validation, and AI-assisted test script development. \ud83d\ude80",
+      "stars": 0,
+      "updated_at": "2026-12-31T06:11:30Z"
+    },
+    {
+      "id": "gost-co-termagent",
+      "title": "Gost-co/termagent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Gost-co/termagent",
+      "description": "From-scratch terminal browser + search engine built only for AI agents: no Chromium/WebKit, no JS, minimum-token extraction",
+      "stars": 0,
+      "updated_at": "2026-12-29T09:31:46Z"
+    },
+    {
+      "id": "glittering-bface",
+      "title": "Glittering/BFace",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Glittering/BFace",
+      "description": "BFace\uff08\u53cc\u9762\uff09\u2014 a real, visible desktop browser shared by humans and AI agents. Semantic-first MCP controls; sign in once and stay logged in.",
+      "stars": 5,
+      "updated_at": "2026-12-26T14:22:56Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23792,
+      "updated_at": "2026-12-31T06:05:36Z"
+    },
+    {
+      "id": "ximing-csi",
+      "title": "ximing/csi",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ximing/csi",
+      "description": "Let AI agents control your real Chrome browser \u2014 navigate, click, read pages, screenshot, save PDF \u2014 with your actual login sessions. \u8ba9 AI \u7528\u4f60\u771f\u5b9e\u7684\u767b\u5f55\u6001\u64cd\u63a7 Chrome\u3002Ctrl+Shift-I: AI investigates the browser crime scene.",
+      "stars": 6,
+      "updated_at": "2026-11-13T02:44:04Z"
+    },
+    {
+      "id": "robofinsystems-robosystems-app",
+      "title": "RoboFinSystems/robosystems-app",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "description": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "stars": 2,
+      "updated_at": "2026-11-16T18:23:54Z"
+    },
+    {
+      "id": "yantrikos-yantrikdb",
+      "title": "yantrikos/yantrikdb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yantrikos/yantrikdb",
+      "description": "Cognitive memory engine for AI agents \u2014 temporal decay, contradiction detection, autonomous consolidation, knowledge graph, ANN recall via HNSW. Embeddable Rust library with Python bindings; powers yantrikdb-server (HTTP gateway, MCP server, openraft cluster). Apache-2.0.",
+      "stars": 87,
+      "updated_at": "2026-12-26T20:22:01Z"
+    },
+    {
+      "id": "yohi-chronos-graph",
+      "title": "yohi/chronos-graph",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yohi/chronos-graph",
+      "description": "MCP-based long-term memory system for AI agents using temporal knowledge graphs.",
+      "stars": 0,
+      "updated_at": "2026-12-11T08:42:01Z"
+    },
+    {
+      "id": "fc4b-axildb",
+      "title": "FC4b/axildb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/FC4b/axildb",
+      "description": "Cognitive memory for AI agents. One binary, no LLM required \u2014 vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.",
+      "stars": 1,
+      "updated_at": "2026-12-31T02:50:28Z"
+    },
+    {
+      "id": "ginpika-rukksh",
+      "title": "ginpika/rukksh",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ginpika/rukksh",
+      "description": "A self-hosted AI agent workspace, built to explore knowledge graphs, long-term memory, and autonomous coding.",
+      "stars": 0,
+      "updated_at": "2026-12-30T08:39:23Z"
+    },
+    {
+      "id": "vanshgour-learnmate-local-ai-tutor",
+      "title": "VanshGour/learnmate-local-ai-tutor",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/VanshGour/learnmate-local-ai-tutor",
+      "description": "Privacy-first Personalized Local AI Tutor with Hybrid RAG (BM25 + Vector RRF), Ollama local inference, SM-2 spaced repetition, and React/TypeScript UI.",
+      "stars": 1,
+      "updated_at": "2026-12-25T12:57:44Z"
+    },
+    {
+      "id": "bpdmt-edgedeck",
+      "title": "bpdmt/EdgeDeck",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/bpdmt/EdgeDeck",
+      "description": "LiteRT-LM local multi-agent inference service layer: task pool, shared-prefix KV cache, SSE streaming, hybrid edge-cloud routing (ModelScope AI Open 2027 topic 7.2)",
+      "stars": 0,
+      "updated_at": "2026-12-29T22:15:06Z"
+    },
+    {
+      "id": "rltn85-ship-it-intel-arc-a770-dual-ai-optimization",
+      "title": "rltn85-ship-it/intel-arc-a770-dual-ai-optimization",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/rltn85-ship-it/intel-arc-a770-dual-ai-optimization",
+      "description": "Dual Intel Arc A770 optimization for Strata, Hermes, SYCL and local LLM inference.",
+      "stars": 0,
+      "updated_at": "2026-12-26T20:13:42Z"
+    },
+    {
+      "id": "seanhogg-builderforce-inference",
+      "title": "SeanHogg/builderforce-inference",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/SeanHogg/builderforce-inference",
+      "description": "Synapse: a local AI runtime and desktop app - run LLMs on your own machine, private memory, MCP connectors, agents. No Ollama required.",
+      "stars": 0,
+      "updated_at": "2026-11-08T21:18:22Z"
+    },
+    {
+      "id": "flisk-sh-flisk-cli",
+      "title": "flisk-sh/flisk-cli",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/flisk-sh/flisk-cli",
+      "description": "The open-source local orchestrator for agents & devs. Including APIs, Frontends, Workers, AI Agents, MCP Servers, Databases, Queues, Storage, Mail, Payments, Inference, Local LLMs, Embeddings, RAG, MLflow, Live Reload and more https://flisk.sh",
+      "stars": 14,
+      "updated_at": "2026-12-31T04:44:21Z"
+    }
+  ]
+}
