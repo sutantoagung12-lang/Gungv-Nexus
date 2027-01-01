@@ -1,0 +1,246 @@
+{
+  "date": "2027-01-01",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "hishamkaram-delegation-layer",
+      "title": "hishamkaram/delegation-layer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/hishamkaram/delegation-layer",
+      "description": "AI agent delegation CLI for Mac and Linux. Plan, review, code and schedule work across multiple installed agent CLIs, with time budgets, progress tracking, cancellation and inspectable results. Connect compatible AI apps through Gateway.",
+      "stars": 2,
+      "updated_at": "2026-12-11T06:21:58Z"
+    },
+    {
+      "id": "wangzan101-mika",
+      "title": "wangzan101/Mika",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wangzan101/Mika",
+      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "stars": 12396,
+      "updated_at": "2027-01-01T06:48:27Z"
+    },
+    {
+      "id": "naveedrahmani036-max-automoted-trading-",
+      "title": "naveedrahmani036-max/Automoted-trading-",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/naveedrahmani036-max/Automoted-trading-",
+      "description": "Open-source AI automation tools focused on real estate, intelligent agents, workflow automation, and productivity. Building practical AI-powered solutions to simplify real estate operations and automate repetitive tasks.",
+      "stars": 0,
+      "updated_at": "2027-01-01T06:47:04Z"
+    },
+    {
+      "id": "cherryhq-cherry-studio",
+      "title": "CherryHQ/cherry-studio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/CherryHQ/cherry-studio",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "stars": 55033,
+      "updated_at": "2027-01-01T06:46:32Z"
+    },
+    {
+      "id": "dattadhebe-dashdom",
+      "title": "DattaDhebe/dashdom",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/DattaDhebe/dashdom",
+      "description": "A fast, lightweight browser engine for automation, crawling and AI agents. JavaScript execution, no graphical rendering.",
+      "stars": 2,
+      "updated_at": "2026-12-29T22:03:59Z"
+    },
+    {
+      "id": "yumima-hearth",
+      "title": "yumima/hearth",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/yumima/hearth",
+      "description": "Run open-weight AI models on your own computer, fitted to its GPU, VRAM and RAM. Chat, coding agent, voice, MCP tools and an OpenAI-compatible API, on Ollama. Uncensored by default, or the standard model. Free, no signup. Linux, Windows, macOS.",
+      "stars": 0,
+      "updated_at": "2026-12-30T02:54:08Z"
+    },
+    {
+      "id": "roydonsequeira-cortex-private-intelligence-framework",
+      "title": "roydonsequeira/CORTEX-Private-Intelligence-Framework",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/roydonsequeira/CORTEX-Private-Intelligence-Framework",
+      "description": "Private, local-first AI agent: planning, sandboxed tools, four-tier memory, streaming UI and OpenTelemetry. Runs entirely on your machine with Ollama.",
+      "stars": 10,
+      "updated_at": "2026-12-24T05:26:03Z"
+    },
+    {
+      "id": "li202412-mini-agent",
+      "title": "li202412/mini-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/li202412/mini-agent",
+      "description": "A tiny Python coding agent: streaming tool loop, branching JSONL sessions, approvals, skills, sub-agents, MCP stdio tools and evals.",
+      "stars": 0,
+      "updated_at": "2026-12-31T07:16:16Z"
+    },
+    {
+      "id": "papotelabs-papote",
+      "title": "papotelabs/papote",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/papotelabs/papote",
+      "description": "An AI workspace you build by chatting: ask for the tool you need and use it right there. Plugins for files, git, wiki, runs and more, an agent that puts them together, and any LLM provider (Anthropic, OpenAI, Ollama). Built with Rust, Tauri and SolidJS.",
+      "stars": 4,
+      "updated_at": "2026-12-17T13:16:01Z"
+    },
+    {
+      "id": "mh-anwar-agentsurf",
+      "title": "mh-anwar/agentsurf",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/mh-anwar/agentsurf",
+      "description": "A browser built for agents: one MCP tool, bounded token output, sessions as data",
+      "stars": 0,
+      "updated_at": "2026-12-25T19:33:21Z"
+    },
+    {
+      "id": "jo-inc-camofox-browser",
+      "title": "jo-inc/camofox-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jo-inc/camofox-browser",
+      "description": "Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
+      "stars": 12916,
+      "updated_at": "2027-01-01T02:01:06Z"
+    },
+    {
+      "id": "tirips-han-hanareum-ai",
+      "title": "tirips-han/hanareum-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tirips-han/hanareum-ai",
+      "description": "TIRIPS Hanareum Platform \u2014 Local AI Agent, 2B Qwen Web/Browser Harness, 4-Office Automation & 94 Engineering/3D MCP Workbench (Official Signed Multi-OS Binaries v0.9.6)",
+      "stars": 1,
+      "updated_at": "2026-12-30T17:40:18Z"
+    },
+    {
+      "id": "sudoprivacy-ai-dev-browser",
+      "title": "sudoprivacy/ai-dev-browser",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sudoprivacy/ai-dev-browser",
+      "description": "Browser automation toolkit built on nodriver - AI-first design",
+      "stars": 4,
+      "updated_at": "2026-11-09T22:21:57Z"
+    },
+    {
+      "id": "withinjoel-elsa",
+      "title": "withinJoel/Elsa",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/withinJoel/Elsa",
+      "description": "A shell-based command-line interface (CLI) for executing AI-driven development tasks and web automation workflows.",
+      "stars": 18,
+      "updated_at": "2026-12-30T12:46:47Z"
+    },
+    {
+      "id": "fakhrulfaiz-memdock",
+      "title": "fakhrulfaiz/memdock",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fakhrulfaiz/memdock",
+      "description": "Single-binary, CGO-free Go memory & knowledge engine for AI agents (BM25 + Vectors + Bi-Temporal Graph PPR + Working Blocks + MCP)",
+      "stars": 0,
+      "updated_at": "2027-01-01T06:07:59Z"
+    },
+    {
+      "id": "mrpeppersdev-agent-infrastructure-landscape",
+      "title": "MrPeppersDev/agent-infrastructure-landscape",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/MrPeppersDev/agent-infrastructure-landscape",
+      "description": "AI agent memory & infrastructure landscape \u2014 comparative catalog of 912 systems \u00d7 68 columns covering memory layers, agent frameworks, runtimes, vector stores, knowledge graphs, MCP servers, benchmarks. Searchable with typed edges, lineages, citations.",
+      "stars": 10,
+      "updated_at": "2026-12-10T07:32:06Z"
+    },
+    {
+      "id": "substrate-systems-evermatter",
+      "title": "substrate-systems/evermatter",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/substrate-systems/evermatter",
+      "description": "Evermatter: governed long-term memory for AI agents. A typed knowledge graph with sources, evidence and epistemic status, served over MCP to Claude, ChatGPT, Codex and Cursor. Self-hosted or Evermatter Cloud.",
+      "stars": 11,
+      "updated_at": "2026-12-28T01:04:03Z"
+    },
+    {
+      "id": "fc4b-axildb",
+      "title": "FC4b/axildb",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/FC4b/axildb",
+      "description": "Cognitive memory for AI agents. One binary, no LLM required \u2014 vector + knowledge graph + full-text + time-series, with a code-graph and dependency-doc memory.",
+      "stars": 1,
+      "updated_at": "2026-12-31T02:50:28Z"
+    },
+    {
+      "id": "etanhey-brainlayer",
+      "title": "EtanHey/brainlayer",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/EtanHey/brainlayer",
+      "description": "Persistent memory MCP for AI agents \u2014 SQLite, knowledge graph, 13-tool Python MCP + 17-tool BrainBar surface with ToolAnnotations",
+      "stars": 10,
+      "updated_at": "2026-11-27T07:16:09Z"
+    },
+    {
+      "id": "footloose9-agent-conformance-lab",
+      "title": "Footloose9/agent-conformance-lab",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Footloose9/agent-conformance-lab",
+      "description": "Independent public conformance and interoperability research for AI agent frameworks, local inference and execution protocols; resource-bounded reproducible evidence.",
+      "stars": 0,
+      "updated_at": "2026-12-22T03:11:32Z"
+    },
+    {
+      "id": "zbrdc-fifi",
+      "title": "zbrdc/fifi",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/zbrdc/fifi",
+      "description": "Local LLM & AI inference engine in Rust for Mac (Metal/MLX), NVIDIA CUDA, Vulkan, and CPU \u2014 Qwen, Nemotron, Mistral NemoChonk, Gemma, Flint & more.",
+      "stars": 1,
+      "updated_at": "2026-12-30T18:23:22Z"
+    },
+    {
+      "id": "ohdearquant-lattice",
+      "title": "ohdearquant/lattice",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ohdearquant/lattice",
+      "description": "Run local AI models anywhere",
+      "stars": 48,
+      "updated_at": "2026-12-31T15:34:57Z"
+    },
+    {
+      "id": "consciousmissing-a1b2c3",
+      "title": "ConsciousMissing/a1b2c3",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/ConsciousMissing/a1b2c3",
+      "description": "Auren is a local-first AI assistant and robotics prototype built in Python and C++11. Designed for macOS and Android Termux, it combines local Ollama inference, SQLite semantic memory, and FastAPI/Pocket HUDs with deterministic headless execution, encrypted vaults, CRDT mesh sync, and hardware safety watchdogs.",
+      "stars": 0,
+      "updated_at": "2027-01-01T04:04:00Z"
+    },
+    {
+      "id": "vanshgour-learnmate-local-ai-tutor",
+      "title": "VanshGour/learnmate-local-ai-tutor",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/VanshGour/learnmate-local-ai-tutor",
+      "description": "Privacy-first Personalized Local AI Tutor with Hybrid RAG (BM25 + Vector RRF), Ollama local inference, SM-2 spaced repetition, and React/TypeScript UI.",
+      "stars": 1,
+      "updated_at": "2026-12-25T12:57:44Z"
+    }
+  ]
+}
