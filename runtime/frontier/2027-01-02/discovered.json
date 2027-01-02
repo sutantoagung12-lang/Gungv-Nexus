@@ -1,0 +1,246 @@
+{
+  "date": "2027-01-02",
+  "policy": "daily-frontier",
+  "nodes": [
+    {
+      "id": "soumen29405-agentic-soc-automation-v4",
+      "title": "soumen29405/agentic-soc-automation-v4",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/soumen29405/agentic-soc-automation-v4",
+      "description": "AI-powered Agentic SOC Automation System V4 featuring Microsoft Sentinel, Defender XDR, VirusTotal and AbuseIPDB integration, automated IOC extraction, threat intelligence enrichment, security alert triage and human-supervised incident investigation.",
+      "stars": 0,
+      "updated_at": "2027-01-02T06:04:10Z"
+    },
+    {
+      "id": "lihaz-coder-creatorflow-agent",
+      "title": "Lihaz-coder/creatorflow-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Lihaz-coder/creatorflow-agent",
+      "description": "AI-powered YouTube & Social Media Automation Agent \u2014 content planning, scripts, captions, scheduling, analytics and QC. By Lihaz Ahmad.",
+      "stars": 0,
+      "updated_at": "2027-01-02T06:04:03Z"
+    },
+    {
+      "id": "emmanuel-esomojumi-emmanuel-esomojumi-portfolio",
+      "title": "Emmanuel-Esomojumi/emmanuel-esomojumi-portfolio",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Emmanuel-Esomojumi/emmanuel-esomojumi-portfolio",
+      "description": "AI Engineering portfolio of Emmanuel Sunday Esomojumi, based in Lagos, Nigeria, focused on practical AI solutions, workflow automation, agentic AI workflows, and software development.",
+      "stars": 0,
+      "updated_at": "2026-12-21T03:31:44Z"
+    },
+    {
+      "id": "maciejszulia-job-search-agent",
+      "title": "maciejszulia/job-search-agent",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/maciejszulia/job-search-agent",
+      "description": "Tools and method for a job search run with an AI agent: offer collectors, a CV and a message per offer, an application ledger and statistics without names. Docs in Controlled Polish.",
+      "stars": 0,
+      "updated_at": "2026-11-15T18:50:04Z"
+    },
+    {
+      "id": "c1t1zen1-markgitup-research-desk",
+      "title": "c1t1zen1/markgitup-research-desk",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/c1t1zen1/markgitup-research-desk",
+      "description": "Autonomous hourly research desk: a local LLM picks a fresh angle from 24 standing AI/policy/markets topic families, SearXNG gathers the evidence, and nothing publishes without 2+ independent sources. Static site, zero dependencies, built with Hermes Agent.",
+      "stars": 8,
+      "updated_at": "2026-11-23T23:45:03Z"
+    },
+    {
+      "id": "justintanner-apicity",
+      "title": "justintanner/apicity",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/justintanner/apicity",
+      "description": "TypeScript API tooling for AI agents, with local schemas, retries, cost estimates, and approval gates.",
+      "stars": 1,
+      "updated_at": "2026-12-16T06:30:26Z"
+    },
+    {
+      "id": "brillq-today-brillq-flow",
+      "title": "brillQ-today/brillq-flow",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/brillQ-today/brillq-flow",
+      "description": "Stops prompt injection where it acts: at the tool call. Tracks where every argument of an AI agent came from.",
+      "stars": 2,
+      "updated_at": "2027-01-01T18:50:52Z"
+    },
+    {
+      "id": "sotextual-trace",
+      "title": "sotextual/trace",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/sotextual/trace",
+      "description": "Policy verification for AI agent tool calls: authorization, audit traces, and durable execution safeguards in Python.",
+      "stars": 1,
+      "updated_at": "2026-12-30T19:47:57Z"
+    },
+    {
+      "id": "haggyroth-agent-indigo",
+      "title": "haggyroth/agent-indigo",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/haggyroth/agent-indigo",
+      "description": "Agent Indigo \u2014 an autonomous AI agent that plays Pok\u00e9mon LeafGreen from emulator memory. libmgba in-process, Gen III WRAM decoding, deterministic skills driven by any tool-calling LLM.",
+      "stars": 2,
+      "updated_at": "2026-12-08T04:51:55Z"
+    },
+    {
+      "id": "fishsoup1-seitti",
+      "title": "fishsoup1/Seitti",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/fishsoup1/Seitti",
+      "description": "Local-first web scraping and browser automation. Visual workflows, code canvas, AI assistance, task scheduling, and data review. Built with Rust + Tauri.",
+      "stars": 0,
+      "updated_at": "2026-12-26T13:48:31Z"
+    },
+    {
+      "id": "drisplabs-browser-mcp",
+      "title": "drisplabs/browser-mcp",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/drisplabs/browser-mcp",
+      "description": "Token-efficient browser automation MCP for AI agents, with semantic page snapshots and stable element IDs.",
+      "stars": 19,
+      "updated_at": "2026-10-29T11:39:55Z"
+    },
+    {
+      "id": "skyvern-ai-skyvern",
+      "title": "Skyvern-AI/skyvern",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Skyvern-AI/skyvern",
+      "description": "Automate browser based workflows with AI",
+      "stars": 23803,
+      "updated_at": "2027-01-02T05:59:33Z"
+    },
+    {
+      "id": "starlight-unit-studio-coreai-tci-interface",
+      "title": "Starlight-Unit-Studio/CoreAI-TCI-Interface",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Starlight-Unit-Studio/CoreAI-TCI-Interface",
+      "description": "CoreAI: TCI Interface is a free, self-hosted, CPU-first agentic AI platform by Starlight Unit Studios. Supports local Ollama, Ollama Cloud and OpenAI-compatible APIs. Features Mara Thorne, browser automation, Deep Research, skills, RAG-Lite, persistent memory, chat compaction, multimodal tools and isolated development workspaces.",
+      "stars": 1,
+      "updated_at": "2026-12-04T09:05:52Z"
+    },
+    {
+      "id": "billy-enrizky-openbrowser-ai",
+      "title": "billy-enrizky/openbrowser-ai",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/billy-enrizky/openbrowser-ai",
+      "description": "OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.",
+      "stars": 469,
+      "updated_at": "2027-01-01T08:45:05Z"
+    },
+    {
+      "id": "jmiaie-ompa",
+      "title": "jmiaie/ompa",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/jmiaie/ompa",
+      "description": "Persistent, citable memory for any AI agent: verbatim markdown vault, temporal knowledge graph and local hybrid search over MCP. R@5 0.981 on LongMemEval-S with 0 LLM calls.",
+      "stars": 4,
+      "updated_at": "2026-12-28T01:05:37Z"
+    },
+    {
+      "id": "abydin-atlas-recall",
+      "title": "Abydin/atlas-recall",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Abydin/atlas-recall",
+      "description": "Portable markdown memory and knowledge graph for AI agents. Indexes a directory of notes, retrieves the relevant ones, and searches the same corpus as a wikilink graph. No vector database required.",
+      "stars": 0,
+      "updated_at": "2026-09-06T22:06:26Z"
+    },
+    {
+      "id": "aitherium-awdk",
+      "title": "Aitherium/awdk",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/Aitherium/awdk",
+      "description": "Build AI agent fleets. 3 lines, any backend, local or cloud. Effort-based model routing, 48 identities, knowledge graph memory, fleet orchestration.",
+      "stars": 12,
+      "updated_at": "2026-12-18T09:27:16Z"
+    },
+    {
+      "id": "nano-step-nano-brain",
+      "title": "nano-step/nano-brain",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/nano-step/nano-brain",
+      "description": "Persistent memory & code intelligence server for AI coding agents. Deploy on VPS for shared memory across machines. Hybrid search (BM25 + pgvector), knowledge graph, impact analysis. 14 MCP tools. Works with Claude Code, OpenCode, Cursor, and any MCP client.",
+      "stars": 15,
+      "updated_at": "2026-12-11T20:58:17Z"
+    },
+    {
+      "id": "robofinsystems-robosystems-app",
+      "title": "RoboFinSystems/robosystems-app",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/RoboFinSystems/robosystems-app",
+      "description": "Part of RoboSystems, the open-source knowledge graph for finance. Its web app: graphs, MCP connections, Cypher, documents, subgraphs, memory and the SEC repository. Next.js, deployable to your own AWS account.",
+      "stars": 2,
+      "updated_at": "2026-11-16T18:23:54Z"
+    },
+    {
+      "id": "kvmem-kvmem",
+      "title": "kvmem/kvmem",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/kvmem/kvmem",
+      "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
+      "stars": 1889,
+      "updated_at": "2027-01-02T06:04:32Z"
+    },
+    {
+      "id": "xero00000-expert-streaming-engine",
+      "title": "xero00000/expert-streaming-engine",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/xero00000/expert-streaming-engine",
+      "description": "Bigger local AI on the PC you already own. Find models, chat locally, and run supported sparse models across SSD, RAM and NVIDIA GPUs with ESE Studio.",
+      "stars": 51,
+      "updated_at": "2027-01-01T19:44:50Z"
+    },
+    {
+      "id": "tarnik-ai-tarnik",
+      "title": "tarnik-ai/Tarnik",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/tarnik-ai/Tarnik",
+      "description": "High-performance, memory-efficient LLM inference engine for local AI infrastructure",
+      "stars": 2,
+      "updated_at": "2027-01-01T16:45:38Z"
+    },
+    {
+      "id": "aniruddhchougule22-offline-generative-ai-chatbot-with-conversation-history",
+      "title": "aniruddhchougule22/Offline-Generative-AI-Chatbot-with-Conversation-History",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/aniruddhchougule22/Offline-Generative-AI-Chatbot-with-Conversation-History",
+      "description": "Developed a Python-based offline GenAI chatbot using PyTorch and Hugging Face Transformers. Implemented local LLM inference, context-aware responses, conversation history management, and interactive reset and exit commands for a seamless conversational experience.",
+      "stars": 0,
+      "updated_at": "2026-10-21T11:05:58Z"
+    },
+    {
+      "id": "wltu-agent-capy",
+      "title": "wltu/agent-capy",
+      "type": "frontier-node",
+      "status": "discovered",
+      "source": "https://github.com/wltu/agent-capy",
+      "description": "Rust terminal AI coding agent with local Apple Silicon MLX inference (capy-infer), offline replay/time-travel, tree-sitter/LSP code intelligence, WASI p2 WASM tools, OS + optional Firecracker/Apple VZ microVM sandboxing, and self-tuning evals",
+      "stars": 1,
+      "updated_at": "2026-12-31T06:34:19Z"
+    }
+  ]
+}
